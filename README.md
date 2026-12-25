@@ -1,7 +1,8 @@
 # 童畫島 CityTales
 
 **團隊 Team：** 童畫香江 HarbourTales（AC-EC-1107）  
-**賽事 Competition：** 香港 AI 智能體應用大賽（Hong Kong AI Agent Challenge）— 指定賽道：教育與文化創意（Education & Cultural Creativity，場景 11 / Scenario 11）
+**賽事 Competition：** 香港 AI 智能體應用大賽（Hong Kong AI Agent Challenge）
+— 指定賽道：教育與文化創意（Education & Cultural Creativity，場景 11 / Scenario 11）
 
 [繁體中文](#繁體中文) | [English](#english)
 
