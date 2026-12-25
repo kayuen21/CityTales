@@ -1,0 +1,686 @@
+{
+  "story_id": "tai-o-stilt-houses-ben-and-mommy-bao",
+  "theme": "大澳棚屋",
+  "title": {
+    "zh-TW": "小包的大澳棚屋小旅行",
+    "zh-CN": "小包的大澳棚屋小旅行",
+    "en": "Ben's Little Tai O Stilt-House Trip",
+    "pt": "A Pequena Viagem do Ben às Casas sobre Estacas de Tai O"
+  },
+  "provider": "openrouter",
+  "model": "bytedance-seed/seedream-5-5",
+  "target_dimensions": "832x1280",
+  "aspect_ratio": "0.65:1",
+  "reference_sheet_path": "./generated\\cheungchau_seedream5\\character_sheet.jpg",
+  "languages": [
+    "zh-TW",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "pages_generated": 8,
+  "pages": [
+    {
+      "page_no": 1,
+      "source_scene_id": "s_01",
+      "branch_id": null,
+      "raw_image_path": "./generated\\taio_seedream5\\raw\\page_01.png",
+      "element_references_used": [
+        "Tai O Stilt Houses (大澳棚屋)",
+        "Tai O Sampan Boat"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Tai O Stilt Houses ()",
+          "Tai O Sampan Boat"
+        ],
+        "usage": {
+          "prompt_tokens": 2211,
+          "completion_tokens": 3610,
+          "total_tokens": 5821,
+          "cost": 0.044,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.044,
+            "upstream_inference_prompt_cost": 0.024,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\taio_seedream5\\zh-TW\\page_01.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "坐船去大澳！"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_seedream5\\zh-CN\\page_01.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "坐船去大澳！"
+        },
+        "en": {
+          "output_path": "./generated\\taio_seedream5\\en\\page_01.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Boat ride to Tai O!"
+        },
+        "pt": {
+          "output_path": "./generated\\taio_seedream5\\pt\\page_01.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Barco para Tai O!"
+        }
+      }
+    },
+    {
+      "page_no": 2,
+      "source_scene_id": "s_02",
+      "branch_id": null,
+      "raw_image_path": "./generated\\taio_seedream5\\raw\\page_02.png",
+      "element_references_used": [
+        "Tai O Stilt Houses (大澳棚屋)",
+        "Tai O Sampan Boat"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Tai O Stilt Houses ()",
+          "Tai O Sampan Boat"
+        ],
+        "usage": {
+          "prompt_tokens": 2176,
+          "completion_tokens": 3610,
+          "total_tokens": 5786,
+          "cost": 0.044,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.044,
+            "upstream_inference_prompt_cost": 0.024,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\taio_seedream5\\zh-TW\\page_02.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "棚屋是水上的家"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_seedream5\\zh-CN\\page_02.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "棚屋是水上的家"
+        },
+        "en": {
+          "output_path": "./generated\\taio_seedream5\\en\\page_02.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Stilt houses are homes"
+        },
+        "pt": {
+          "output_path": "./generated\\taio_seedream5\\pt\\page_02.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Casas sobre a água"
+        }
+      }
+    },
+    {
+      "page_no": 3,
+      "source_scene_id": "s_03",
+      "branch_id": null,
+      "raw_image_path": "./generated\\taio_seedream5\\raw\\page_03.png",
+      "element_references_used": [
+        "Tai O Stilt Houses (大澳棚屋)",
+        "Tai O Sampan Boat"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Tai O Stilt Houses ()",
+          "Tai O Sampan Boat"
+        ],
+        "usage": {
+          "prompt_tokens": 2197,
+          "completion_tokens": 3610,
+          "total_tokens": 5807,
+          "cost": 0.044,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.044,
+            "upstream_inference_prompt_cost": 0.024,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\taio_seedream5\\zh-TW\\page_03.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "木柱和小木梯"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_seedream5\\zh-CN\\page_03.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "木柱和小木梯"
+        },
+        "en": {
+          "output_path": "./generated\\taio_seedream5\\en\\page_03.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Wooden posts and ladder"
+        },
+        "pt": {
+          "output_path": "./generated\\taio_seedream5\\pt\\page_03.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Postes e escadinha"
+        }
+      }
+    },
+    {
+      "page_no": 4,
+      "source_scene_id": "s_04",
+      "branch_id": null,
+      "raw_image_path": "./generated\\taio_seedream5\\raw\\page_04.png",
+      "element_references_used": [
+        "Tai O Stilt Houses (大澳棚屋)",
+        "Tai O Sampan Boat"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Tai O Stilt Houses ()",
+          "Tai O Sampan Boat"
+        ],
+        "usage": {
+          "prompt_tokens": 2208,
+          "completion_tokens": 3610,
+          "total_tokens": 5818,
+          "cost": 0.044,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.044,
+            "upstream_inference_prompt_cost": 0.024,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\taio_seedream5\\zh-TW\\page_04.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "speech_bubble",
+          "speaker": "char_ben",
+          "text": "先看船還是先畫畫？"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_seedream5\\zh-CN\\page_04.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "speech_bubble",
+          "speaker": "char_ben",
+          "text": "先看船还是先画画？"
+        },
+        "en": {
+          "output_path": "./generated\\taio_seedream5\\en\\page_04.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "speech_bubble",
+          "speaker": "char_ben",
+          "text": "Boats or drawing first?"
+        },
+        "pt": {
+          "output_path": "./generated\\taio_seedream5\\pt\\page_04.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "speech_bubble",
+          "speaker": "char_ben",
+          "text": "Barcos ou desenho primeiro?"
+        }
+      }
+    },
+    {
+      "page_no": 5,
+      "source_scene_id": "s_05a",
+      "branch_id": "A",
+      "raw_image_path": "./generated\\taio_seedream5\\raw\\page_05.png",
+      "element_references_used": [
+        "Tai O Stilt Houses (大澳棚屋)",
+        "Tai O Sampan Boat"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Tai O Stilt Houses ()",
+          "Tai O Sampan Boat"
+        ],
+        "usage": {
+          "prompt_tokens": 2180,
+          "completion_tokens": 3610,
+          "total_tokens": 5790,
+          "cost": 0.044,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.044,
+            "upstream_inference_prompt_cost": 0.024,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\taio_seedream5\\zh-TW\\page_05.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "小船慢慢開過"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_seedream5\\zh-CN\\page_05.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "小船慢慢开过"
+        },
+        "en": {
+          "output_path": "./generated\\taio_seedream5\\en\\page_05.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Little boat glides by"
+        },
+        "pt": {
+          "output_path": "./generated\\taio_seedream5\\pt\\page_05.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Barquinho a passar"
+        }
+      }
+    },
+    {
+      "page_no": 6,
+      "source_scene_id": "s_06",
+      "branch_id": null,
+      "raw_image_path": "./generated\\taio_seedream5\\raw\\page_06.png",
+      "element_references_used": [
+        "Tai O Stilt Houses (大澳棚屋)",
+        "Tai O Sampan Boat"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Tai O Stilt Houses ()",
+          "Tai O Sampan Boat"
+        ],
+        "usage": {
+          "prompt_tokens": 2177,
+          "completion_tokens": 3610,
+          "total_tokens": 5787,
+          "cost": 0.044,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.044,
+            "upstream_inference_prompt_cost": 0.024,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\taio_seedream5\\zh-TW\\page_06.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "輕輕看，好好愛護"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_seedream5\\zh-CN\\page_06.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "轻轻看，好好爱护"
+        },
+        "en": {
+          "output_path": "./generated\\taio_seedream5\\en\\page_06.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Look gently, care kindly"
+        },
+        "pt": {
+          "output_path": "./generated\\taio_seedream5\\pt\\page_06.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Olhar com carinho"
+        }
+      }
+    },
+    {
+      "page_no": 7,
+      "source_scene_id": "s_05b",
+      "branch_id": "B",
+      "raw_image_path": "./generated\\taio_seedream5\\raw\\page_07.png",
+      "element_references_used": [
+        "Tai O Stilt Houses (大澳棚屋)"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Tai O Stilt Houses ()"
+        ],
+        "usage": {
+          "prompt_tokens": 1970,
+          "completion_tokens": 3610,
+          "total_tokens": 5580,
+          "cost": 0.036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.036,
+            "upstream_inference_prompt_cost": 0.016,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\taio_seedream5\\zh-TW\\page_07.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "畫出藍藍的水"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_seedream5\\zh-CN\\page_07.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "画出蓝蓝的水"
+        },
+        "en": {
+          "output_path": "./generated\\taio_seedream5\\en\\page_07.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Drawing blue water"
+        },
+        "pt": {
+          "output_path": "./generated\\taio_seedream5\\pt\\page_07.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "A desenhar água azul"
+        }
+      }
+    },
+    {
+      "page_no": 8,
+      "source_scene_id": "s_06b",
+      "branch_id": "B",
+      "raw_image_path": "./generated\\taio_seedream5\\raw\\page_08.png",
+      "element_references_used": [
+        "Tai O Stilt Houses (大澳棚屋)",
+        "Tai O Sampan Boat"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Tai O Stilt Houses ()",
+          "Tai O Sampan Boat"
+        ],
+        "usage": {
+          "prompt_tokens": 2175,
+          "completion_tokens": 3610,
+          "total_tokens": 5785,
+          "cost": 0.044,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.044,
+            "upstream_inference_prompt_cost": 0.024,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\taio_seedream5\\zh-TW\\page_08.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "輕輕看，好好愛護"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_seedream5\\zh-CN\\page_08.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "轻轻看，好好爱护"
+        },
+        "en": {
+          "output_path": "./generated\\taio_seedream5\\en\\page_08.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Look gently, care kindly"
+        },
+        "pt": {
+          "output_path": "./generated\\taio_seedream5\\pt\\page_08.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Olhar com carinho"
+        }
+      }
+    }
+  ]
+}

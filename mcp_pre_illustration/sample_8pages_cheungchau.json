@@ -1,0 +1,659 @@
+{
+  "story_id": "cheung-chau-bun-festival-ben-3-6",
+  "theme": "長洲太平清醮",
+  "age_band": "3-6",
+  "target_languages": [
+    "zh-TW",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "title": {
+    "zh-TW": "小包與長洲包山節",
+    "zh-CN": "小包与长洲包山节",
+    "en": "Ben and the Cheung Chau Bun Festival",
+    "pt": "Ben e o Festival dos Pães de Cheung Chau"
+  },
+  "provider": "deepseek",
+  "source_mode": "deepseek:deepseek-chat",
+  "page_count": 8,
+  "comic_layout": {
+    "aspect_ratio": "0.65:1",
+    "width_to_height": 0.65,
+    "target_width": 832,
+    "target_height": 1280,
+    "api_fallback_ratio": "2:3",
+    "split_type": "vertical_two_panel_comic",
+    "upper_panel_ratio": 0.48,
+    "gutter_ratio": 0.04,
+    "lower_panel_ratio": 0.48,
+    "lower_safe_zone_ratio": 0.2,
+    "gutter_style": "clean crisp white horizontal comic gutter with rounded panel borders",
+    "text_overlay_strategy": "programmatic_safe_zone_overlay"
+  },
+  "image_style": {
+    "id": "citytales_cartoon_v1",
+    "tags": [
+      "childish",
+      "colourful",
+      "cartoon"
+    ],
+    "style_prompt": "Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), warm joyful lighting, cute expressive cartoon proportions, clean storybook background, NO text, NO letters, NO speech bubbles, NO empty speech bubbles, NO watermarks inside the image.",
+    "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons"
+  },
+  "character_sheet_prompt": "Character design turnaround reference sheet on a clean plain white background, Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), warm joyful lighting, cute expressive cartoon proportions, clean storybook background, NO text, NO letters, NO speech bubbles, NO empty speech bubbles, NO watermarks inside the image. Show both characters standing side by side at accurate height ratio (Mommy Bao is about twice as tall as Ben), including front view, three-quarter view, happy smiling expression, and curious excited expression. CHARACTER 1 — Adorable 5-year-old Hong Kong cartoon boy named Ben (小包), round chubby rosy cheeks, big sparkling dark-brown eyes, cheerful wide smile, neat short dark-brown hair with one playful little tuft on top; wearing a bright sunshine-yellow hooded vest with a tiny smiling white steamed-bun pin on the chest over a sky-blue and white striped T-shirt, coral-orange shorts, small mint-teal backpack, and bright red sneakers. CHARACTER 2 — Warm, loving Hong Kong cartoon mother in her early 30s named Mommy Bao (包媽媽), kind smiling eyes, gentle rosy cheeks, shoulder-length dark-brown hair tied in a soft low ponytail with a bright coral-red ribbon scrunchie; wearing a cheerful mint-green knitted cardigan over a cream rounded-collar blouse, warm mustard-yellow knee-length skirt, woven straw tote bag, and comfortable chestnut-brown flat shoes. Keep outfits, hair, colours, bun pin, coral ribbon scrunchie, and proportions 100% consistent across all poses.",
+  "characters": [
+    {
+      "id": "char_ben",
+      "name": {
+        "zh-TW": "小包",
+        "zh-CN": "小包",
+        "en": "Ben",
+        "pt": "Ben"
+      },
+      "role": "protagonist",
+      "visual_traits": "Adorable 5-year-old Hong Kong cartoon boy named Ben (小包), round chubby rosy cheeks, big sparkling dark-brown eyes, cheerful wide smile, neat short dark-brown hair with one playful little tuft on top; wearing a bright sunshine-yellow hooded vest with a tiny smiling white steamed-bun pin on the chest over a sky-blue and white striped T-shirt, coral-orange shorts, small mint-teal backpack, and bright red sneakers.",
+      "short_anchor": "Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers)"
+    },
+    {
+      "id": "char_mom",
+      "name": {
+        "zh-TW": "包媽媽",
+        "zh-CN": "包妈妈",
+        "en": "Mommy Bao",
+        "pt": "Mamã Bao"
+      },
+      "role": "mom",
+      "visual_traits": "Warm, loving Hong Kong cartoon mother in her early 30s named Mommy Bao (包媽媽), kind smiling eyes, gentle rosy cheeks, shoulder-length dark-brown hair tied in a soft low ponytail with a bright coral-red ribbon scrunchie; wearing a cheerful mint-green knitted cardigan over a cream rounded-collar blouse, warm mustard-yellow knee-length skirt, woven straw tote bag, and comfortable chestnut-brown flat shoes.",
+      "short_anchor": "Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats)"
+    }
+  ],
+  "element_references": [
+    {
+      "id": "elem_cheung_chau_ferry",
+      "name": "Cheung Chau Ferry",
+      "visual_focus": "traditional Hong Kong two-deck white-and-blue island passenger ferry approaching Cheung Chau pier",
+      "page_numbers": [
+        1,
+        7,
+        8
+      ],
+      "search_queries": [
+        "en:Cheung Chau Ferry Pier"
+      ],
+      "images": [
+        {
+          "title": "Cheung Chau Ferry Pier",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/New_World_First_Ferry_%22Xin_Guang%22_.jpg/960px-New_World_First_Ferry_%22Xin_Guang%22_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cheung_Chau_Ferry_Pier",
+          "width": 640,
+          "height": 480,
+          "summary": "Cheung Chau Ferry Pier (Chinese: 長洲渡輪碼頭; Jyutping: coeng4 zau1 dou6 leon4 maa5 tau4) serves the island of Cheung Chau, New Territories, Hong Kong. It is located on Praya Street within the Cheung Chau Typhoon Shelter.",
+          "source": "wikipedia_pageimages_en",
+          "local_path": "./generated\\cheungchau_refs\\elem_cheung_chau_ferry.jpg"
+        },
+        {
+          "title": "Cheung Chau",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Blick_%C3%BCber_Cheung_Chau.JPG/960px-Blick_%C3%BCber_Cheung_Chau.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cheung_Chau",
+          "width": 640,
+          "height": 480,
+          "summary": "Cheung Chau (Chinese: 長洲; lit. 'Long Island') is an outlying island of Hong Kong, located 10 km (6.2 mi) southwest of Hong Kong Island. It is also called Dumbbell Island (啞鈴島; aa2 ling4 dou2) due to its dumbbell-like shape...",
+          "source": "wikipedia_pageimages_en"
+        }
+      ],
+      "selected_image": {
+        "title": "Cheung Chau Ferry Pier",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/New_World_First_Ferry_%22Xin_Guang%22_.jpg/960px-New_World_First_Ferry_%22Xin_Guang%22_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page_url": "https://en.wikipedia.org/wiki/Cheung_Chau_Ferry_Pier",
+        "width": 640,
+        "height": 480,
+        "summary": "Cheung Chau Ferry Pier (Chinese: 長洲渡輪碼頭; Jyutping: coeng4 zau1 dou6 leon4 maa5 tau4) serves the island of Cheung Chau, New Territories, Hong Kong. It is located on Praya Street within the Cheung Chau Typhoon Shelter.",
+        "source": "wikipedia_pageimages_en",
+        "local_path": "./generated\\cheungchau_refs\\elem_cheung_chau_ferry.jpg"
+      },
+      "local_path": "./generated\\cheungchau_refs\\elem_cheung_chau_ferry.jpg"
+    },
+    {
+      "id": "elem_bun_tower",
+      "name": "Cheung Chau Bamboo Bun Tower (包山)",
+      "visual_focus": "tall cylindrical bamboo lattice scaffolding towers densely covered in round white steamed buns",
+      "page_numbers": [
+        2
+      ],
+      "search_queries": [
+        "en:Cheung Chau Bun Festival"
+      ],
+      "images": [
+        {
+          "title": "Cheung Chau Bun Festival",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/CheungChaubun_mountain.jpg/960px-CheungChaubun_mountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cheung_Chau_Bun_Festival",
+          "width": 640,
+          "height": 428,
+          "summary": "Cheung Chau Bun Festival, also known as Cheung Chau Da Jiu Festival, is a traditional Chinese festival held on the island of Cheung Chau in Hong Kong. The festival is held annually on the eighth day of the fourth month in...",
+          "source": "wikipedia_pageimages_en",
+          "local_path": "./generated\\cheungchau_refs\\elem_bun_tower.jpg"
+        },
+        {
+          "title": "Ping on bun",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Cheung_Chau_Ping-on_buns.jpg/960px-Cheung_Chau_Ping-on_buns.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Ping_on_bun",
+          "width": 640,
+          "height": 480,
+          "summary": "Ping on bun (Chinese: 平安包; Jyutping: ping4 on1 baau1) is a traditional Hong Kong food. It is a steamed bun consisting of low-protein rice flour and sugar, with a filling of either lotus seed paste, sesame, or sweet bean paste...",
+          "source": "wikipedia_pageimages_en"
+        }
+      ],
+      "selected_image": {
+        "title": "Cheung Chau Bun Festival",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/CheungChaubun_mountain.jpg/960px-CheungChaubun_mountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page_url": "https://en.wikipedia.org/wiki/Cheung_Chau_Bun_Festival",
+        "width": 640,
+        "height": 428,
+        "summary": "Cheung Chau Bun Festival, also known as Cheung Chau Da Jiu Festival, is a traditional Chinese festival held on the island of Cheung Chau in Hong Kong. The festival is held annually on the eighth day of the fourth month in...",
+        "source": "wikipedia_pageimages_en",
+        "local_path": "./generated\\cheungchau_refs\\elem_bun_tower.jpg"
+      },
+      "local_path": "./generated\\cheungchau_refs\\elem_bun_tower.jpg"
+    },
+    {
+      "id": "elem_ping_on_bun",
+      "name": "Ping On Bun (平安包)",
+      "visual_focus": "round fluffy white Chinese steamed buns with a red circular Peace stamp on top, arranged on woven bamboo steamer trays",
+      "page_numbers": [
+        4,
+        6
+      ],
+      "search_queries": [
+        "en:Ping on bun"
+      ],
+      "images": [
+        {
+          "title": "Ping on bun",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Cheung_Chau_Ping-on_buns.jpg/960px-Cheung_Chau_Ping-on_buns.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Ping_on_bun",
+          "width": 640,
+          "height": 480,
+          "summary": "Ping on bun (Chinese: 平安包; Jyutping: ping4 on1 baau1) is a traditional Hong Kong food. It is a steamed bun consisting of low-protein rice flour and sugar, with a filling of either lotus seed paste, sesame, or sweet bean paste...",
+          "source": "wikipedia_pageimages_en",
+          "local_path": "./generated\\cheungchau_refs\\elem_ping_on_bun.jpg"
+        },
+        {
+          "title": "Bun",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Sesame_seed_hamburger_buns.jpg/960px-Sesame_seed_hamburger_buns.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Bun",
+          "width": 640,
+          "height": 416,
+          "summary": "A bun is a type of bread roll that is round and small enough that it can generally be eaten hand-held. They are a baked or steamed food product made from a dough of water, flour and a leavening ingredient such as yeast, and...",
+          "source": "wikipedia_pageimages_en"
+        }
+      ],
+      "selected_image": {
+        "title": "Ping on bun",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Cheung_Chau_Ping-on_buns.jpg/960px-Cheung_Chau_Ping-on_buns.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page_url": "https://en.wikipedia.org/wiki/Ping_on_bun",
+        "width": 640,
+        "height": 480,
+        "summary": "Ping on bun (Chinese: 平安包; Jyutping: ping4 on1 baau1) is a traditional Hong Kong food. It is a steamed bun consisting of low-protein rice flour and sugar, with a filling of either lotus seed paste, sesame, or sweet bean paste...",
+        "source": "wikipedia_pageimages_en",
+        "local_path": "./generated\\cheungchau_refs\\elem_ping_on_bun.jpg"
+      },
+      "local_path": "./generated\\cheungchau_refs\\elem_ping_on_bun.jpg"
+    },
+    {
+      "id": "elem_piu_sik_parade",
+      "name": "Cheung Chau Piu Sik Parade (飄色巡遊)",
+      "visual_focus": "festive colourful silk parade banners, ceremonial floats, and joyful Hong Kong lion dancers along a sunny island street",
+      "page_numbers": [
+        3,
+        4,
+        5
+      ],
+      "search_queries": [
+        "zh:長洲飄色巡遊"
+      ],
+      "images": [
+        {
+          "title": "長洲飄色巡遊",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Fluttercolour.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://zh.wikipedia.org/wiki/%E9%95%B7%E6%B4%B2%E9%A3%84%E8%89%B2%E5%B7%A1%E9%81%8A",
+          "width": 333,
+          "height": 500,
+          "summary": "長洲飄色巡遊是香港長洲太平清醮會景巡遊中一個重點表演項目，是飄色的一種。",
+          "source": "wikipedia_pageimages_zh",
+          "local_path": "./generated\\cheungchau_refs\\elem_piu_sik_parade.jpg"
+        },
+        {
+          "title": "抬閣",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Piao_Se_%28Children%27s_Day_parade%29_%286620466817%29.jpg/960px-Piao_Se_%28Children%27s_Day_parade%29_%286620466817%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://zh.wikipedia.org/wiki/%E6%8A%AC%E9%96%A3",
+          "width": 640,
+          "height": 1066,
+          "summary": "抬閣，为中國传统节庆活动中的一种民俗巡游表演形式因古代中原地區流行迎神賽會，這是抬閣最早的雛形，後逐漸傳到東南及西北地區，並且在各地形成不同的特色。",
+          "source": "wikipedia_pageimages_zh"
+        }
+      ],
+      "selected_image": {
+        "title": "長洲飄色巡遊",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Fluttercolour.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page_url": "https://zh.wikipedia.org/wiki/%E9%95%B7%E6%B4%B2%E9%A3%84%E8%89%B2%E5%B7%A1%E9%81%8A",
+        "width": 333,
+        "height": 500,
+        "summary": "長洲飄色巡遊是香港長洲太平清醮會景巡遊中一個重點表演項目，是飄色的一種。",
+        "source": "wikipedia_pageimages_zh",
+        "local_path": "./generated\\cheungchau_refs\\elem_piu_sik_parade.jpg"
+      },
+      "local_path": "./generated\\cheungchau_refs\\elem_piu_sik_parade.jpg"
+    }
+  ],
+  "pages": [
+    {
+      "page_no": 1,
+      "source_scene_id": "s_01",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "morning",
+      "upper_panel": {
+        "camera_shot": "wide establishing shot",
+        "action": "Bright cheerful cartoon ferry gliding across blue sea toward Cheung Chau pier, colourful flags fluttering, small boats bobbing, morning sun shining, Ben and Mommy Bao standing together on the ferry deck at natural human scale, both grounded on the deck",
+        "mood": "cheerful and breezy"
+      },
+      "lower_panel": {
+        "camera_shot": "medium full-body shot",
+        "action": "Ben, a 5-year-old boy with short dark-brown hair with a little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack and red sneakers, holds Mommy Bao's hand as they step off the ferry onto the pier; Mommy Bao, with low dark-brown ponytail and coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote and brown flats, smiles warmly; both stand solidly on the pier planks, sea and flags behind",
+        "mood": "warm and welcoming"
+      },
+      "overlay_text": {
+        "zh-TW": "坐船去長洲",
+        "zh-CN": "坐船去长洲",
+        "en": "Ferry to Cheung Chau",
+        "pt": "Ferry para Cheung Chau"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "今天，小包和包媽媽坐船去長洲。海風輕輕吹，島上飄來香香的麵包味。",
+        "zh-CN": "今天，小包和包妈妈坐船去长洲。海风轻轻吹，岛上飘来香香的面包味。",
+        "en": "Today, Ben and Mommy Bao take a ferry to Cheung Chau. The sea breeze blows softly, and warm bun smells float from the island.",
+        "pt": "Hoje, o Ben e a Mamã Bao vão de ferry até Cheung Chau. A brisa do mar sopra devagarinho e cheira a pães quentinhos."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (morning): bright clear morning sky, fresh soft pastel morning sunlight, crisp cheerful shadows; BOTH upper and lower panels share the exact same bright morning lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide establishing shot — Bright cheerful cartoon ferry gliding across blue sea toward Cheung Chau pier, colourful flags fluttering, small boats bobbing, morning sun shining, Ben and Mommy Bao standing together on the ferry deck at natural human scale, both grounded on the deck (mood: cheerful and breezy). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium full-body shot — Ben, a 5-year-old boy with short dark-brown hair with a little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack and red sneakers, holds Mommy Bao's hand as they step off the ferry onto the pier; Mommy Bao, with low dark-brown ponytail and coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote and brown flats, smiles warmly; both stand solidly on the pier planks, sea and flags behind (mood: warm and welcoming); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic traditional Hong Kong two-deck white-and-blue island passenger ferry approaching Cheung Chau pier, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_cheung_chau_ferry"
+      ],
+      "element_references": [
+        {
+          "id": "elem_cheung_chau_ferry",
+          "name": "Cheung Chau Ferry",
+          "visual_focus": "traditional Hong Kong two-deck white-and-blue island passenger ferry approaching Cheung Chau pier",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/New_World_First_Ferry_%22Xin_Guang%22_.jpg/960px-New_World_First_Ferry_%22Xin_Guang%22_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cheung_Chau_Ferry_Pier",
+          "local_path": "./generated\\cheungchau_refs\\elem_cheung_chau_ferry.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "source_scene_id": "s_02",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "daytime",
+      "upper_panel": {
+        "camera_shot": "wide low-angle shot",
+        "action": "Cheung Chau street decorated with colourful flags, three tall bun towers covered in white round buns rising in the background safely roped off at a distance, happy cartoon families watching from behind a barrier, bright sunny sky, Ben and Mommy Bao standing together on the street at natural scale",
+        "mood": "excited and festive"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot",
+        "action": "Ben points up toward the tall bun towers with one attached arm, eyes wide with wonder; Mommy Bao stands beside him on the same street surface, smiling and looking up too; crowds of smiling cartoon families behind a barrier, colourful flags overhead, bright daytime sky",
+        "mood": "amazed and joyful"
+      },
+      "overlay_text": {
+        "zh-TW": "高高的包山",
+        "zh-CN": "高高的包山",
+        "en": "Tall bun towers",
+        "pt": "Torres de pães"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "哇！小包看見三座高高的包山，上面排滿白白胖胖的包子。大家笑着看，真熱鬧。",
+        "zh-CN": "哇！小包看见三座高高的包山，上面排满白白胖胖的包子。大家笑着看，真热闹。",
+        "en": "Wow! Ben sees three tall bun towers covered with white, round buns. Everyone smiles and watches from a safe distance.",
+        "pt": "Uau! O Ben vê três torres altas cheias de pães brancos e fofinhos. Todos sorriem e observam de longe, em segurança."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (daytime): bright cheerful sunny daytime sky with soft fluffy clouds, even warm daylight; BOTH upper and lower panels share the exact same daytime lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide low-angle shot — Cheung Chau street decorated with colourful flags, three tall bun towers covered in white round buns rising in the background safely roped off at a distance, happy cartoon families watching from behind a barrier, bright sunny sky, Ben and Mommy Bao standing together on the street at natural scale (mood: excited and festive). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot — Ben points up toward the tall bun towers with one attached arm, eyes wide with wonder; Mommy Bao stands beside him on the same street surface, smiling and looking up too; crowds of smiling cartoon families behind a barrier, colourful flags overhead, bright daytime sky (mood: amazed and joyful); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic tall cylindrical bamboo lattice scaffolding towers densely covered in round white steamed buns, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_bun_tower"
+      ],
+      "element_references": [
+        {
+          "id": "elem_bun_tower",
+          "name": "Cheung Chau Bamboo Bun Tower (包山)",
+          "visual_focus": "tall cylindrical bamboo lattice scaffolding towers densely covered in round white steamed buns",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/CheungChaubun_mountain.jpg/960px-CheungChaubun_mountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cheung_Chau_Bun_Festival",
+          "local_path": "./generated\\cheungchau_refs\\elem_bun_tower.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "source_scene_id": "s_03",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "daytime",
+      "upper_panel": {
+        "camera_shot": "wide street shot",
+        "action": "Colourful parade with children in bright costumes riding on small decorated floats down the street, flags and drums, smiling crowd lining both sides, Ben and Mommy Bao watching happily from the side at natural scale on the pavement",
+        "mood": "lively and celebratory"
+      },
+      "lower_panel": {
+        "camera_shot": "medium full-body shot",
+        "action": "Ben claps happily with both attached hands while Mommy Bao smiles beside him on the pavement; children in bright costumes on a decorated float pass by, colourful flags and smiling crowd in the background, bright daytime sky",
+        "mood": "delighted and festive"
+      },
+      "overlay_text": {
+        "zh-TW": "飄色巡遊來了",
+        "zh-CN": "飘色巡游来了",
+        "en": "Parade time!",
+        "pt": "Chegou o desfile!"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "咚咚鏘！飄色巡遊來了。小朋友穿着漂亮衣服，像小星星一樣走過大街。",
+        "zh-CN": "咚咚锵！飘色巡游来了。小朋友穿着漂亮衣服，像小星星一样走过大街。",
+        "en": "Ding-dong! Here comes the parade. Children in bright costumes walk down the street like little stars.",
+        "pt": "Tlim-tlim! Aí vem o desfile. Crianças com fatos coloridos passam pela rua como pequenas estrelas."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (daytime): bright cheerful sunny daytime sky with soft fluffy clouds, even warm daylight; BOTH upper and lower panels share the exact same daytime lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide street shot — Colourful parade with children in bright costumes riding on small decorated floats down the street, flags and drums, smiling crowd lining both sides, Ben and Mommy Bao watching happily from the side at natural scale on the pavement (mood: lively and celebratory). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium full-body shot — Ben claps happily with both attached hands while Mommy Bao smiles beside him on the pavement; children in bright costumes on a decorated float pass by, colourful flags and smiling crowd in the background, bright daytime sky (mood: delighted and festive); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic festive colourful silk parade banners, ceremonial floats, and joyful Hong Kong lion dancers along a sunny island street, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_piu_sik_parade"
+      ],
+      "element_references": [
+        {
+          "id": "elem_piu_sik_parade",
+          "name": "Cheung Chau Piu Sik Parade (飄色巡遊)",
+          "visual_focus": "festive colourful silk parade banners, ceremonial floats, and joyful Hong Kong lion dancers along a sunny island street",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Fluttercolour.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://zh.wikipedia.org/wiki/%E9%95%B7%E6%B4%B2%E9%A3%84%E8%89%B2%E5%B7%A1%E9%81%8A",
+          "local_path": "./generated\\cheungchau_refs\\elem_piu_sik_parade.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 4,
+      "source_scene_id": "s_04",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "afternoon",
+      "upper_panel": {
+        "camera_shot": "medium wide shot",
+        "action": "Ben and Mommy Bao stand at a friendly little bakery stall with a baker standing visibly behind the counter, full upper body with head, shoulders, torso and attached arms; a tray of small white buns rests on the counter and a basket of colourful flags sits beside it; warm bakery colours, afternoon light, both characters grounded on the street",
+        "mood": "curious and cosy"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot",
+        "action": "Ben stops and thinks for a moment, one attached hand resting on his chin, looking between the tray of white buns on the counter and the parade drums in the distance; Mommy Bao stands beside him smiling gently, her woven straw tote hanging from her attached arm; baker behind the counter, warm bakery colours, afternoon light",
+        "mood": "thoughtful and gentle"
+      },
+      "overlay_text": {
+        "zh-TW": "先做什麼呢？",
+        "zh-CN": "先做什么呢？",
+        "en": "What first?",
+        "pt": "O que primeiro?"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "小包聞到麵包香，又聽見巡遊的鼓聲。他停下來，想一想。",
+        "zh-CN": "小包闻到面包香，又听见巡游的鼓声。他停下来，想一想。",
+        "en": "Ben smells the buns and hears the parade drums. He stops and thinks for a moment.",
+        "pt": "O Ben cheira os pães e ouve os tambores do desfile. Ele para e pensa um bocadinho."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (afternoon): warm sunny late-afternoon golden-tinted daylight, gentle soft shadows; BOTH upper and lower panels share the exact same warm afternoon lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): medium wide shot — Ben and Mommy Bao stand at a friendly little bakery stall with a baker standing visibly behind the counter, full upper body with head, shoulders, torso and attached arms; a tray of small white buns rests on the counter and a basket of colourful flags sits beside it; warm bakery colours, afternoon light, both characters grounded on the street (mood: curious and cosy). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot — Ben stops and thinks for a moment, one attached hand resting on his chin, looking between the tray of white buns on the counter and the parade drums in the distance; Mommy Bao stands beside him smiling gently, her woven straw tote hanging from her attached arm; baker behind the counter, warm bakery colours, afternoon light (mood: thoughtful and gentle); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic round fluffy white Chinese steamed buns with a red circular Peace stamp on top, arranged on woven bamboo steamer trays; festive colourful silk parade banners, ceremonial floats, and joyful Hong Kong lion dancers along a sunny island street, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_ping_on_bun",
+        "elem_piu_sik_parade"
+      ],
+      "element_references": [
+        {
+          "id": "elem_ping_on_bun",
+          "name": "Ping On Bun (平安包)",
+          "visual_focus": "round fluffy white Chinese steamed buns with a red circular Peace stamp on top, arranged on woven bamboo steamer trays",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Cheung_Chau_Ping-on_buns.jpg/960px-Cheung_Chau_Ping-on_buns.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Ping_on_bun",
+          "local_path": "./generated\\cheungchau_refs\\elem_ping_on_bun.jpg"
+        },
+        {
+          "id": "elem_piu_sik_parade",
+          "name": "Cheung Chau Piu Sik Parade (飄色巡遊)",
+          "visual_focus": "festive colourful silk parade banners, ceremonial floats, and joyful Hong Kong lion dancers along a sunny island street",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Fluttercolour.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://zh.wikipedia.org/wiki/%E9%95%B7%E6%B4%B2%E9%A3%84%E8%89%B2%E5%B7%A1%E9%81%8A",
+          "local_path": "./generated\\cheungchau_refs\\elem_piu_sik_parade.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 5,
+      "source_scene_id": "s_05",
+      "branch_id": "A",
+      "speaker": "narrator",
+      "time_of_day": "afternoon",
+      "upper_panel": {
+        "camera_shot": "wide street shot",
+        "action": "Ben and Mommy Bao watching the colourful parade closely from the side of the street, children in bright costumes on small decorated floats passing by, flags and drums, afternoon sunlight, both standing grounded on the pavement at natural scale",
+        "mood": "eager and bright"
+      },
+      "lower_panel": {
+        "camera_shot": "medium full-body shot",
+        "action": "Ben claps happily with both attached hands and smiles as children in bright costumes pass by like a rainbow on a small float; Mommy Bao stands beside him on the pavement, smiling and holding her woven straw tote; flags and drums in the background, afternoon light",
+        "mood": "joyful and colourful"
+      },
+      "overlay_text": {
+        "zh-TW": "像彩虹的巡遊",
+        "zh-CN": "像彩虹的巡游",
+        "en": "A rainbow parade",
+        "pt": "Desfile arco-íris"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "小包選了看飄色巡遊。他拍手笑着，看見小朋友像彩虹一樣經過。",
+        "zh-CN": "小包选了看飘色巡游。他拍手笑着，看见小朋友像彩虹一样经过。",
+        "en": "Ben chooses to watch the parade. He claps and smiles as children pass by like a rainbow.",
+        "pt": "O Ben escolhe ver o desfile. Bate palmas e sorri ao ver as crianças a passar como um arco-íris."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (afternoon): warm sunny late-afternoon golden-tinted daylight, gentle soft shadows; BOTH upper and lower panels share the exact same warm afternoon lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide street shot — Ben and Mommy Bao watching the colourful parade closely from the side of the street, children in bright costumes on small decorated floats passing by, flags and drums, afternoon sunlight, both standing grounded on the pavement at natural scale (mood: eager and bright). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium full-body shot — Ben claps happily with both attached hands and smiles as children in bright costumes pass by like a rainbow on a small float; Mommy Bao stands beside him on the pavement, smiling and holding her woven straw tote; flags and drums in the background, afternoon light (mood: joyful and colourful); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic festive colourful silk parade banners, ceremonial floats, and joyful Hong Kong lion dancers along a sunny island street, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_piu_sik_parade"
+      ],
+      "element_references": [
+        {
+          "id": "elem_piu_sik_parade",
+          "name": "Cheung Chau Piu Sik Parade (飄色巡遊)",
+          "visual_focus": "festive colourful silk parade banners, ceremonial floats, and joyful Hong Kong lion dancers along a sunny island street",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Fluttercolour.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://zh.wikipedia.org/wiki/%E9%95%B7%E6%B4%B2%E9%A3%84%E8%89%B2%E5%B7%A1%E9%81%8A",
+          "local_path": "./generated\\cheungchau_refs\\elem_piu_sik_parade.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 6,
+      "source_scene_id": "s_06",
+      "branch_id": "B",
+      "speaker": "narrator",
+      "time_of_day": "afternoon",
+      "upper_panel": {
+        "camera_shot": "medium wide shot",
+        "action": "Ben and Mommy Bao at a safe craft table making small white buns with soft dough; a baker stands visibly behind the table, full upper body with head, shoulders, torso and attached arms, smiling; bowls of flour and dough rest on the table, warm bakery colours, afternoon light, both characters grounded at the table",
+        "mood": "playful and warm"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot",
+        "action": "Ben holds up a little white bun he made with both attached hands, flour on his nose, beaming with happiness; Mommy Bao smiles beside him at the table, her hands resting on the tabletop; the baker behind the table smiles, bowls and dough on the table, warm bakery colours, afternoon light",
+        "mood": "proud and happy"
+      },
+      "overlay_text": {
+        "zh-TW": "我做的小包子",
+        "zh-CN": "我做的小包子",
+        "en": "My little bun",
+        "pt": "O meu pãozinho"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "小包選了做小麵包。他搓呀搓，做出一個白白的小包子，真開心。",
+        "zh-CN": "小包选了做小面包。他搓呀搓，做出一个白白的小包子，真开心。",
+        "en": "Ben chooses to make little buns. He rolls and pats the dough into a white bun. He is so happy.",
+        "pt": "O Ben escolhe fazer pãezinhos. Ele amassa e molda a massa até fazer um pão branquinho. Que feliz!"
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (afternoon): warm sunny late-afternoon golden-tinted daylight, gentle soft shadows; BOTH upper and lower panels share the exact same warm afternoon lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): medium wide shot — Ben and Mommy Bao at a safe craft table making small white buns with soft dough; a baker stands visibly behind the table, full upper body with head, shoulders, torso and attached arms, smiling; bowls of flour and dough rest on the table, warm bakery colours, afternoon light, both characters grounded at the table (mood: playful and warm). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot — Ben holds up a little white bun he made with both attached hands, flour on his nose, beaming with happiness; Mommy Bao smiles beside him at the table, her hands resting on the tabletop; the baker behind the table smiles, bowls and dough on the table, warm bakery colours, afternoon light (mood: proud and happy); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic round fluffy white Chinese steamed buns with a red circular Peace stamp on top, arranged on woven bamboo steamer trays, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_ping_on_bun"
+      ],
+      "element_references": [
+        {
+          "id": "elem_ping_on_bun",
+          "name": "Ping On Bun (平安包)",
+          "visual_focus": "round fluffy white Chinese steamed buns with a red circular Peace stamp on top, arranged on woven bamboo steamer trays",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Cheung_Chau_Ping-on_buns.jpg/960px-Cheung_Chau_Ping-on_buns.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Ping_on_bun",
+          "local_path": "./generated\\cheungchau_refs\\elem_ping_on_bun.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 7,
+      "source_scene_id": "s_07",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "sunset",
+      "upper_panel": {
+        "camera_shot": "wide establishing shot",
+        "action": "Ferry sailing home across the sea at sunset, warm orange and pink sky reflecting on the water, Cheung Chau island shrinking behind, Ben and Mommy Bao standing together on the ferry deck at natural scale, both grounded on the deck",
+        "mood": "peaceful and nostalgic"
+      },
+      "lower_panel": {
+        "camera_shot": "medium full-body shot",
+        "action": "Ben holds a small white bun in a paper bag with both attached hands and waves goodbye toward Cheung Chau with one attached arm; Mommy Bao stands beside him on the ferry deck, smiling and holding her woven straw tote; warm orange and pink sunset sky over the sea",
+        "mood": "warm and hopeful"
+      },
+      "overlay_text": {
+        "zh-TW": "一齊祈求平安",
+        "zh-CN": "一起祈求平安",
+        "en": "Wishing for peace",
+        "pt": "Desejar paz"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "太陽下山了，小包和包媽媽坐船回家。太平清醮是大家一齊祈求平安的快樂日子。",
+        "zh-CN": "太阳下山了，小包和包妈妈坐船回家。太平清醮是大家一起祈求平安的快乐日子。",
+        "en": "The sun goes down, and Ben and Mommy Bao take the ferry home. The Bun Festival is a happy day when everyone wishes for peace together.",
+        "pt": "O sol põe-se e o Ben e a Mamã Bao voltam de ferry. O Festival dos Pães é um dia feliz em que todos desejam paz juntos."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (sunset): warm orange-gold sunset sky with glowing peach-pink clouds and long golden highlights (NO blue midday sky and NO pitch-black midnight sky); BOTH upper and lower panels share the exact same golden-orange sunset lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide establishing shot — Ferry sailing home across the sea at sunset, warm orange and pink sky reflecting on the water, Cheung Chau island shrinking behind, Ben and Mommy Bao standing together on the ferry deck at natural scale, both grounded on the deck (mood: peaceful and nostalgic). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium full-body shot — Ben holds a small white bun in a paper bag with both attached hands and waves goodbye toward Cheung Chau with one attached arm; Mommy Bao stands beside him on the ferry deck, smiling and holding her woven straw tote; warm orange and pink sunset sky over the sea (mood: warm and hopeful); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic traditional Hong Kong two-deck white-and-blue island passenger ferry approaching Cheung Chau pier, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_cheung_chau_ferry"
+      ],
+      "element_references": [
+        {
+          "id": "elem_cheung_chau_ferry",
+          "name": "Cheung Chau Ferry",
+          "visual_focus": "traditional Hong Kong two-deck white-and-blue island passenger ferry approaching Cheung Chau pier",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/New_World_First_Ferry_%22Xin_Guang%22_.jpg/960px-New_World_First_Ferry_%22Xin_Guang%22_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cheung_Chau_Ferry_Pier",
+          "local_path": "./generated\\cheungchau_refs\\elem_cheung_chau_ferry.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 8,
+      "source_scene_id": "s_07",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "evening_night",
+      "upper_panel": {
+        "camera_shot": "wide establishing shot",
+        "action": "Ferry arriving at the home pier under an evening sky with soft stars and glowing lanterns, calm water, Ben and Mommy Bao standing together on the ferry deck at natural scale, both grounded on the deck, warm lantern light reflecting on the sea",
+        "mood": "calm and cosy"
+      },
+      "lower_panel": {
+        "camera_shot": "medium full-body shot",
+        "action": "Ben and Mommy Bao step onto the home pier hand in hand, Ben holding his paper bag with the little white bun in his other attached hand, both grounded on the pier planks; glowing lanterns and evening sky behind, Mommy Bao smiling down at him",
+        "mood": "content and peaceful"
+      },
+      "overlay_text": {
+        "zh-TW": "一齊祈求平安",
+        "zh-CN": "一起祈求平安",
+        "en": "Wishing for peace",
+        "pt": "Desejar paz"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "太陽下山了，小包和包媽媽坐船回家。太平清醮是大家一齊祈求平安的快樂日子。",
+        "zh-CN": "太阳下山了，小包和包妈妈坐船回家。太平清醮是大家一起祈求平安的快乐日子。",
+        "en": "The sun goes down, and Ben and Mommy Bao take the ferry home. The Bun Festival is a happy day when everyone wishes for peace together.",
+        "pt": "O sol põe-se e o Ben e a Mamã Bao voltam de ferry. O Festival dos Pães é um dia feliz em que todos desejam paz juntos."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (evening_night): deep indigo-purple twilight starry night sky lit warmly by glowing golden lanterns and house windows (NO bright sunrise, NO bright orange sunset, NO daytime blue sky); BOTH upper and lower panels share the exact same starry evening lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide establishing shot — Ferry arriving at the home pier under an evening sky with soft stars and glowing lanterns, calm water, Ben and Mommy Bao standing together on the ferry deck at natural scale, both grounded on the deck, warm lantern light reflecting on the sea (mood: calm and cosy). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium full-body shot — Ben and Mommy Bao step onto the home pier hand in hand, Ben holding his paper bag with the little white bun in his other attached hand, both grounded on the pier planks; glowing lanterns and evening sky behind, Mommy Bao smiling down at him (mood: content and peaceful); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic traditional Hong Kong two-deck white-and-blue island passenger ferry approaching Cheung Chau pier, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_cheung_chau_ferry"
+      ],
+      "element_references": [
+        {
+          "id": "elem_cheung_chau_ferry",
+          "name": "Cheung Chau Ferry",
+          "visual_focus": "traditional Hong Kong two-deck white-and-blue island passenger ferry approaching Cheung Chau pier",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/New_World_First_Ferry_%22Xin_Guang%22_.jpg/960px-New_World_First_Ferry_%22Xin_Guang%22_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cheung_Chau_Ferry_Pier",
+          "local_path": "./generated\\cheungchau_refs\\elem_cheung_chau_ferry.jpg"
+        }
+      ]
+    }
+  ],
+  "element_image_search": {
+    "provider": "live_image_search",
+    "search_used": true,
+    "download_dir": "./generated\\cheungchau_refs",
+    "fetched_at": "2026-12-24T05:25:51Z",
+    "warnings": []
+  },
+  "validation": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "safety_flags": [],
+    "stage2_compliance": {
+      "stage": 2,
+      "name": "pre_illustration_safety",
+      "passed": true,
+      "flags": [],
+      "rules_checked": [
+        "unsafe_climbing",
+        "fire_hazard",
+        "sharp_weapon",
+        "scary_content"
+      ]
+    },
+    "stats": {
+      "page_count": 8,
+      "expected_pages": 8,
+      "prompts_complete": "8/8",
+      "aspect_ratio": "0.65:1",
+      "target_dimensions": "832x1280",
+      "split_type": "vertical_two_panel_comic",
+      "safety_flags_count": 0,
+      "time_progression_valid": true,
+      "has_character_sheet_prompt": true,
+      "element_references_count": 4,
+      "pages_with_element_refs": 8
+    }
+  }
+}

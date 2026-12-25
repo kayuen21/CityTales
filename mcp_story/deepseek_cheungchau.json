@@ -1,0 +1,426 @@
+{
+  "story_id": "cheung-chau-bun-festival",
+  "theme": "長洲太平清醮",
+  "age_band": "3-6",
+  "target_languages": [
+    "zh-TW",
+    "en",
+    "pt"
+  ],
+  "include_branch": true,
+  "title": {
+    "zh-TW": "長洲太平清醮：小包的奇妙旅程",
+    "en": "Cheung Chau Bun Festival: Little Bun's Big Adventure",
+    "pt": "Festival dos Pães de Cheung Chau: A Grande Aventura do Pãozinho"
+  },
+  "characters": [
+    {
+      "id": "little_bun",
+      "name": {
+        "zh-TW": "小包",
+        "en": "Little Bun",
+        "pt": "Pãozinho"
+      },
+      "role": "protagonist",
+      "visual_traits": "A small, round, fluffy white steamed bun with a cheerful face, tiny arms and legs, wearing a red ribbon around its middle. Always smiling and curious."
+    },
+    {
+      "id": "grandma_li",
+      "name": {
+        "zh-TW": "李婆婆",
+        "en": "Grandma Li",
+        "pt": "Vovó Li"
+      },
+      "role": "guide",
+      "visual_traits": "An elderly woman with kind eyes, silver hair in a bun, wearing a traditional blue floral shirt and carrying a woven bamboo basket. She walks with a gentle smile and holds Little Bun's hand."
+    }
+  ],
+  "outline": {
+    "hook": {
+      "zh-TW": "小包醒來，發現自己在長洲的太平清醮，四周都是高高的包山和彩旗。",
+      "en": "Little Bun wakes up at the Cheung Chau Bun Festival, surrounded by tall bun towers and colourful flags.",
+      "pt": "Pãozinho acorda no Festival dos Pães de Cheung Chau, rodeado por torres de pães e bandeiras coloridas."
+    },
+    "setting": {
+      "zh-TW": "長洲島上，太平清醮期間，街道掛滿燈籠，人們準備慶祝。",
+      "en": "On Cheung Chau island during the Bun Festival, streets are filled with lanterns and people getting ready to celebrate.",
+      "pt": "Na ilha de Cheung Chau durante o Festival dos Pães, as ruas estão cheias de lanternas e pessoas se preparando para celebrar."
+    },
+    "journey": {
+      "zh-TW": "小包和李婆婆一起走過包山、看飄色巡遊，並學習分享平安包。",
+      "en": "Little Bun and Grandma Li walk past bun towers, watch the Piu Sik parade, and learn to share lucky buns.",
+      "pt": "Pãozinho e Vovó Li passam pelas torres de pães, assistem ao desfile Piu Sik e aprendem a compartilhar pães da sorte."
+    },
+    "choice_moment": {
+      "zh-TW": "小包可以選擇爬上包山看看，或者留在下面聽婆婆說故事。",
+      "en": "Little Bun can choose to climb the bun tower to look around, or stay below and listen to Grandma's story.",
+      "pt": "Pãozinho pode escolher subir na torre de pães para olhar em volta, ou ficar embaixo e ouvir a história da Vovó."
+    },
+    "takeaway": {
+      "zh-TW": "太平清醮是分享快樂和祝福的節日，大家一起慶祝最開心。",
+      "en": "The Bun Festival is a time for sharing joy and blessings, and celebrating together is the best part.",
+      "pt": "O Festival dos Pães é um momento para compartilhar alegria e bênçãos, e celebrar juntos é a melhor parte."
+    }
+  },
+  "pages": [
+    {
+      "page_no": 1,
+      "scene_id": "s_01",
+      "speaker": "narrator",
+      "illustration_brief": "A sunny morning on Cheung Chau island. Little Bun, a round white bun character with a red ribbon, wakes up on a soft cloud-like bed of flour. In the background, tall bamboo towers covered with buns (bun towers) and colourful flags are visible. No text in image.",
+      "full_text": {
+        "zh-TW": "小包醒來了！這裡是長洲，到處都是高高的包山和彩旗。",
+        "en": "Little Bun wakes up! This is Cheung Chau, full of tall bun towers and colourful flags.",
+        "pt": "Pãozinho acordou! Esta é Cheung Chau, cheia de torres de pães e bandeiras coloridas."
+      },
+      "image_text": {
+        "zh-TW": "小包醒來了！",
+        "en": "Little Bun wakes up!",
+        "pt": "Pãozinho acordou!"
+      }
+    },
+    {
+      "page_no": 2,
+      "scene_id": "s_02",
+      "speaker": "grandma_li",
+      "illustration_brief": "Grandma Li, an elderly woman with silver hair in a bun and a blue floral shirt, smiles warmly and holds Little Bun's hand. They stand on a street decorated with red lanterns. In the background, people are preparing for the festival. No text in image.",
+      "full_text": {
+        "zh-TW": "李婆婆笑著說：「小包，今天是太平清醮，我們一起去看看吧！」",
+        "en": "Grandma Li smiles and says, 'Little Bun, today is the Bun Festival. Let's go and see!'",
+        "pt": "Vovó Li sorri e diz: 'Pãozinho, hoje é o Festival dos Pães. Vamos ver!'"
+      },
+      "image_text": {
+        "zh-TW": "我們去看看吧！",
+        "en": "Let's go and see!",
+        "pt": "Vamos ver!"
+      }
+    },
+    {
+      "page_no": 3,
+      "scene_id": "s_03",
+      "speaker": "narrator",
+      "illustration_brief": "Little Bun and Grandma Li walk past a tall bun tower made of bamboo and covered with white steamed buns. Children are looking up in wonder. Colourful flags flutter. No text in image.",
+      "full_text": {
+        "zh-TW": "他們走過高高的包山，包山上掛滿了白白胖胖的包子。",
+        "en": "They walk past a tall bun tower covered with fluffy white buns.",
+        "pt": "Eles passam por uma torre alta coberta de pães brancos e fofinhos."
+      },
+      "image_text": {
+        "zh-TW": "高高的包山！",
+        "en": "Tall bun tower!",
+        "pt": "Torre de pães!"
+      }
+    },
+    {
+      "page_no": 4,
+      "scene_id": "s_04",
+      "speaker": "narrator",
+      "illustration_brief": "A colourful Piu Sik parade with children dressed in costumes standing on small platforms carried by people. Little Bun and Grandma Li watch from the side, clapping. No text in image.",
+      "full_text": {
+        "zh-TW": "飄色巡遊開始了！小朋友穿著漂亮衣服，站在高高的架子上。",
+        "en": "The Piu Sik parade begins! Children in pretty costumes stand on high platforms.",
+        "pt": "O desfile Piu Sik começa! Crianças com roupas bonitas ficam em plataformas altas."
+      },
+      "image_text": {
+        "zh-TW": "飄色巡遊！",
+        "en": "Piu Sik parade!",
+        "pt": "Desfile Piu Sik!"
+      }
+    },
+    {
+      "page_no": 5,
+      "scene_id": "s_05",
+      "speaker": "little_bun",
+      "illustration_brief": "Little Bun looks up at the bun tower with curiosity, then looks at Grandma Li who is sitting on a bench. A gentle choice moment: Little Bun points at the tower, then at Grandma. No text in image.",
+      "full_text": {
+        "zh-TW": "小包想：我可以爬上包山看看，還是留在下面聽婆婆說故事呢？",
+        "en": "Little Bun wonders: should I climb the bun tower to look around, or stay below and listen to Grandma's story?",
+        "pt": "Pãozinho pensa: devo subir na torre de pães para olhar em volta, ou ficar embaixo e ouvir a história da Vovó?"
+      },
+      "image_text": {
+        "zh-TW": "選哪個好呢？",
+        "en": "Which should I choose?",
+        "pt": "Qual escolher?"
+      },
+      "choice": {
+        "prompt": {
+          "zh-TW": "小包，你想怎麼做？",
+          "en": "Little Bun, what would you like to do?",
+          "pt": "Pãozinho, o que você gostaria de fazer?"
+        },
+        "options": [
+          {
+            "id": "climb",
+            "label": {
+              "zh-TW": "爬上包山看看",
+              "en": "Climb the bun tower",
+              "pt": "Subir na torre de pães"
+            },
+            "target_branch_id": "A"
+          },
+          {
+            "id": "listen",
+            "label": {
+              "zh-TW": "留下來聽故事",
+              "en": "Stay and listen to a story",
+              "pt": "Ficar e ouvir uma história"
+            },
+            "target_branch_id": "B"
+          }
+        ]
+      }
+    },
+    {
+      "page_no": 6,
+      "scene_id": "s_06",
+      "speaker": "narrator",
+      "branch_id": "A",
+      "illustration_brief": "Little Bun climbs up the bun tower with Grandma Li watching from below, smiling. Little Bun looks out over the festival from the top, seeing lanterns and happy people. No text in image.",
+      "full_text": {
+        "zh-TW": "小包爬上包山，看到整個長洲都在慶祝，真熱鬧！",
+        "en": "Little Bun climbs the bun tower and sees all of Cheung Chau celebrating. How lively!",
+        "pt": "Pãozinho sobe na torre de pães e vê toda Cheung Chau celebrando. Que animado!"
+      },
+      "image_text": {
+        "zh-TW": "好熱鬧啊！",
+        "en": "So lively!",
+        "pt": "Que animado!"
+      }
+    },
+    {
+      "page_no": 6,
+      "scene_id": "s_06",
+      "speaker": "narrator",
+      "branch_id": "B",
+      "illustration_brief": "Little Bun sits next to Grandma Li on a bench under a tree. Grandma Li tells a story with hand gestures. Little Bun listens with wide eyes. No text in image.",
+      "full_text": {
+        "zh-TW": "小包留下來，聽婆婆說太平清醮的故事，好有趣！",
+        "en": "Little Bun stays and listens to Grandma tell the story of the Bun Festival. How interesting!",
+        "pt": "Pãozinho fica e ouve a Vovó contar a história do Festival dos Pães. Que interessante!"
+      },
+      "image_text": {
+        "zh-TW": "故事真好聽！",
+        "en": "What a nice story!",
+        "pt": "Que história boa!"
+      }
+    },
+    {
+      "page_no": 7,
+      "scene_id": "s_07",
+      "speaker": "narrator",
+      "illustration_brief": "Little Bun and Grandma Li share lucky buns (white buns with a red stamp) with other children. Everyone is smiling. In the background, the bun towers and lanterns glow. No text in image.",
+      "full_text": {
+        "zh-TW": "他們一起分享平安包，祝福大家都平安快樂。",
+        "en": "They share lucky buns together, wishing everyone peace and happiness.",
+        "pt": "Eles compartilham pães da sorte, desejando paz e felicidade a todos."
+      },
+      "image_text": {
+        "zh-TW": "分享平安包！",
+        "en": "Share lucky buns!",
+        "pt": "Compartilhar pães da sorte!"
+      }
+    }
+  ],
+  "provider": "deepseek",
+  "source_mode": "deepseek:deepseek-chat",
+  "whole_story": {
+    "zh-TW": "長洲太平清醮：小包的奇妙旅程\n\n小包醒來了！這裡是長洲，到處都是高高的包山和彩旗。\n\n李婆婆笑著說：「小包，今天是太平清醮，我們一起去看看吧！」\n\n他們走過高高的包山，包山上掛滿了白白胖胖的包子。\n\n飄色巡遊開始了！小朋友穿著漂亮衣服，站在高高的架子上。\n\n小包想：我可以爬上包山看看，還是留在下面聽婆婆說故事呢？\n\n[結局分支 A] 小包爬上包山，看到整個長洲都在慶祝，真熱鬧！\n\n[結局分支 B] 小包留下來，聽婆婆說太平清醮的故事，好有趣！\n\n他們一起分享平安包，祝福大家都平安快樂。",
+    "en": "Cheung Chau Bun Festival: Little Bun's Big Adventure\n\nLittle Bun wakes up! This is Cheung Chau, full of tall bun towers and colourful flags.\n\nGrandma Li smiles and says, 'Little Bun, today is the Bun Festival. Let's go and see!'\n\nThey walk past a tall bun tower covered with fluffy white buns.\n\nThe Piu Sik parade begins! Children in pretty costumes stand on high platforms.\n\nLittle Bun wonders: should I climb the bun tower to look around, or stay below and listen to Grandma's story?\n\n[Branch A] Little Bun climbs the bun tower and sees all of Cheung Chau celebrating. How lively!\n\n[Branch B] Little Bun stays and listens to Grandma tell the story of the Bun Festival. How interesting!\n\nThey share lucky buns together, wishing everyone peace and happiness.",
+    "pt": "Festival dos Pães de Cheung Chau: A Grande Aventura do Pãozinho\n\nPãozinho acordou! Esta é Cheung Chau, cheia de torres de pães e bandeiras coloridas.\n\nVovó Li sorri e diz: 'Pãozinho, hoje é o Festival dos Pães. Vamos ver!'\n\nEles passam por uma torre alta coberta de pães brancos e fofinhos.\n\nO desfile Piu Sik começa! Crianças com roupas bonitas ficam em plataformas altas.\n\nPãozinho pensa: devo subir na torre de pães para olhar em volta, ou ficar embaixo e ouvir a história da Vovó?\n\n[Ramo A] Pãozinho sobe na torre de pães e vê toda Cheung Chau celebrando. Que animado!\n\n[Ramo B] Pãozinho fica e ouve a Vovó contar a história do Festival dos Pães. Que interessante!\n\nEles compartilham pães da sorte, desejando paz e felicidade a todos."
+  },
+  "image_texts": {
+    "zh-TW": [
+      {
+        "page_no": 1,
+        "scene_id": "s_01",
+        "branch_id": null,
+        "text": "小包醒來了！"
+      },
+      {
+        "page_no": 2,
+        "scene_id": "s_02",
+        "branch_id": null,
+        "text": "我們去看看吧！"
+      },
+      {
+        "page_no": 3,
+        "scene_id": "s_03",
+        "branch_id": null,
+        "text": "高高的包山！"
+      },
+      {
+        "page_no": 4,
+        "scene_id": "s_04",
+        "branch_id": null,
+        "text": "飄色巡遊！"
+      },
+      {
+        "page_no": 5,
+        "scene_id": "s_05",
+        "branch_id": null,
+        "text": "選哪個好呢？"
+      },
+      {
+        "page_no": 6,
+        "scene_id": "s_06",
+        "branch_id": "A",
+        "text": "好熱鬧啊！"
+      },
+      {
+        "page_no": 6,
+        "scene_id": "s_06",
+        "branch_id": "B",
+        "text": "故事真好聽！"
+      },
+      {
+        "page_no": 7,
+        "scene_id": "s_07",
+        "branch_id": null,
+        "text": "分享平安包！"
+      }
+    ],
+    "en": [
+      {
+        "page_no": 1,
+        "scene_id": "s_01",
+        "branch_id": null,
+        "text": "Little Bun wakes up!"
+      },
+      {
+        "page_no": 2,
+        "scene_id": "s_02",
+        "branch_id": null,
+        "text": "Let's go and see!"
+      },
+      {
+        "page_no": 3,
+        "scene_id": "s_03",
+        "branch_id": null,
+        "text": "Tall bun tower!"
+      },
+      {
+        "page_no": 4,
+        "scene_id": "s_04",
+        "branch_id": null,
+        "text": "Piu Sik parade!"
+      },
+      {
+        "page_no": 5,
+        "scene_id": "s_05",
+        "branch_id": null,
+        "text": "Which should I choose?"
+      },
+      {
+        "page_no": 6,
+        "scene_id": "s_06",
+        "branch_id": "A",
+        "text": "So lively!"
+      },
+      {
+        "page_no": 6,
+        "scene_id": "s_06",
+        "branch_id": "B",
+        "text": "What a nice story!"
+      },
+      {
+        "page_no": 7,
+        "scene_id": "s_07",
+        "branch_id": null,
+        "text": "Share lucky buns!"
+      }
+    ],
+    "pt": [
+      {
+        "page_no": 1,
+        "scene_id": "s_01",
+        "branch_id": null,
+        "text": "Pãozinho acordou!"
+      },
+      {
+        "page_no": 2,
+        "scene_id": "s_02",
+        "branch_id": null,
+        "text": "Vamos ver!"
+      },
+      {
+        "page_no": 3,
+        "scene_id": "s_03",
+        "branch_id": null,
+        "text": "Torre de pães!"
+      },
+      {
+        "page_no": 4,
+        "scene_id": "s_04",
+        "branch_id": null,
+        "text": "Desfile Piu Sik!"
+      },
+      {
+        "page_no": 5,
+        "scene_id": "s_05",
+        "branch_id": null,
+        "text": "Qual escolher?"
+      },
+      {
+        "page_no": 6,
+        "scene_id": "s_06",
+        "branch_id": "A",
+        "text": "Que animado!"
+      },
+      {
+        "page_no": 6,
+        "scene_id": "s_06",
+        "branch_id": "B",
+        "text": "Que história boa!"
+      },
+      {
+        "page_no": 7,
+        "scene_id": "s_07",
+        "branch_id": null,
+        "text": "Compartilhar pães da sorte!"
+      }
+    ]
+  },
+  "validation": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+      "Page 5 has a long sentence in 'en' (20 words > recommended 16).",
+      "Page 5 has a long sentence in 'pt' (21 words > recommended 16)."
+    ],
+    "stats": {
+      "page_count": 8,
+      "branch_count": 2,
+      "choice_count": 1,
+      "overlay_checks_passed": "24/24",
+      "languages": {
+        "zh-TW": {
+          "unit": "chars",
+          "whole_story_length": 193,
+          "total_page_full_length": 172,
+          "max_image_text_length": 6,
+          "image_text_budget": 18,
+          "avg_sentence_length": 17.2,
+          "sentence_budget": 26
+        },
+        "en": {
+          "unit": "words",
+          "whole_story_length": 130,
+          "total_page_full_length": 118,
+          "max_image_text_length": 4,
+          "image_text_budget": 12,
+          "avg_sentence_length": 9.7,
+          "sentence_budget": 16
+        },
+        "pt": {
+          "unit": "words",
+          "whole_story_length": 129,
+          "total_page_full_length": 114,
+          "max_image_text_length": 4,
+          "image_text_budget": 12,
+          "avg_sentence_length": 9.6,
+          "sentence_budget": 16
+        }
+      }
+    }
+  }
+}

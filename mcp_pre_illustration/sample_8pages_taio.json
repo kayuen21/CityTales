@@ -1,0 +1,635 @@
+{
+  "story_id": "tai-o-stilt-houses-ben-and-mommy-bao",
+  "theme": "大澳棚屋",
+  "age_band": "3-6",
+  "target_languages": [
+    "zh-TW",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "title": {
+    "zh-TW": "小包的大澳棚屋小旅行",
+    "zh-CN": "小包的大澳棚屋小旅行",
+    "en": "Ben's Little Tai O Stilt-House Trip",
+    "pt": "A Pequena Viagem do Ben às Casas sobre Estacas de Tai O"
+  },
+  "provider": "deepseek",
+  "source_mode": "deepseek:deepseek-chat",
+  "page_count": 8,
+  "comic_layout": {
+    "aspect_ratio": "0.65:1",
+    "width_to_height": 0.65,
+    "target_width": 832,
+    "target_height": 1280,
+    "api_fallback_ratio": "2:3",
+    "split_type": "vertical_two_panel_comic",
+    "upper_panel_ratio": 0.48,
+    "gutter_ratio": 0.04,
+    "lower_panel_ratio": 0.48,
+    "lower_safe_zone_ratio": 0.2,
+    "gutter_style": "clean crisp white horizontal comic gutter with rounded panel borders",
+    "text_overlay_strategy": "programmatic_safe_zone_overlay"
+  },
+  "image_style": {
+    "id": "citytales_cartoon_v1",
+    "tags": [
+      "childish",
+      "colourful",
+      "cartoon"
+    ],
+    "style_prompt": "Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), warm joyful lighting, cute expressive cartoon proportions, clean storybook background, NO text, NO letters, NO speech bubbles, NO empty speech bubbles, NO watermarks inside the image.",
+    "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons"
+  },
+  "character_sheet_prompt": "Character design turnaround reference sheet on a clean plain white background, Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), warm joyful lighting, cute expressive cartoon proportions, clean storybook background, NO text, NO letters, NO speech bubbles, NO empty speech bubbles, NO watermarks inside the image. Show both characters standing side by side at accurate height ratio (Mommy Bao is about twice as tall as Ben), including front view, three-quarter view, happy smiling expression, and curious excited expression. CHARACTER 1 — Adorable 5-year-old Hong Kong cartoon boy named Ben (小包), round chubby rosy cheeks, big sparkling dark-brown eyes, cheerful wide smile, neat short dark-brown hair with one playful little tuft on top; wearing a bright sunshine-yellow hooded vest with a tiny smiling white steamed-bun pin on the chest over a sky-blue and white striped T-shirt, coral-orange shorts, small mint-teal backpack, and bright red sneakers. CHARACTER 2 — Warm, loving Hong Kong cartoon mother in her early 30s named Mommy Bao (包媽媽), kind smiling eyes, gentle rosy cheeks, shoulder-length dark-brown hair tied in a soft low ponytail with a bright coral-red ribbon scrunchie; wearing a cheerful mint-green knitted cardigan over a cream rounded-collar blouse, warm mustard-yellow knee-length skirt, woven straw tote bag, and comfortable chestnut-brown flat shoes. Keep outfits, hair, colours, bun pin, coral ribbon scrunchie, and proportions 100% consistent across all poses.",
+  "characters": [
+    {
+      "id": "char_ben",
+      "name": {
+        "zh-TW": "小包",
+        "zh-CN": "小包",
+        "en": "Ben",
+        "pt": "Ben"
+      },
+      "role": "protagonist",
+      "visual_traits": "Adorable 5-year-old Hong Kong cartoon boy named Ben (小包), round chubby rosy cheeks, big sparkling dark-brown eyes, cheerful wide smile, neat short dark-brown hair with one playful little tuft on top; wearing a bright sunshine-yellow hooded vest with a tiny smiling white steamed-bun pin on the chest over a sky-blue and white striped T-shirt, coral-orange shorts, small mint-teal backpack, and bright red sneakers.",
+      "short_anchor": "Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers)"
+    },
+    {
+      "id": "char_mom",
+      "name": {
+        "zh-TW": "包媽媽",
+        "zh-CN": "包妈妈",
+        "en": "Mommy Bao",
+        "pt": "Mamã Bao"
+      },
+      "role": "mom",
+      "visual_traits": "Warm, loving Hong Kong cartoon mother in her early 30s named Mommy Bao (包媽媽), kind smiling eyes, gentle rosy cheeks, shoulder-length dark-brown hair tied in a soft low ponytail with a bright coral-red ribbon scrunchie; wearing a cheerful mint-green knitted cardigan over a cream rounded-collar blouse, warm mustard-yellow knee-length skirt, woven straw tote bag, and comfortable chestnut-brown flat shoes.",
+      "short_anchor": "Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats)"
+    }
+  ],
+  "element_references": [
+    {
+      "id": "elem_tai_o_stilt_houses",
+      "name": "Tai O Stilt Houses (大澳棚屋)",
+      "visual_focus": "traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways",
+      "page_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "search_queries": [
+        "en:Tai O"
+      ],
+      "images": [
+        {
+          "title": "Tai O",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_tai_o_hong_kong_2013.jpg/960px-1_tai_o_hong_kong_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Tai_O",
+          "width": 640,
+          "height": 427,
+          "summary": "Tai O (Chinese: 大澳; Jyutping: daai6 ou3; Cantonese Yale: Daaih’Ou) is a fishing town, partly located on an island of the same name, on the western side of Lantau Island in Hong Kong. The village name means large inlet, referring...",
+          "source": "wikipedia_pageimages_en",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_stilt_houses.jpg"
+        },
+        {
+          "title": "Old Tai O Police Station",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Old_Tai_O_Police_Station_201302.JPG/960px-Old_Tai_O_Police_Station_201302.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Old_Tai_O_Police_Station",
+          "width": 640,
+          "height": 480,
+          "summary": "The Old Tai O Police Station is a former police station in Hong Kong. It is located on the small hill next to Tai O Ferry Pier, at the south-western tip of Tai O, which can be considered the most westerly point within Hong...",
+          "source": "wikipedia_pageimages_en"
+        }
+      ],
+      "selected_image": {
+        "title": "Tai O",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_tai_o_hong_kong_2013.jpg/960px-1_tai_o_hong_kong_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page_url": "https://en.wikipedia.org/wiki/Tai_O",
+        "width": 640,
+        "height": 427,
+        "summary": "Tai O (Chinese: 大澳; Jyutping: daai6 ou3; Cantonese Yale: Daaih’Ou) is a fishing town, partly located on an island of the same name, on the western side of Lantau Island in Hong Kong. The village name means large inlet, referring...",
+        "source": "wikipedia_pageimages_en",
+        "local_path": "./generated\\taio_refs\\elem_tai_o_stilt_houses.jpg"
+      },
+      "local_path": "./generated\\taio_refs\\elem_tai_o_stilt_houses.jpg"
+    },
+    {
+      "id": "elem_tai_o_sampan",
+      "name": "Tai O Sampan Boat",
+      "visual_focus": "small colourful wooden fishing sampan boat gliding gently between stilt houses",
+      "page_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "search_queries": [
+        "en:Sampan"
+      ],
+      "images": [
+        {
+          "title": "Sampan",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/YangtzeSampan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://en.wikipedia.org/wiki/Sampan",
+          "width": 800,
+          "height": 400,
+          "summary": "A sampan is a relatively flat-bottomed wooden boat found in East, Southeast, and South Asia. It is possibly of Chinese or Austronesian origin. Some sampans include a small shelter on board and may be used as a permanent habitation...",
+          "source": "wikipedia_pageimages_en",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_sampan.jpg"
+        },
+        {
+          "title": "Dayung Sampan",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Perahu_Nelayan_Tradisional.jpg/960px-Perahu_Nelayan_Tradisional.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Dayung_Sampan",
+          "width": 640,
+          "height": 427,
+          "summary": "\"Dayung Sampan\" is an Indonesian folk song originating from Banten, commonly associated with Betawi and Peranakan Benteng culture. It's popular in Indonesia and Singapore.",
+          "source": "wikipedia_pageimages_en"
+        }
+      ],
+      "selected_image": {
+        "title": "Sampan",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/YangtzeSampan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page_url": "https://en.wikipedia.org/wiki/Sampan",
+        "width": 800,
+        "height": 400,
+        "summary": "A sampan is a relatively flat-bottomed wooden boat found in East, Southeast, and South Asia. It is possibly of Chinese or Austronesian origin. Some sampans include a small shelter on board and may be used as a permanent habitation...",
+        "source": "wikipedia_pageimages_en",
+        "local_path": "./generated\\taio_refs\\elem_tai_o_sampan.jpg"
+      },
+      "local_path": "./generated\\taio_refs\\elem_tai_o_sampan.jpg"
+    }
+  ],
+  "pages": [
+    {
+      "page_no": 1,
+      "source_scene_id": "s_01",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "morning",
+      "upper_panel": {
+        "camera_shot": "wide establishing shot",
+        "action": "Ben, a five-year-old boy in a yellow shirt and blue backpack, and Mommy Bao, his mother in a coral top and sun hat, sit side by side on a small blue-and-white boat on calm turquoise water. Ben points excitedly toward rows of colourful stilt houses on wooden posts lining the waterway. Bright morning sun, candy-bright cartoon colours, rounded outlines, blank awnings and clean tile facades.",
+        "mood": "excited and curious"
+      },
+      "lower_panel": {
+        "camera_shot": "medium full-body shot",
+        "action": "Ben and Mommy Bao stand safely on the boat deck, both grounded on the wooden planks. Ben leans slightly forward with a big smile as the boat glides closer to the stilt houses; Mommy Bao rests her hand on his shoulder. Colourful stilt houses on wooden posts fill the background, water sparkling below.",
+        "mood": "joyful and eager"
+      },
+      "overlay_text": {
+        "zh-TW": "坐船去大澳！",
+        "zh-CN": "坐船去大澳！",
+        "en": "Boat ride to Tai O!",
+        "pt": "Barco para Tai O!"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "今天，小包和包媽媽坐小船去大澳。水道兩旁，有一排排木柱撐起的小房子。",
+        "zh-CN": "今天，小包和包妈妈坐小船去大澳。水道两旁，有一排排木柱撑起的小房子。",
+        "en": "Today, Ben and Mommy Bao take a little boat to Tai O. Along the waterway, rows of tiny houses stand on wooden posts.",
+        "pt": "Hoje, o Ben e a Mamã Bao vão de barquinho a Tai O. Ao longo do canal, filas de casinhas assentam em postes de madeira."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (morning): bright clear morning sky, fresh soft pastel morning sunlight, crisp cheerful shadows; BOTH upper and lower panels share the exact same bright morning lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide establishing shot — Ben, a five-year-old boy in a yellow shirt and blue backpack, and Mommy Bao, his mother in a coral top and sun hat, sit side by side on a small blue-and-white boat on calm turquoise water. Ben points excitedly toward rows of colourful stilt houses on wooden posts lining the waterway. Bright morning sun, candy-bright cartoon colours, rounded outlines, blank awnings and clean tile facades. (mood: excited and curious). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium full-body shot — Ben and Mommy Bao stand safely on the boat deck, both grounded on the wooden planks. Ben leans slightly forward with a big smile as the boat glides closer to the stilt houses; Mommy Bao rests her hand on his shoulder. Colourful stilt houses on wooden posts fill the background, water sparkling below. (mood: joyful and eager); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways; small colourful wooden fishing sampan boat gliding gently between stilt houses, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_tai_o_stilt_houses",
+        "elem_tai_o_sampan"
+      ],
+      "element_references": [
+        {
+          "id": "elem_tai_o_stilt_houses",
+          "name": "Tai O Stilt Houses (大澳棚屋)",
+          "visual_focus": "traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_tai_o_hong_kong_2013.jpg/960px-1_tai_o_hong_kong_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Tai_O",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_stilt_houses.jpg"
+        },
+        {
+          "id": "elem_tai_o_sampan",
+          "name": "Tai O Sampan Boat",
+          "visual_focus": "small colourful wooden fishing sampan boat gliding gently between stilt houses",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/YangtzeSampan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://en.wikipedia.org/wiki/Sampan",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_sampan.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "source_scene_id": "s_02",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "morning",
+      "upper_panel": {
+        "camera_shot": "wide full-body shot",
+        "action": "Ben and Mommy Bao stand safely on a wooden walkway beside the waterway, both grounded on the planks. Mommy Bao holds Ben's hand as they look at a row of stilt houses with wooden ladders and small windows. A friendly boat passes by in the background. Bright morning light, warm colours, clean storybook background.",
+        "mood": "calm and welcoming"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot",
+        "action": "Ben waves softly with one hand while keeping his voice quiet, standing on the wooden walkway beside Mommy Bao. Mommy Bao smiles warmly and points gently toward the stilt houses. The friendly boat glides past behind them, water calm and bright.",
+        "mood": "gentle and respectful"
+      },
+      "overlay_text": {
+        "zh-TW": "棚屋是水上的家",
+        "zh-CN": "棚屋是水上的家",
+        "en": "Stilt houses are homes",
+        "pt": "Casas sobre a água"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "包媽媽說：「這些是棚屋，是水上人家的家。」小包輕輕揮手，不敢大聲叫。",
+        "zh-CN": "包妈妈说：「这些是棚屋，是水上人家的家。」小包轻轻挥手，不敢大声叫。",
+        "en": "Mommy Bao says, “These are stilt houses, homes on the water.” Ben waves softly and keeps his voice quiet.",
+        "pt": "A Mamã Bao diz: «Estas são casas sobre estacas, casas sobre a água.» O Ben acena devagarinho e fala baixinho."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (morning): bright clear morning sky, fresh soft pastel morning sunlight, crisp cheerful shadows; BOTH upper and lower panels share the exact same bright morning lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide full-body shot — Ben and Mommy Bao stand safely on a wooden walkway beside the waterway, both grounded on the planks. Mommy Bao holds Ben's hand as they look at a row of stilt houses with wooden ladders and small windows. A friendly boat passes by in the background. Bright morning light, warm colours, clean storybook background. (mood: calm and welcoming). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot — Ben waves softly with one hand while keeping his voice quiet, standing on the wooden walkway beside Mommy Bao. Mommy Bao smiles warmly and points gently toward the stilt houses. The friendly boat glides past behind them, water calm and bright. (mood: gentle and respectful); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways; small colourful wooden fishing sampan boat gliding gently between stilt houses, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_tai_o_stilt_houses",
+        "elem_tai_o_sampan"
+      ],
+      "element_references": [
+        {
+          "id": "elem_tai_o_stilt_houses",
+          "name": "Tai O Stilt Houses (大澳棚屋)",
+          "visual_focus": "traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_tai_o_hong_kong_2013.jpg/960px-1_tai_o_hong_kong_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Tai_O",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_stilt_houses.jpg"
+        },
+        {
+          "id": "elem_tai_o_sampan",
+          "name": "Tai O Sampan Boat",
+          "visual_focus": "small colourful wooden fishing sampan boat gliding gently between stilt houses",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/YangtzeSampan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://en.wikipedia.org/wiki/Sampan",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_sampan.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "source_scene_id": "s_03",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "daytime",
+      "upper_panel": {
+        "camera_shot": "medium full-body shot",
+        "action": "Ben and Mommy Bao stand on the wooden walkway, grounded on the planks, looking at a stilt house with a small wooden ladder and a tiny window. Ben smiles with wonder, both hands on his backpack straps. Mommy Bao stands beside him, pointing gently at the wooden posts under the house. Bright daytime sky, candy colours, rounded outlines.",
+        "mood": "wonderful and curious"
+      },
+      "lower_panel": {
+        "camera_shot": "wide full-body shot",
+        "action": "Ben and Mommy Bao stand safely on the walkway beside the stilt house, both grounded on the planks. Ben looks at the small window and the little boat floating by the door, his eyes wide with delight. Mommy Bao smiles and gestures toward the wooden posts and ladder. Calm turquoise water, bright daytime light.",
+        "mood": "delighted and observant"
+      },
+      "overlay_text": {
+        "zh-TW": "木柱和小木梯",
+        "zh-CN": "木柱和小木梯",
+        "en": "Wooden posts and ladder",
+        "pt": "Postes e escadinha"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "棚屋下面有木柱，旁邊有小木梯。小包看見窗戶，也看見門外的小船。",
+        "zh-CN": "棚屋下面有木柱，旁边有小木梯。小包看见窗户，也看见门外的小船。",
+        "en": "Under the stilt house are wooden posts, and beside it is a little ladder. Ben sees a window and a small boat by the door.",
+        "pt": "Por baixo da casa há postes de madeira e, ao lado, uma escadinha. O Ben vê uma janela e um barquinho à porta."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (daytime): bright cheerful sunny daytime sky with soft fluffy clouds, even warm daylight; BOTH upper and lower panels share the exact same daytime lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): medium full-body shot — Ben and Mommy Bao stand on the wooden walkway, grounded on the planks, looking at a stilt house with a small wooden ladder and a tiny window. Ben smiles with wonder, both hands on his backpack straps. Mommy Bao stands beside him, pointing gently at the wooden posts under the house. Bright daytime sky, candy colours, rounded outlines. (mood: wonderful and curious). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): wide full-body shot — Ben and Mommy Bao stand safely on the walkway beside the stilt house, both grounded on the planks. Ben looks at the small window and the little boat floating by the door, his eyes wide with delight. Mommy Bao smiles and gestures toward the wooden posts and ladder. Calm turquoise water, bright daytime light. (mood: delighted and observant); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways; small colourful wooden fishing sampan boat gliding gently between stilt houses, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_tai_o_stilt_houses",
+        "elem_tai_o_sampan"
+      ],
+      "element_references": [
+        {
+          "id": "elem_tai_o_stilt_houses",
+          "name": "Tai O Stilt Houses (大澳棚屋)",
+          "visual_focus": "traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_tai_o_hong_kong_2013.jpg/960px-1_tai_o_hong_kong_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Tai_O",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_stilt_houses.jpg"
+        },
+        {
+          "id": "elem_tai_o_sampan",
+          "name": "Tai O Sampan Boat",
+          "visual_focus": "small colourful wooden fishing sampan boat gliding gently between stilt houses",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/YangtzeSampan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://en.wikipedia.org/wiki/Sampan",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_sampan.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 4,
+      "source_scene_id": "s_04",
+      "branch_id": null,
+      "speaker": "char_ben",
+      "time_of_day": "daytime",
+      "upper_panel": {
+        "camera_shot": "wide full-body shot",
+        "action": "Ben stands on a safe wooden walkway with Mommy Bao, both grounded on the planks. On the left, a little boat passes on the water; on the right, a small wooden table holds blank drawing paper and colourful crayons resting solidly on the tabletop. Ben looks from the boat to the paper with a curious, happy expression. Bright daytime colours, clean storybook background.",
+        "mood": "curious and thoughtful"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot",
+        "action": "Ben stands beside Mommy Bao on the wooden walkway, tilting his head as he thinks, one finger on his chin. Mommy Bao kneels slightly to his level and smiles encouragingly. The little boat glides by on the left and the blank paper with crayons rests on the small table on the right. Bright daytime light, rounded cartoon outlines.",
+        "mood": "playful and deciding"
+      },
+      "overlay_text": {
+        "zh-TW": "先看船還是先畫畫？",
+        "zh-CN": "先看船还是先画画？",
+        "en": "Boats or drawing first?",
+        "pt": "Barcos ou desenho primeiro?"
+      },
+      "overlay_render_style": "speech_bubble",
+      "narration_snippet": {
+        "zh-TW": "小包想一想：先看小船，還是先畫棚屋呢？",
+        "zh-CN": "小包想一想：先看小船，还是先画棚屋呢？",
+        "en": "Ben wonders: should we watch the boats first, or draw the stilt houses first?",
+        "pt": "O Ben pensa: vemos primeiro os barcos ou desenhamos primeiro as casas sobre estacas?"
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (daytime): bright cheerful sunny daytime sky with soft fluffy clouds, even warm daylight; BOTH upper and lower panels share the exact same daytime lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide full-body shot — Ben stands on a safe wooden walkway with Mommy Bao, both grounded on the planks. On the left, a little boat passes on the water; on the right, a small wooden table holds blank drawing paper and colourful crayons resting solidly on the tabletop. Ben looks from the boat to the paper with a curious, happy expression. Bright daytime colours, clean storybook background. (mood: curious and thoughtful). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot — Ben stands beside Mommy Bao on the wooden walkway, tilting his head as he thinks, one finger on his chin. Mommy Bao kneels slightly to his level and smiles encouragingly. The little boat glides by on the left and the blank paper with crayons rests on the small table on the right. Bright daytime light, rounded cartoon outlines. (mood: playful and deciding); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways; small colourful wooden fishing sampan boat gliding gently between stilt houses, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_tai_o_stilt_houses",
+        "elem_tai_o_sampan"
+      ],
+      "element_references": [
+        {
+          "id": "elem_tai_o_stilt_houses",
+          "name": "Tai O Stilt Houses (大澳棚屋)",
+          "visual_focus": "traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_tai_o_hong_kong_2013.jpg/960px-1_tai_o_hong_kong_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Tai_O",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_stilt_houses.jpg"
+        },
+        {
+          "id": "elem_tai_o_sampan",
+          "name": "Tai O Sampan Boat",
+          "visual_focus": "small colourful wooden fishing sampan boat gliding gently between stilt houses",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/YangtzeSampan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://en.wikipedia.org/wiki/Sampan",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_sampan.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 5,
+      "source_scene_id": "s_05a",
+      "branch_id": "A",
+      "speaker": "narrator",
+      "time_of_day": "afternoon",
+      "upper_panel": {
+        "camera_shot": "wide full-body shot",
+        "action": "Ben and Mommy Bao stand safely on the wooden walkway, both grounded on the planks, watching a small colourful fishing boat glide past the stilt houses. Ben waves happily with one hand; Mommy Bao smiles beside him. Calm turquoise water, bright afternoon sky, rounded cartoon outlines.",
+        "mood": "happy and excited"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot",
+        "action": "Ben waves enthusiastically from the wooden walkway as the little boat glides closer. A friendly boatman, shown full upper body behind the boat rail with head, shoulders, torso and attached arms, waves back from the boat. Mommy Bao stands beside Ben, smiling warmly. Bright afternoon light, candy colours.",
+        "mood": "friendly and cheerful"
+      },
+      "overlay_text": {
+        "zh-TW": "小船慢慢開過",
+        "zh-CN": "小船慢慢开过",
+        "en": "Little boat glides by",
+        "pt": "Barquinho a passar"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "小包選了看小船。小船慢慢開過，船上的人向小包揮手。",
+        "zh-CN": "小包选了看小船。小船慢慢开过，船上的人向小包挥手。",
+        "en": "Ben chooses to watch the boats. A little boat glides slowly by, and the people on it wave to Ben.",
+        "pt": "O Ben escolhe ver os barcos. Um barquinho passa devagar e as pessoas lá dentro acenam ao Ben."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (afternoon): warm sunny late-afternoon golden-tinted daylight, gentle soft shadows; BOTH upper and lower panels share the exact same warm afternoon lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide full-body shot — Ben and Mommy Bao stand safely on the wooden walkway, both grounded on the planks, watching a small colourful fishing boat glide past the stilt houses. Ben waves happily with one hand; Mommy Bao smiles beside him. Calm turquoise water, bright afternoon sky, rounded cartoon outlines. (mood: happy and excited). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot — Ben waves enthusiastically from the wooden walkway as the little boat glides closer. A friendly boatman, shown full upper body behind the boat rail with head, shoulders, torso and attached arms, waves back from the boat. Mommy Bao stands beside Ben, smiling warmly. Bright afternoon light, candy colours. (mood: friendly and cheerful); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways; small colourful wooden fishing sampan boat gliding gently between stilt houses, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_tai_o_stilt_houses",
+        "elem_tai_o_sampan"
+      ],
+      "element_references": [
+        {
+          "id": "elem_tai_o_stilt_houses",
+          "name": "Tai O Stilt Houses (大澳棚屋)",
+          "visual_focus": "traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_tai_o_hong_kong_2013.jpg/960px-1_tai_o_hong_kong_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Tai_O",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_stilt_houses.jpg"
+        },
+        {
+          "id": "elem_tai_o_sampan",
+          "name": "Tai O Sampan Boat",
+          "visual_focus": "small colourful wooden fishing sampan boat gliding gently between stilt houses",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/YangtzeSampan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://en.wikipedia.org/wiki/Sampan",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_sampan.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 6,
+      "source_scene_id": "s_06",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "afternoon",
+      "upper_panel": {
+        "camera_shot": "medium full-body shot",
+        "action": "Ben and Mommy Bao sit safely on a wooden bench by the waterway, both grounded on the bench. Ben holds a crayon in his attached hand and draws a colourful picture of stilt houses on paper resting on his lap. Mommy Bao watches warmly beside him. Bright afternoon colours, clean storybook background.",
+        "mood": "focused and happy"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot",
+        "action": "Ben sits on the bench beside Mommy Bao, proudly holding up his finished drawing of stilt houses and a little boat. Mommy Bao smiles and gently pats his shoulder. The drawing paper and crayons rest solidly on the bench between them. Bright afternoon light, rounded cartoon outlines.",
+        "mood": "proud and loving"
+      },
+      "overlay_text": {
+        "zh-TW": "輕輕看，好好愛護",
+        "zh-CN": "轻轻看，好好爱护",
+        "en": "Look gently, care kindly",
+        "pt": "Olhar com carinho"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "小包畫下棚屋，也畫下小船。包媽媽說：「我們輕輕看，好好愛護它們。」",
+        "zh-CN": "小包画下棚屋，也画下小船。包妈妈说：「我们轻轻看，好好爱护它们。」",
+        "en": "Ben draws the stilt houses and the little boat. Mommy Bao says, “We look gently and take good care of them.”",
+        "pt": "O Ben desenha as casas sobre estacas e o barquinho. A Mamã Bao diz: «Olhamos com carinho e cuidamos bem delas.»"
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (afternoon): warm sunny late-afternoon golden-tinted daylight, gentle soft shadows; BOTH upper and lower panels share the exact same warm afternoon lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): medium full-body shot — Ben and Mommy Bao sit safely on a wooden bench by the waterway, both grounded on the bench. Ben holds a crayon in his attached hand and draws a colourful picture of stilt houses on paper resting on his lap. Mommy Bao watches warmly beside him. Bright afternoon colours, clean storybook background. (mood: focused and happy). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot — Ben sits on the bench beside Mommy Bao, proudly holding up his finished drawing of stilt houses and a little boat. Mommy Bao smiles and gently pats his shoulder. The drawing paper and crayons rest solidly on the bench between them. Bright afternoon light, rounded cartoon outlines. (mood: proud and loving); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways; small colourful wooden fishing sampan boat gliding gently between stilt houses, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_tai_o_stilt_houses",
+        "elem_tai_o_sampan"
+      ],
+      "element_references": [
+        {
+          "id": "elem_tai_o_stilt_houses",
+          "name": "Tai O Stilt Houses (大澳棚屋)",
+          "visual_focus": "traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_tai_o_hong_kong_2013.jpg/960px-1_tai_o_hong_kong_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Tai_O",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_stilt_houses.jpg"
+        },
+        {
+          "id": "elem_tai_o_sampan",
+          "name": "Tai O Sampan Boat",
+          "visual_focus": "small colourful wooden fishing sampan boat gliding gently between stilt houses",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/YangtzeSampan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://en.wikipedia.org/wiki/Sampan",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_sampan.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 7,
+      "source_scene_id": "s_05b",
+      "branch_id": "B",
+      "speaker": "narrator",
+      "time_of_day": "afternoon",
+      "upper_panel": {
+        "camera_shot": "medium full-body shot",
+        "action": "Ben and Mommy Bao sit safely at a small wooden table by the waterway, both grounded on their chairs. Ben holds a crayon in his attached hand and draws a colourful picture of stilt houses on paper resting on the tabletop. Mommy Bao watches warmly beside him. Stilt houses visible in the background, bright afternoon colours.",
+        "mood": "focused and creative"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot",
+        "action": "Ben sits at the small table beside Mommy Bao, smiling proudly as he shows his drawing of wooden posts, little windows and blue water. Mommy Bao leans in with a warm smile. Crayons rest solidly on the tabletop, stilt houses in the background. Bright afternoon light, clean storybook background.",
+        "mood": "proud and joyful"
+      },
+      "overlay_text": {
+        "zh-TW": "畫出藍藍的水",
+        "zh-CN": "画出蓝蓝的水",
+        "en": "Drawing blue water",
+        "pt": "A desenhar água azul"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "小包選了畫棚屋。他畫了木柱、小窗和藍藍的水。",
+        "zh-CN": "小包选了画棚屋。他画了木柱、小窗和蓝蓝的水。",
+        "en": "Ben chooses to draw the stilt houses. He draws wooden posts, little windows, and blue water.",
+        "pt": "O Ben escolhe desenhar as casas sobre estacas. Desenha postes de madeira, janelinhas e água azul."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (afternoon): warm sunny late-afternoon golden-tinted daylight, gentle soft shadows; BOTH upper and lower panels share the exact same warm afternoon lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): medium full-body shot — Ben and Mommy Bao sit safely at a small wooden table by the waterway, both grounded on their chairs. Ben holds a crayon in his attached hand and draws a colourful picture of stilt houses on paper resting on the tabletop. Mommy Bao watches warmly beside him. Stilt houses visible in the background, bright afternoon colours. (mood: focused and creative). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot — Ben sits at the small table beside Mommy Bao, smiling proudly as he shows his drawing of wooden posts, little windows and blue water. Mommy Bao leans in with a warm smile. Crayons rest solidly on the tabletop, stilt houses in the background. Bright afternoon light, clean storybook background. (mood: proud and joyful); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_tai_o_stilt_houses"
+      ],
+      "element_references": [
+        {
+          "id": "elem_tai_o_stilt_houses",
+          "name": "Tai O Stilt Houses (大澳棚屋)",
+          "visual_focus": "traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_tai_o_hong_kong_2013.jpg/960px-1_tai_o_hong_kong_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Tai_O",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_stilt_houses.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 8,
+      "source_scene_id": "s_06b",
+      "branch_id": "B",
+      "speaker": "narrator",
+      "time_of_day": "sunset",
+      "upper_panel": {
+        "camera_shot": "wide full-body shot",
+        "action": "Ben and Mommy Bao stand safely on the wooden walkway, both grounded on the planks, watching a small boat pass by the stilt houses. Ben holds his drawing in his attached hand and waves with the other. Warm sunset sky, calm turquoise water, rounded cartoon outlines.",
+        "mood": "happy and peaceful"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot",
+        "action": "Ben stands beside Mommy Bao on the wooden walkway, holding his drawing close and waving gently at the passing boat. Mommy Bao smiles warmly and rests a hand on his shoulder. Stilt houses glow in the sunset light, water calm and golden.",
+        "mood": "gentle and caring"
+      },
+      "overlay_text": {
+        "zh-TW": "輕輕看，好好愛護",
+        "zh-CN": "轻轻看，好好爱护",
+        "en": "Look gently, care kindly",
+        "pt": "Olhar com carinho"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "畫好了，小包再去看小船。包媽媽說：「我們輕輕看，好好愛護它們。」",
+        "zh-CN": "画好了，小包再去看小船。包妈妈说：「我们轻轻看，好好爱护它们。」",
+        "en": "When the drawing is done, Ben goes to watch the boats. Mommy Bao says, “We look gently and take good care of them.”",
+        "pt": "Quando o desenho fica pronto, o Ben vai ver os barcos. A Mamã Bao diz: «Olhamos com carinho e cuidamos bem delas.»"
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (sunset): warm orange-gold sunset sky with glowing peach-pink clouds and long golden highlights (NO blue midday sky and NO pitch-black midnight sky); BOTH upper and lower panels share the exact same golden-orange sunset lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide full-body shot — Ben and Mommy Bao stand safely on the wooden walkway, both grounded on the planks, watching a small boat pass by the stilt houses. Ben holds his drawing in his attached hand and waves with the other. Warm sunset sky, calm turquoise water, rounded cartoon outlines. (mood: happy and peaceful). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot — Ben stands beside Mommy Bao on the wooden walkway, holding his drawing close and waving gently at the passing boat. Mommy Bao smiles warmly and rests a hand on his shoulder. Stilt houses glow in the sunset light, water calm and golden. (mood: gentle and caring); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways; small colourful wooden fishing sampan boat gliding gently between stilt houses, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_tai_o_stilt_houses",
+        "elem_tai_o_sampan"
+      ],
+      "element_references": [
+        {
+          "id": "elem_tai_o_stilt_houses",
+          "name": "Tai O Stilt Houses (大澳棚屋)",
+          "visual_focus": "traditional wooden stilt houses (pang uk) standing on timber poles over calm tidal waterways",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_tai_o_hong_kong_2013.jpg/960px-1_tai_o_hong_kong_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Tai_O",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_stilt_houses.jpg"
+        },
+        {
+          "id": "elem_tai_o_sampan",
+          "name": "Tai O Sampan Boat",
+          "visual_focus": "small colourful wooden fishing sampan boat gliding gently between stilt houses",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/YangtzeSampan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://en.wikipedia.org/wiki/Sampan",
+          "local_path": "./generated\\taio_refs\\elem_tai_o_sampan.jpg"
+        }
+      ]
+    }
+  ],
+  "element_image_search": {
+    "provider": "live_image_search",
+    "search_used": true,
+    "download_dir": "./generated\\taio_refs",
+    "fetched_at": "2026-12-24T05:28:40Z",
+    "warnings": []
+  },
+  "validation": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "safety_flags": [],
+    "stage2_compliance": {
+      "stage": 2,
+      "name": "pre_illustration_safety",
+      "passed": true,
+      "flags": [],
+      "rules_checked": [
+        "unsafe_climbing",
+        "fire_hazard",
+        "sharp_weapon",
+        "scary_content"
+      ]
+    },
+    "stats": {
+      "page_count": 8,
+      "expected_pages": 8,
+      "prompts_complete": "8/8",
+      "aspect_ratio": "0.65:1",
+      "target_dimensions": "832x1280",
+      "split_type": "vertical_two_panel_comic",
+      "safety_flags_count": 0,
+      "time_progression_valid": true,
+      "has_character_sheet_prompt": true,
+      "element_references_count": 2,
+      "pages_with_element_refs": 8
+    }
+  }
+}

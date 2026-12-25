@@ -1,0 +1,752 @@
+{
+  "story_id": "tram-3-6",
+  "theme": "叮叮電車",
+  "provider": "openrouter",
+  "model": "qwen/qwen-audio-3.1-tts-flash",
+  "languages": [
+    "yue",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "text_source": "full_text",
+  "pages_synthesized": 8,
+  "pages": [
+    {
+      "page_no": 1,
+      "speaker": "narrator",
+      "audio": {
+        "zh-CN": {
+          "output_path": "./generated\\tram_voice\\zh-CN\\page_01.mp3",
+          "text": "今天天气很好。小包和包妈妈站在电车站等车，远远听到“叮叮、叮叮”的铃声，一辆绿色双层电车慢慢驶来了。",
+          "duration_seconds": 12.94,
+          "bytes": 258811,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 258811,
+            "tts_input": "今天天气很好。小包和包妈妈站在电车站等车，远远听到“叮叮、叮叮”的铃声，一辆绿色双层电车慢慢驶来了。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "yue": {
+          "output_path": "./generated\\tram_voice\\yue\\page_01.mp3",
+          "text": "今天天氣很好。小包和包媽媽站在電車站等車，遠遠聽到「叮叮、叮叮」的鈴聲，一輛綠色雙層電車慢慢駛來了。",
+          "duration_seconds": 13.63,
+          "bytes": 272731,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 272731,
+            "tts_input": "今天天氣很好。小包和包麻媽站在電車站等車，遠遠聽到叮叮、叮叮的鈴聲，一輛綠色雙層電車慢慢洗來了。",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "駛來",
+                "to": "洗來",
+                "source": "lexicon"
+              },
+              {
+                "from": "「",
+                "to": "",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\tram_voice\\pt\\page_01.mp3",
+          "text": "Estava um belo dia de sol. Na paragem, o Ben e a Mamã Bao ouviram «ding-ding, ding-ding!» e viram um elétrico verde de dois andares aproximar-se devagar.",
+          "duration_seconds": 14.66,
+          "bytes": 293371,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 293371,
+            "tts_input": "Estava um belo dia de sol. Na paragem, o Ben e a Mamã Bao ouviram «ding-ding, ding-ding!» e viram um elétrico verde de dois andares aproximar-se devagar.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\tram_voice\\en\\page_01.mp3",
+          "text": "It was a bright, sunny day. Waiting at the tram stop, Ben and Mommy Bao heard 'ding-ding, ding-ding!' as a green double-decker tram rolled slowly up.",
+          "duration_seconds": 13.37,
+          "bytes": 267451,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 267451,
+            "tts_input": "It was a bright, sunny day. Waiting at the tram stop, Ben and Mommy Bao heard 'ding-ding, ding-ding!' as a green double-decker tram rolled slowly up.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 2,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\tram_voice\\yue\\page_02.mp3",
+          "text": "包媽媽牽著小包走上車。他們走到上層，挑了一排靠窗的座位坐下，準備出發。",
+          "duration_seconds": 9.36,
+          "bytes": 187291,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 187291,
+            "tts_input": "包麻媽牽著小包走上車。他們走到上層，挑了一排靠窗的座位坐下，準備出發。",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\tram_voice\\zh-CN\\page_02.mp3",
+          "text": "包妈妈牵着小包走上车。他们走到上层，挑了一排靠窗的座位坐下，准备出发。",
+          "duration_seconds": 7.8,
+          "bytes": 156091,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 156091,
+            "tts_input": "包妈妈牵着小包走上车。他们走到上层，挑了一排靠窗的座位坐下，准备出发。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\tram_voice\\en\\page_02.mp3",
+          "text": "Mommy Bao held Ben's hand as they climbed upstairs to the top deck and picked seats right by the window.",
+          "duration_seconds": 8.33,
+          "bytes": 166651,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 166651,
+            "tts_input": "Mommy Bao held Ben's hand as they climbed upstairs to the top deck and picked seats right by the window.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\tram_voice\\pt\\page_02.mp3",
+          "text": "A Mamã Bao deu a mão ao Ben enquanto subiam ao andar de cima e escolheram lugares junto à janela.",
+          "duration_seconds": 9.19,
+          "bytes": 183931,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 183931,
+            "tts_input": "A Mamã Bao deu a mão ao Ben enquanto subiam ao andar de cima e escolheram lugares junto à janela.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 3,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\tram_voice\\yue\\page_03.mp3",
+          "text": "電車開動了，窗外一間間商店、大樹和行人慢慢往後退。小包看著街景，開心地向窗外揮揮手。",
+          "duration_seconds": 10.42,
+          "bytes": 208411,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 208411,
+            "tts_input": "電車開動了，窗外一間間商店、大樹和行人慢慢往後退。小包看著街景，開心地向窗外揮揮手。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\tram_voice\\zh-CN\\page_03.mp3",
+          "text": "电车开动了，窗外一间间商店、大树和行人慢慢往后退。小包看着街景，开心地向窗外挥挥手。",
+          "duration_seconds": 10.68,
+          "bytes": 213691,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 213691,
+            "tts_input": "电车开动了，窗外一间间商店、大树和行人慢慢往后退。小包看着街景，开心地向窗外挥挥手。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\tram_voice\\en\\page_03.mp3",
+          "text": "The tram started moving. Shops, green trees, and pedestrians rolled calmly past the window while Ben gave a cheerful wave.",
+          "duration_seconds": 10.75,
+          "bytes": 215131,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 215131,
+            "tts_input": "The tram started moving. Shops, green trees, and pedestrians rolled calmly past the window while Ben gave a cheerful wave.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\tram_voice\\pt\\page_03.mp3",
+          "text": "O elétrico arrancou devagar. Lojas, árvores e pessoas passaram pela janela enquanto o Ben acenava contente.",
+          "duration_seconds": 10.58,
+          "bytes": 211771,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 211771,
+            "tts_input": "O elétrico arrancou devagar. Lojas, árvores e pessoas passaram pela janela enquanto o Ben acenava contente.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 4,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\tram_voice\\yue\\page_04.mp3",
+          "text": "快到下一站了。包媽媽問小包：「你要下車去看電車文化館，還是搭去海邊看船呢？」",
+          "duration_seconds": 8.23,
+          "bytes": 164731,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 164731,
+            "tts_input": "快到下一站了。包麻媽問小包，你要下車去看電車文化館，還是搭去海邊看船呢？",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "：「",
+                "to": "，",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\tram_voice\\zh-CN\\page_04.mp3",
+          "text": "快到下一站了。包妈妈问小包：“你要下车去看电车文化馆，还是搭去海边看船呢？”",
+          "duration_seconds": 7.9,
+          "bytes": 158011,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 158011,
+            "tts_input": "快到下一站了。包妈妈问小包：“你要下车去看电车文化馆，还是搭去海边看船呢？”",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\tram_voice\\pt\\page_04.mp3",
+          "text": "Estava quase a chegar a próxima paragem. A Mamã Bao perguntou: «Queres sair para ver o museu dos elétricos ou continuar até ao mar ver os barcos?»",
+          "duration_seconds": 11.38,
+          "bytes": 227611,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 227611,
+            "tts_input": "Estava quase a chegar a próxima paragem. A Mamã Bao perguntou: «Queres sair para ver o museu dos elétricos ou continuar até ao mar ver os barcos?»",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\tram_voice\\en\\page_04.mp3",
+          "text": "The next stop was coming up. Mommy Bao asked, 'Shall we get off to visit the tram gallery, or ride toward the harbour to see the boats?'",
+          "duration_seconds": 10.22,
+          "bytes": 204571,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 204571,
+            "tts_input": "The next stop was coming up. Mommy Bao asked, 'Shall we get off to visit the tram gallery, or ride toward the harbour to see the boats?'",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 5,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\tram_voice\\yue\\page_05.mp3",
+          "text": "小包選了電車文化館。玻璃櫃裡放著精緻的綠色小電車模型，牆上還有許多舊照片。",
+          "duration_seconds": 8.76,
+          "bytes": 175291,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 175291,
+            "tts_input": "小包選了電車文化館。玻璃櫃裡放著精緻的綠色小電車模型，牆上還有許多舊照片。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\tram_voice\\zh-CN\\page_05.mp3",
+          "text": "小包选了电车文化馆。玻璃柜里放着精致的绿色小电车模型，墙上还有许多旧照片。",
+          "duration_seconds": 8.5,
+          "bytes": 170011,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 170011,
+            "tts_input": "小包选了电车文化馆。玻璃柜里放着精致的绿色小电车模型，墙上还有许多旧照片。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\tram_voice\\en\\page_05.mp3",
+          "text": "Ben chose the tram gallery. Inside a glass display sat a neat green model tram, beside old photographs on the wall.",
+          "duration_seconds": 11.11,
+          "bytes": 222331,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 222331,
+            "tts_input": "Ben chose the tram gallery. Inside a glass display sat a neat green model tram, beside old photographs on the wall.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\tram_voice\\pt\\page_05.mp3",
+          "text": "O Ben escolheu o museu dos elétricos. Numa vitrina estava uma miniatura verde do elétrico, ao lado de fotografias antigas.",
+          "duration_seconds": 12.05,
+          "bytes": 241051,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 241051,
+            "tts_input": "O Ben escolheu o museu dos elétricos. Numa vitrina estava uma miniatura verde do elétrico, ao lado de fotografias antigas.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 6,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\tram_voice\\yue\\page_06.mp3",
+          "text": "看完展覽出來，街上又響起「叮叮」聲。小包拉著包媽媽的手說：「下次我們再來搭電車！」",
+          "duration_seconds": 8.83,
+          "bytes": 176731,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 176731,
+            "tts_input": "看完展覽出來，街上又響起叮叮聲。小包拉著包麻媽的手說，下次我們再來搭電車！",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "：「",
+                "to": "，",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "「",
+                "to": "",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\tram_voice\\zh-CN\\page_06.mp3",
+          "text": "看完展览出来，街上又响起“叮叮”声。小包拉着包妈妈的手说：“下次我们再来搭电车！”",
+          "duration_seconds": 8.83,
+          "bytes": 176731,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 176731,
+            "tts_input": "看完展览出来，街上又响起“叮叮”声。小包拉着包妈妈的手说：“下次我们再来搭电车！”",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\tram_voice\\en\\page_06.mp3",
+          "text": "Back outside, another tram rang 'ding-ding!' down the road. Ben tugged Mommy Bao's hand and said, 'Let's ride the tram again next time!'",
+          "duration_seconds": 11.62,
+          "bytes": 232411,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 232411,
+            "tts_input": "Back outside, another tram rang 'ding-ding!' down the road. Ben tugged Mommy Bao's hand and said, 'Let's ride the tram again next time!'",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\tram_voice\\pt\\page_06.mp3",
+          "text": "Lá fora, outro elétrico tocou «ding-ding!». O Ben puxou a mão da Mamã Bao e disse: «Vamos andar de elétrico outra vez!»",
+          "duration_seconds": 11.88,
+          "bytes": 237691,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 237691,
+            "tts_input": "Lá fora, outro elétrico tocou «ding-ding!». O Ben puxou a mão da Mamã Bao e disse: «Vamos andar de elétrico outra vez!»",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 7,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\tram_voice\\yue\\page_07.mp3",
+          "text": "小包選了去海邊。維港海面上有紅色的、黃色的和綠色的小船，隨著海浪輕輕漂浮。",
+          "duration_seconds": 9.36,
+          "bytes": 187291,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 187291,
+            "tts_input": "小包選了去海邊。維港海面上有紅色的、黃色的和綠色的小船，隨著海浪輕輕漂浮。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\tram_voice\\zh-CN\\page_07.mp3",
+          "text": "小包选了去海边。维港海面上有红色的、黄色的和绿色的小船，随着海浪轻轻漂浮。",
+          "duration_seconds": 9.79,
+          "bytes": 195931,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 195931,
+            "tts_input": "小包选了去海边。维港海面上有红色的、黄色的和绿色的小船，随着海浪轻轻漂浮。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\tram_voice\\en\\page_07.mp3",
+          "text": "Ben chose the waterfront. Red, yellow, and green boats bobbed gently across the blue harbour water.",
+          "duration_seconds": 8.76,
+          "bytes": 175291,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 175291,
+            "tts_input": "Ben chose the waterfront. Red, yellow, and green boats bobbed gently across the blue harbour water.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\tram_voice\\pt\\page_07.mp3",
+          "text": "O Ben escolheu a beira-mar. Barcos vermelhos, amarelos e verdes baloiçavam devagar na água azul do porto.",
+          "duration_seconds": 9.89,
+          "bytes": 197851,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 197851,
+            "tts_input": "O Ben escolheu a beira-mar. Barcos vermelhos, amarelos e verdes baloiçavam devagar na água azul do porto.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 8,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\tram_voice\\yue\\page_08.mp3",
+          "text": "吹了一會兒海風，包媽媽牽起小包準備回家。小包笑著說：「今天搭了叮叮，還看了好多船！」",
+          "duration_seconds": 12.24,
+          "bytes": 244891,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 244891,
+            "tts_input": "吹了一會兒海風，包麻媽牽起小包準備回家。小包笑著說，今天搭了叮叮，還看了好多船！",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "：「",
+                "to": "，",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\tram_voice\\zh-CN\\page_08.mp3",
+          "text": "吹了一会儿海风，包妈妈牵起小包准备回家。小包笑着说：“今天搭了叮叮，还看了好多船！”",
+          "duration_seconds": 9.62,
+          "bytes": 192571,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 192571,
+            "tts_input": "吹了一会儿海风，包妈妈牵起小包准备回家。小包笑着说：“今天搭了叮叮，还看了好多船！”",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\tram_voice\\pt\\page_08.mp3",
+          "text": "Depois de sentir a brisa do mar, a Mamã Bao deu a mão ao Ben para voltar para casa. «Hoje andámos no Ding Ding e vimos muitos barcos!» disse ele.",
+          "duration_seconds": 11.62,
+          "bytes": 232411,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 232411,
+            "tts_input": "Depois de sentir a brisa do mar, a Mamã Bao deu a mão ao Ben para voltar para casa. «Hoje andámos no Ding Ding e vimos muitos barcos!» disse ele.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\tram_voice\\en\\page_08.mp3",
+          "text": "After enjoying the sea breeze, Mommy Bao took Ben's hand to head home. 'We rode the Ding Ding and saw so many boats today!' Ben grinned.",
+          "duration_seconds": 12.84,
+          "bytes": 256891,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 256891,
+            "tts_input": "After enjoying the sea breeze, Mommy Bao took Ben's hand to head home. 'We rode the Ding Ding and saw so many boats today!' Ben grinned.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    }
+  ]
+}

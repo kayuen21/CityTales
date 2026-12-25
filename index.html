@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#14092d" />
+  <title>童畫島 · 故事，長成林。</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<div id="app">
+
+  <!-- 3D REAL-TIME ISLAND SCENE -->
+  <div id="canvasWrap" role="img" aria-label="童畫島：會隨故事成長的 3D 島嶼"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- TOP HUD -->
+  <header class="hud hud-top">
+    <div class="brand">
+      <h1 data-i18n="brand">童畫島</h1>
+      <p data-i18n="tagline">故事，長成林。</p>
+    </div>
+
+    <div class="hud-top-controls">
+      <div class="age-switch" role="group" data-i18n-aria="ageBandAria" aria-label="年齡分級">
+        <button class="age-btn is-active" type="button" data-age="3-6" data-i18n="age36" aria-pressed="true">3–6歲</button>
+        <button class="age-btn" type="button" data-age="7-10" data-i18n="age710" aria-pressed="false">7–10歲</button>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn is-active" type="button" data-lang="zh-TW" aria-pressed="true">繁</button>
+        <button class="lang-btn" type="button" data-lang="zh-CN" aria-pressed="false">简</button>
+        <button class="lang-btn" type="button" data-lang="pt" aria-pressed="false">PT</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ORBIT HINT (fades after first interaction) -->
+  <div class="orbit-hint" id="orbitHint" data-i18n="hint">拖曳旋轉 · 滾輪縮放 · 點擊樹木</div>
+
+  <!-- BOTTOM HUD -->
+  <footer class="hud hud-bottom">
+    <div class="bottom-left">
+      <button class="progress-btn" id="forestToggleBtn" type="button" aria-expanded="false" aria-controls="forestDrawer">
+        <span class="progress-leaf" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22">
+            <path d="M12 3C6 6 3 11 4 17c6 1 12-2 15-8-1-3-3-5-7-6Z" fill="#9ff0b4"/>
+            <path d="M6 18C9 13 13 9 19 6" stroke="#0f6b3d" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="progress-num" id="learnedCount">4</span>
+        <span class="progress-label" data-i18n="forestBtn">故事森林</span>
+      </button>
+
+      <button class="icon-btn" id="resetViewBtn" type="button" data-i18n-aria="resetView" aria-label="重置視角" title="重置視角">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+          <path d="M3 3v5h5"/>
+        </svg>
+      </button>
+
+      <button class="icon-btn bgm-btn is-active" id="bgmToggleBtn" type="button" data-bgm-toggle="true" data-i18n-aria="bgmToggle" aria-label="背景音樂" title="背景音樂" aria-pressed="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 18V5l12-2v13"/>
+          <circle cx="6" cy="18" r="3"/>
+          <circle cx="18" cy="16" r="3"/>
+          <line class="bgm-slash" x1="3" y1="3" x2="21" y2="21"/>
+        </svg>
+      </button>
+    </div>
+
+    <button class="btn-new" id="newStoryBtn" type="button">
+      <span class="btn-plus" aria-hidden="true">+</span>
+      <span data-i18n="newStory">新故事</span>
+    </button>
+  </footer>
+
+  <!-- FOREST INDEX DRAWER (scales to unlimited trees) -->
+  <aside class="forest-drawer" id="forestDrawer" hidden>
+    <button class="panel-close" id="drawerClose" type="button" data-i18n-aria="close" aria-label="關閉">×</button>
+    <div class="drawer-head">
+      <h2 data-i18n="forestTitle">故事森林</h2>
+      <span class="drawer-count" id="drawerCount">4</span>
+    </div>
+    <input class="drawer-search" id="forestSearch" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="搜尋故事…" autocomplete="off" />
+    <ul class="forest-list" id="forestList"></ul>
+    <p class="forest-empty" id="forestEmpty" data-i18n="forestEmpty" hidden>還沒有種下故事樹。</p>
+  </aside>
+
+  <!-- STORY CARD -->
+  <aside class="story-card" id="storyCard" aria-live="polite" hidden>
+    <button class="panel-close" id="cardClose" type="button" data-i18n-aria="close" aria-label="關閉">×</button>
+    <div class="card-swatch" id="cardSwatch"></div>
+    <h2 class="card-title" id="cardTitle"></h2>
+    <p class="card-species" id="cardSpecies"></p>
+    <div class="card-badge" id="cardBadge" hidden></div>
+    <ul class="card-tags" id="cardTags"></ul>
+    <button class="card-open-btn" id="cardOpenBook" type="button" data-i18n="openBook">打開繪本</button>
+    <div class="card-export-group" id="cardExportGroup" hidden>
+      <button class="card-export-btn" id="cardExportBundle" type="button" data-i18n="exportBundle">一鍵導出 EPUB3 + HTML5</button>
+      <div class="card-export-sub">
+        <button class="card-export-mini" id="cardExportEpub" type="button" data-i18n="exportEpubOnly">僅 EPUB3</button>
+        <span aria-hidden="true">·</span>
+        <button class="card-export-mini" id="cardExportHtml5" type="button" data-i18n="exportHtml5Only">僅 HTML5 翻頁包</button>
+      </div>
+    </div>
+    <button class="card-delete-btn" id="cardDeleteBtn" type="button" data-i18n="studioDeleteCustom" hidden>刪除自創故事</button>
+  </aside>
+
+  <!-- 3D BOOK-OPENING TRANSITION STAGE -->
+  <div class="book-open-stage" id="bookOpenStage" hidden aria-hidden="true">
+    <div class="book-open-glow"></div>
+    <div class="book-open-sparkles">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div class="book-3d">
+      <div class="book-back-cover"></div>
+      <div class="book-right-page">
+        <img id="bookOpenPreviewImg" alt="" />
+        <div class="book-spine-shadow"></div>
+      </div>
+      <div class="book-leaf leaf-3"></div>
+      <div class="book-leaf leaf-2"></div>
+      <div class="book-leaf leaf-1"></div>
+      <div class="book-front-cover" id="bookOpenCover">
+        <div class="book-cover-front">
+          <div class="book-cover-spine"></div>
+          <div class="book-cover-frame">
+            <div class="book-cover-emblem">✦</div>
+            <h3 class="book-cover-title" id="bookOpenTitle"></h3>
+            <p class="book-cover-sub" id="bookOpenSub"></p>
+          </div>
+        </div>
+        <div class="book-cover-inner"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE STORYBOOK READER -->
+  <div class="reader-backdrop" id="bookReader" hidden>
+    <div class="reader-shell" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+      <header class="reader-head">
+        <div class="reader-head-info">
+          <h2 class="reader-title" id="readerTitle"></h2>
+          <span class="reader-page-pill" id="readerPagePill">1 / 7</span>
+        </div>
+        <div class="reader-head-actions">
+          <div class="age-switch reader-age-switch" role="group" data-i18n-aria="ageBandAria" aria-label="年齡分級">
+            <button class="age-btn reader-age-btn is-active" type="button" data-age="3-6" data-i18n="age36" aria-pressed="true">3–6歲</button>
+            <button class="age-btn reader-age-btn" type="button" data-age="7-10" data-i18n="age710" aria-pressed="false">7–10歲</button>
+          </div>
+          <div class="lang-switch reader-lang-switch" role="group" aria-label="Reader Language">
+            <button class="lang-btn reader-lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+            <button class="lang-btn reader-lang-btn is-active" type="button" data-lang="zh-TW" aria-pressed="true">繁</button>
+            <button class="lang-btn reader-lang-btn" type="button" data-lang="zh-CN" aria-pressed="false">简</button>
+            <button class="lang-btn reader-lang-btn" type="button" data-lang="pt" aria-pressed="false">PT</button>
+          </div>
+          <button class="reader-export-btn" id="readerExportBtn" type="button" data-i18n-aria="exportBundle" aria-label="一鍵導出 EPUB3 + HTML5" title="一鍵導出 EPUB3 + HTML5">
+            <span aria-hidden="true">↓</span>
+            <span class="reader-export-label" id="readerExportLabel" data-i18n="exportShort">導出繪本包</span>
+          </button>
+          <button class="icon-btn reader-bgm-btn bgm-btn is-active" id="readerBgmBtn" type="button" data-bgm-toggle="true" data-i18n-aria="bgmToggle" aria-label="背景音樂" title="背景音樂" aria-pressed="true" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 18V5l12-2v13"/>
+              <circle cx="6" cy="18" r="3"/>
+              <circle cx="18" cy="16" r="3"/>
+              <line class="bgm-slash" x1="3" y1="3" x2="21" y2="21"/>
+            </svg>
+          </button>
+          <button class="panel-close reader-close" id="readerClose" type="button" data-i18n-aria="close" aria-label="關閉">×</button>
+        </div>
+      </header>
+
+      <div class="reader-body">
+        <div class="reader-stage">
+          <div class="reader-page-frame" id="readerPageFrame">
+            <img id="readerImage" alt="" hidden />
+            <div class="reader-placeholder" id="readerPlaceholder" hidden>
+              <span class="reader-placeholder-tag" id="readerPlaceholderTag"></span>
+              <p class="reader-placeholder-caption" id="readerPlaceholderCaption"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reader-panel" id="readerPanel">
+          <!-- Story View -->
+          <div class="reader-story-view" id="readerStoryView">
+            <div class="reader-meta-row" id="readerMetaRow" hidden>
+              <span class="speaker-pill" id="readerSpeaker" hidden></span>
+              <span class="branch-pill" id="readerBranchPill" hidden></span>
+            </div>
+
+            <p class="reader-story-text" id="readerStoryText"></p>
+
+            <!-- Audio Narration Bar -->
+            <div class="reader-audio-bar" id="readerAudioBar">
+              <button class="audio-play-btn" id="readerAudioBtn" type="button">
+                <span class="audio-icon" id="readerAudioIcon" aria-hidden="true">▶</span>
+                <span id="readerAudioLabel">播放朗讀</span>
+              </button>
+              <div class="audio-eq" id="readerAudioEq" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <button class="auto-play-chip is-active" id="readerAutoBtn" type="button" aria-pressed="true">自動播放</button>
+              <span class="auto-countdown" id="readerCountdown" hidden></span>
+              <div class="voice-toggle" id="readerVoiceToggle" hidden>
+                <button class="voice-chip is-active" type="button" data-voice="yue">粵語</button>
+                <button class="voice-chip" type="button" data-voice="zh-CN">普通話</button>
+              </div>
+              <span class="audio-note" id="readerAudioNote" hidden></span>
+            </div>
+
+            <!-- Cultural Fact Card (7-10 primary school mode) -->
+            <details class="cultural-fact-card" id="readerFactCard" open hidden>
+              <summary class="fact-card-head">
+                <span class="fact-card-icon" aria-hidden="true">💡</span>
+                <span class="fact-card-title" id="readerFactTitle">文化小百科</span>
+                <span class="fact-card-source" id="readerFactSource"></span>
+              </summary>
+              <p class="fact-card-body" id="readerFactBody"></p>
+            </details>
+
+            <!-- Interactive Branch Choice (Page 4) -->
+            <div class="reader-choices" id="readerChoices" hidden>
+              <p class="choices-prompt" id="readerChoicePrompt"></p>
+              <div class="choices-grid" id="readerChoicesGrid"></div>
+            </div>
+
+            <p class="choice-hint" id="readerChoiceHint" hidden></p>
+          </div>
+
+          <!-- Quiz View (generated by MCP: story) -->
+          <div class="reader-quiz-view" id="readerQuizView" hidden>
+            <div class="quiz-head">
+              <span class="quiz-kicker" id="quizKicker">文化小測驗</span>
+              <span class="quiz-progress" id="quizProgress"></span>
+            </div>
+            <h3 class="quiz-question" id="quizQuestion"></h3>
+            <div class="quiz-options" id="quizOptions"></div>
+            <div class="quiz-feedback" id="quizFeedback" hidden></div>
+            <button class="modal-btn quiz-next-btn" id="quizNextBtn" type="button" hidden></button>
+          </div>
+
+          <!-- Quiz Complete / Badge View -->
+          <div class="reader-done-view" id="readerDoneView" hidden>
+            <div class="badge-burst" aria-hidden="true">★</div>
+            <p class="quiz-kicker" id="doneKicker">解鎖徽章</p>
+            <h3 class="done-badge-title" id="doneBadgeTitle"></h3>
+            <p class="done-score" id="doneScore"></p>
+            <div class="done-actions">
+              <button class="reader-nav-btn" id="readerDoneExportBtn" type="button" data-i18n="exportBundle">一鍵導出 EPUB3 + HTML5</button>
+              <button class="reader-nav-btn" id="readerReplayBtn" type="button">再讀一次</button>
+              <button class="modal-btn" id="readerBackIsleBtn" type="button">返回童畫島</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="reader-foot">
+        <button class="reader-nav-btn" id="readerPrevBtn" type="button">上一頁</button>
+        <div class="reader-dots" id="readerDots" aria-hidden="true"></div>
+        <button class="reader-nav-btn is-primary" id="readerNextBtn" type="button">下一頁</button>
+      </footer>
+      <audio id="readerAudioEl" preload="metadata"></audio>
+    </div>
+  </div>
+
+  <!-- NEW STORY MULTI-AGENT CREATION STUDIO MODAL -->
+  <div class="modal-backdrop" id="storyModal" hidden>
+    <div class="modal-card studio-modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="panel-close" id="modalClose" type="button" data-i18n-aria="close" aria-label="關閉">×</button>
+
+      <div class="studio-header">
+        <div class="studio-header-top">
+          <span class="studio-kicker" data-i18n="studioKicker">5-MCP 多代理創作工作坊</span>
+        </div>
+        <h2 id="modalTitle" data-i18n="studioTitle">種下你的新故事樹</h2>
+      </div>
+
+      <!-- Offline / Static Fallback Banner -->
+      <div class="studio-offline-box" id="studioOfflineBox" hidden>
+        <p class="studio-offline-title" data-i18n="studioOfflineTitle">尚未啟動本地創作伺服器</p>
+        <p class="studio-offline-desc" data-i18n="studioOfflineDesc">請在電腦終端執行以下指令後，打開 http://127.0.0.1:8787/ 即可即時生成新繪本：</p>
+        <code class="studio-offline-cmd" data-i18n="studioOfflineCmd">python orchestrator/server.py</code>
+        <button class="reader-nav-btn studio-retry-btn" id="studioRetryBtn" type="button" data-i18n="studioRetryConn">重新連線</button>
+      </div>
+
+      <!-- Creation Form View -->
+      <form class="studio-form" id="studioFormView" novalidate>
+        <div class="studio-field">
+          <label class="studio-label" for="studioThemeInput" data-i18n="studioThemeLabel">城市文化主題</label>
+          <input class="studio-input" id="studioThemeInput" type="text" maxlength="80" autocomplete="off" data-i18n-placeholder="studioThemePlaceholder" placeholder="例如：天星小輪、大坑舞火龍、澳門大三巴…" />
+          <div class="studio-chips-row">
+            <span class="studio-chips-label" data-i18n="studioSuggestionsLabel">快速靈感</span>
+            <div class="studio-chips" id="studioSuggestionChips"></div>
+          </div>
+        </div>
+
+        <div class="studio-field">
+          <span class="studio-label" data-i18n="studioAgeLabel">適用年齡</span>
+          <div class="studio-segmented" id="studioAgeGroup" role="radiogroup">
+            <button class="studio-seg-btn" type="button" data-age-opt="3-6" data-i18n="age36">3–6歲</button>
+            <button class="studio-seg-btn" type="button" data-age-opt="7-10" data-i18n="age710">7–10歲</button>
+            <button class="studio-seg-btn is-active" type="button" data-age-opt="both" data-i18n="studioAgeBoth">雙齡段</button>
+          </div>
+        </div>
+
+        <div class="studio-field">
+          <span class="studio-label" data-i18n="studioSpeciesLabel">選擇故事樹種</span>
+          <div class="studio-species-grid" id="studioSpeciesGrid"></div>
+        </div>
+
+        <p class="studio-error" id="studioFormError" role="alert" hidden></p>
+
+        <div class="studio-actions">
+          <button class="reader-nav-btn" id="modalBack" type="button" data-i18n="studioCancel">返回</button>
+          <button class="reader-nav-btn studio-outline-btn" id="studioOutlineBtn" type="button" data-i18n="studioOutlineBtn">先共創大綱</button>
+          <button class="modal-btn studio-submit-btn" id="studioSubmitBtn" type="submit" data-i18n="studioStartBtn">開始創作繪本</button>
+        </div>
+      </form>
+
+      <!-- Multi-Turn Story Co-Creation View -->
+      <div class="studio-draft-view" id="studioDraftView" hidden>
+        <div class="studio-draft-head">
+          <h3 class="studio-draft-title" id="studioDraftTitle"></h3>
+          <div class="studio-draft-badges">
+            <span class="studio-draft-pill" id="studioDraftTurnBadge">第 1 輪共創</span>
+            <span class="studio-draft-pill is-safe" id="studioDraftSafetyBadge">價值觀自檢通過</span>
+          </div>
+        </div>
+
+        <div class="studio-draft-toolbar" id="studioDraftToolbar">
+          <div class="studio-draft-switch" id="studioDraftAgeSwitch" role="group" aria-label="Draft Age Band" hidden>
+            <button class="studio-draft-tab is-active" type="button" data-draft-age="3-6" data-i18n="age36">3–6歲</button>
+            <button class="studio-draft-tab" type="button" data-draft-age="7-10" data-i18n="age710">7–10歲</button>
+          </div>
+          <div class="studio-draft-switch" id="studioDraftLangSwitch" role="group" aria-label="Draft Language">
+            <button class="studio-draft-tab" type="button" data-draft-lang="en">EN</button>
+            <button class="studio-draft-tab is-active" type="button" data-draft-lang="zh-TW">繁</button>
+            <button class="studio-draft-tab" type="button" data-draft-lang="zh-CN">简</button>
+            <button class="studio-draft-tab" type="button" data-draft-lang="pt">PT</button>
+          </div>
+        </div>
+        <p class="studio-draft-hint" data-i18n="studioDraftAgeHint">可切換 3–6歲 / 7–10歲 及四語種分別修改</p>
+
+        <div class="studio-draft-pages" id="studioDraftPages" role="list"></div>
+
+        <div class="studio-revise-box">
+          <label class="studio-label" for="studioReviseInput" data-i18n="studioReviseLabel">選擇頁數並告訴我怎麼修改</label>
+          <div class="studio-chips" id="studioReviseChips"></div>
+          <div class="studio-revise-row">
+            <select class="studio-revise-select" id="studioRevisePageSelect" aria-label="Page"></select>
+            <input class="studio-input studio-revise-input" id="studioReviseInput" type="text" maxlength="300" autocomplete="off" data-i18n-placeholder="studioRevisePlaceholder" placeholder="例如：語氣更溫暖、多點孩子視角細節、縮短句子…" />
+            <button class="reader-nav-btn studio-revise-send" id="studioReviseBtn" type="button" data-i18n="studioReviseSend">送出修改</button>
+          </div>
+          <p class="studio-draft-notice" id="studioDraftNotice" role="status" hidden></p>
+          <p class="studio-error" id="studioDraftError" role="alert" hidden></p>
+        </div>
+
+        <div class="studio-actions">
+          <button class="reader-nav-btn" id="studioDraftBackBtn" type="button" data-i18n="studioDraftBack">重新選題</button>
+          <button class="modal-btn studio-submit-btn" id="studioConfirmDraftBtn" type="button" data-i18n="studioDraftConfirm">確認定稿並生成插畫配音</button>
+        </div>
+      </div>
+
+      <!-- Live 4-Stage Pipeline Progress View -->
+      <div class="studio-progress-view" id="studioProgressView" hidden>
+        <div class="studio-progress-meta">
+          <span class="studio-progress-theme" id="studioProgressTheme"></span>
+          <span class="studio-progress-pct" id="studioProgressPct">0%</span>
+        </div>
+        <div class="studio-progress-bar" aria-hidden="true">
+          <div class="studio-progress-fill" id="studioProgressFill"></div>
+        </div>
+        <ul class="studio-stages" id="studioStagesList">
+          <li class="studio-stage-item" data-stage="story">
+            <span class="studio-stage-dot" aria-hidden="true"></span>
+            <div class="studio-stage-copy">
+              <strong data-i18n="studioStage1">MCP: story · 事實檢索與雙版故事</strong>
+              <small class="studio-stage-detail"></small>
+            </div>
+          </li>
+          <li class="studio-stage-item" data-stage="pre_illustration">
+            <span class="studio-stage-dot" aria-hidden="true"></span>
+            <div class="studio-stage-copy">
+              <strong data-i18n="studioStage2">MCP: pre-illustration · 8 頁分鏡與參考圖</strong>
+              <small class="studio-stage-detail"></small>
+            </div>
+          </li>
+          <li class="studio-stage-item" data-stage="illustration">
+            <span class="studio-stage-dot" aria-hidden="true"></span>
+            <div class="studio-stage-copy">
+              <strong data-i18n="studioStage3">MCP: illustration · 角色一致插畫與排版</strong>
+              <small class="studio-stage-detail"></small>
+            </div>
+          </li>
+          <li class="studio-stage-item" data-stage="voice">
+            <span class="studio-stage-dot" aria-hidden="true"></span>
+            <div class="studio-stage-copy">
+              <strong data-i18n="studioStage4">MCP: voice · 多語種旁白合成</strong>
+              <small class="studio-stage-detail"></small>
+            </div>
+          </li>
+        </ul>
+        <p class="studio-error" id="studioProgressError" role="alert" hidden></p>
+        <div class="studio-actions" id="studioProgressFailActions" hidden>
+          <button class="reader-nav-btn" id="studioBackToFormBtn" type="button" data-i18n="studioCancel">返回</button>
+        </div>
+      </div>
+
+      <!-- Success View -->
+      <div class="studio-success-view" id="studioSuccessView" hidden>
+        <div class="studio-success-burst" aria-hidden="true">✦</div>
+        <h3 class="studio-success-title" data-i18n="studioDoneTitle">新故事樹已種在童畫島！</h3>
+        <p class="studio-success-book" id="studioSuccessBookTitle"></p>
+        <p class="studio-success-sub" data-i18n="studioDoneSub">插畫、多語種旁白與文化小測驗皆已就緒。</p>
+        <div class="studio-success-actions">
+          <button class="modal-btn" id="studioOpenNewBtn" type="button" data-i18n="studioOpenNewBook">打開新繪本</button>
+          <button class="reader-nav-btn" id="studioExportNewBtn" type="button" data-i18n="exportBundle">一鍵導出 EPUB3 + HTML5</button>
+          <button class="reader-nav-btn" id="studioCreateAnotherBtn" type="button" data-i18n="studioCreateAnother">再創一本</button>
+          <button class="reader-nav-btn" id="studioDoneCloseBtn" type="button" data-i18n="backToIsland">返回童畫島</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FALLBACK IF WEBGL / CDN UNAVAILABLE -->
+  <div class="fallback" id="webglFallback" hidden>
+    <div class="fallback-card">
+      <h2 data-i18n="webglErrorTitle">無法載入 3D 島嶼</h2>
+      <p data-i18n="webglErrorNote">請確認網路連線並啟用 WebGL 後重新整理。</p>
+    </div>
+  </div>
+
+  <div class="tooltip" id="tooltip" role="tooltip" aria-hidden="true"></div>
+  <audio id="bgmAudioEl" src="./assets/bgm_story_isle.mp3" loop preload="auto"></audio>
+</div>
+
+<!-- Three.js r147 classic global scripts (works on both file:// and http://) -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+
+<!-- App modules -->
+<script src="./js/i18n.js"></script>
+<script src="./js/books_data.js"></script>
+<script src="./js/textures.js"></script>
+<script src="./js/world.js"></script>
+<script src="./js/trees.js"></script>
+<script src="./js/bgm.js"></script>
+<script src="./js/reader.js"></script>
+<script src="./js/studio.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>

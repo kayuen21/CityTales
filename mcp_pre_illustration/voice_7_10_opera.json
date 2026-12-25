@@ -1,0 +1,221 @@
+{
+  "story_id": "opera-7-10",
+  "theme": "粵劇",
+  "age_band": "7-10",
+  "target_languages": [
+    "yue",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "pages": [
+    {
+      "page_no": 1,
+      "source_scene_id": "op_01",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "「鏘！」鑼鼓敲響，彩色竹戲棚亮起暖紅燈光。包媽媽帶小包認識這項紮根廣東、香港與澳門的經典表演藝術——粵劇，它因歷史悠久又充滿情感，被美譽為「南國紅豆」。",
+        "zh-TW": "「鏘！」鑼鼓敲響，彩色竹戲棚亮起暖紅燈光。包媽媽帶小包認識這項紮根廣東、香港與澳門的經典表演藝術——粵劇，它因歷史悠久又充滿情感，被美譽為「南國紅豆」。",
+        "zh-CN": "“锵！”锣鼓敲响，彩色竹戏棚亮起暖红灯光。包妈妈带小包认识这项扎根广东、香港与澳门的经典表演艺术——粤剧，它因历史悠久又充满情感，被美誉为“南国红豆”。",
+        "en": "Clang! Gongs echoed beneath the glowing red lanterns of a bamboo theatre. Mommy Bao introduced Ben to Cantonese opera—poetically nicknamed the 'Red Bean of the South'—cherished across Guangdong, Hong Kong, and Macau.",
+        "pt": "Os gongos ecoaram sob as lanternas do teatro de bambu. A Mamã Bao apresentou ao Ben a ópera cantonesa, conhecida poeticamente como o 'Feijão Vermelho do Sul'."
+      },
+      "full_text": {
+        "yue": "「鏘！」鑼鼓敲響，彩色竹戲棚亮起暖紅燈光。包媽媽帶小包認識這項紮根廣東、香港與澳門的經典表演藝術——粵劇，它因歷史悠久又充滿情感，被美譽為「南國紅豆」。",
+        "zh-TW": "「鏘！」鑼鼓敲響，彩色竹戲棚亮起暖紅燈光。包媽媽帶小包認識這項紮根廣東、香港與澳門的經典表演藝術——粵劇，它因歷史悠久又充滿情感，被美譽為「南國紅豆」。",
+        "zh-CN": "“锵！”锣鼓敲响，彩色竹戏棚亮起暖红灯光。包妈妈带小包认识这项扎根广东、香港与澳门的经典表演艺术——粤剧，它因历史悠久又充满情感，被美誉为“南国红豆”。",
+        "en": "Clang! Gongs echoed beneath the glowing red lanterns of a bamboo theatre. Mommy Bao introduced Ben to Cantonese opera—poetically nicknamed the 'Red Bean of the South'—cherished across Guangdong, Hong Kong, and Macau.",
+        "pt": "Os gongos ecoaram sob as lanternas do teatro de bambu. A Mamã Bao apresentou ao Ben a ópera cantonesa, conhecida poeticamente como o 'Feijão Vermelho do Sul'."
+      },
+      "overlay_text": {
+        "zh-TW": "大鑼一響，粵劇開場囉！",
+        "zh-CN": "大锣一响，粤剧开场啰！",
+        "en": "The gong rings—curtains rise!",
+        "pt": "O gongo soa, o teatro abre!"
+      }
+    },
+    {
+      "page_no": 2,
+      "source_scene_id": "op_02",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "舞台上，花旦輕抖長長的白水袖，像雲浪一樣翻飛。包媽媽介紹粵劇講究「唱、做、念、打」四功，一個眼神加上水袖動作，就能在沒有真實道具下演出風雨與心情。",
+        "zh-TW": "舞台上，花旦輕抖長長的白水袖，像雲浪一樣翻飛。包媽媽介紹粵劇講究「唱、做、念、打」四功，一個眼神加上水袖動作，就能在沒有真實道具下演出風雨與心情。",
+        "zh-CN": "舞台上，花旦轻抖长长的白水袖，像云浪一样翻飞。包妈妈介绍粤剧讲究“唱、做、念、打”四功，一个眼神加上水袖动作，就能在没有真实道具下演出风雨与心情。",
+        "en": "On stage, silk 'water sleeves' swept like ocean clouds. Mommy Bao explained the Four Skills—singing, acting, reciting, and acrobatics—where expressive eyes and sleeves conjure storms, joy, or sorrow without real props.",
+        "pt": "No palco, as 'mangas de água' voavam como ondas. A Mamã Bao explicou as Quatro Artes: cantar, representar, recitar e acrobacia para mostrar emoções sem cenários complexos."
+      },
+      "full_text": {
+        "yue": "舞台上，花旦輕抖長長的白水袖，像雲浪一樣翻飛。包媽媽介紹粵劇講究「唱、做、念、打」四功，一個眼神加上水袖動作，就能在沒有真實道具下演出風雨與心情。",
+        "zh-TW": "舞台上，花旦輕抖長長的白水袖，像雲浪一樣翻飛。包媽媽介紹粵劇講究「唱、做、念、打」四功，一個眼神加上水袖動作，就能在沒有真實道具下演出風雨與心情。",
+        "zh-CN": "舞台上，花旦轻抖长长的白水袖，像云浪一样翻飞。包妈妈介绍粤剧讲究“唱、做、念、打”四功，一个眼神加上水袖动作，就能在没有真实道具下演出风雨与心情。",
+        "en": "On stage, silk 'water sleeves' swept like ocean clouds. Mommy Bao explained the Four Skills—singing, acting, reciting, and acrobatics—where expressive eyes and sleeves conjure storms, joy, or sorrow without real props.",
+        "pt": "No palco, as 'mangas de água' voavam como ondas. A Mamã Bao explicou as Quatro Artes: cantar, representar, recitar e acrobacia para mostrar emoções sem cenários complexos."
+      },
+      "overlay_text": {
+        "zh-TW": "長長水袖，會飛也會說話。",
+        "zh-CN": "长长水袖，会飞也会说话。",
+        "en": "Flowing silk sleeves tell the story.",
+        "pt": "Mangas longas contam a história."
+      }
+    },
+    {
+      "page_no": 3,
+      "source_scene_id": "op_03",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "後台展示桌上排滿華麗的鳳冠與精緻臉譜。紅色代表忠勇熱誠，金黃色象徵尊貴或神仙，白與青色則各有不同性格。看懂顏色密碼，就能立刻認識台上每個角色！",
+        "zh-TW": "後台展示桌上排滿華麗的鳳冠與精緻臉譜。紅色代表忠勇熱誠，金黃色象徵尊貴或神仙，白與青色則各有不同性格。看懂顏色密碼，就能立刻認識台上每個角色！",
+        "zh-CN": "后台展示桌上排满华丽的凤冠与精致脸谱。红色代表忠勇热诚，金黄色象征尊贵或神仙，白与青色则各有不同性格。看懂颜色密码，就能立刻认识台上每个角色！",
+        "en": "Phoenix crowns and painted face masks sparkled backstage. Red signals courage and loyalty, gold represents nobility or deities, and every line acts as a visual code helping audiences read each character instantly.",
+        "pt": "Coroas de fénix e máscaras pintadas brilhavam nos bastidores. O vermelho simboliza coragem e lealdade, e o dourado representa nobreza ou divindades."
+      },
+      "full_text": {
+        "yue": "後台展示桌上排滿華麗的鳳冠與精緻臉譜。紅色代表忠勇熱誠，金黃色象徵尊貴或神仙，白與青色則各有不同性格。看懂顏色密碼，就能立刻認識台上每個角色！",
+        "zh-TW": "後台展示桌上排滿華麗的鳳冠與精緻臉譜。紅色代表忠勇熱誠，金黃色象徵尊貴或神仙，白與青色則各有不同性格。看懂顏色密碼，就能立刻認識台上每個角色！",
+        "zh-CN": "后台展示桌上排满华丽的凤冠与精致脸谱。红色代表忠勇热诚，金黄色象征尊贵或神仙，白与青色则各有不同性格。看懂颜色密码，就能立刻认识台上每个角色！",
+        "en": "Phoenix crowns and painted face masks sparkled backstage. Red signals courage and loyalty, gold represents nobility or deities, and every line acts as a visual code helping audiences read each character instantly.",
+        "pt": "Coroas de fénix e máscaras pintadas brilhavam nos bastidores. O vermelho simboliza coragem e lealdade, e o dourado representa nobreza ou divindades."
+      },
+      "overlay_text": {
+        "zh-TW": "亮麗臉譜，藏著性格秘密。",
+        "zh-CN": "亮丽脸谱，藏着性格秘密。",
+        "en": "Colors show brave and kind hearts.",
+        "pt": "Cores mostram coragem e bondade."
+      }
+    },
+    {
+      "page_no": 4,
+      "source_scene_id": "op_04",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "戲棚旁設有文化體驗區。包媽媽問小包：「我們要先練習優雅的水袖身段，還是先認識臉譜的顏色密碼與性格象徵呢？」",
+        "zh-TW": "戲棚旁設有文化體驗區。包媽媽問小包：「我們要先練習優雅的水袖身段，還是先認識臉譜的顏色密碼與性格象徵呢？」",
+        "zh-CN": "戏棚旁设有文化体验区。包妈妈问小包：“我们要先练习优雅的水袖身段，还是先认识脸谱的颜色密码与性格象征呢？”",
+        "en": "Beside the theatre stood a hands-on cultural corner. Mommy Bao asked: would Ben like to try sweeping water sleeves first, or explore the hidden colour language of opera face paint?",
+        "pt": "Ao lado do teatro havia uma oficina cultural. O Ben preferia experimentar as mangas de água ou aprender os significados das cores faciais?"
+      },
+      "full_text": {
+        "yue": "戲棚旁設有文化體驗區。包媽媽問小包：「我們要先練習優雅的水袖身段，還是先認識臉譜的顏色密碼與性格象徵呢？」",
+        "zh-TW": "戲棚旁設有文化體驗區。包媽媽問小包：「我們要先練習優雅的水袖身段，還是先認識臉譜的顏色密碼與性格象徵呢？」",
+        "zh-CN": "戏棚旁设有文化体验区。包妈妈问小包：“我们要先练习优雅的水袖身段，还是先认识脸谱的颜色密码与性格象征呢？”",
+        "en": "Beside the theatre stood a hands-on cultural corner. Mommy Bao asked: would Ben like to try sweeping water sleeves first, or explore the hidden colour language of opera face paint?",
+        "pt": "Ao lado do teatro havia uma oficina cultural. O Ben preferia experimentar as mangas de água ou aprender os significados das cores faciais?"
+      },
+      "overlay_text": {
+        "zh-TW": "先甩水袖，還是學畫臉譜？",
+        "zh-CN": "先甩水袖，还是学画脸谱？",
+        "en": "Twirl sleeves or explore face colors?",
+        "pt": "Rodar mangas ou ver cores?"
+      }
+    },
+    {
+      "page_no": 5,
+      "source_scene_id": "op_05a",
+      "branch_id": "A",
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "小包手腕輕轉一抖，長長水袖在空中畫出一道優雅弧線！包媽媽笑著說，專業演員每天都要反覆練習基本功，才能讓動作看起來像蝴蝶一樣輕盈自然。",
+        "zh-TW": "小包手腕輕轉一抖，長長水袖在空中畫出一道優雅弧線！包媽媽笑著說，專業演員每天都要反覆練習基本功，才能讓動作看起來像蝴蝶一樣輕盈自然。",
+        "zh-CN": "小包手腕轻转一抖，长长水袖在空中画出一道优雅弧线！包妈妈笑着说，专业演员每天都要反复练习基本功，才能让动作看起来像蝴蝶一样轻盈自然。",
+        "en": "With a gentle flick of his wrist, Ben sent the silk sleeves curving like butterfly wings. Mommy Bao smiled: real performers practice daily for years so difficult motions look effortless.",
+        "pt": "Com um giro suave do pulso, o Ben fez as mangas desenharem curvas no ar. A Mamã Bao explicou que os artistas treinam todos os dias para parecerem leves."
+      },
+      "full_text": {
+        "yue": "小包手腕輕轉一抖，長長水袖在空中畫出一道優雅弧線！包媽媽笑著說，專業演員每天都要反覆練習基本功，才能讓動作看起來像蝴蝶一樣輕盈自然。",
+        "zh-TW": "小包手腕輕轉一抖，長長水袖在空中畫出一道優雅弧線！包媽媽笑著說，專業演員每天都要反覆練習基本功，才能讓動作看起來像蝴蝶一樣輕盈自然。",
+        "zh-CN": "小包手腕轻转一抖，长长水袖在空中画出一道优雅弧线！包妈妈笑着说，专业演员每天都要反复练习基本功，才能让动作看起来像蝴蝶一样轻盈自然。",
+        "en": "With a gentle flick of his wrist, Ben sent the silk sleeves curving like butterfly wings. Mommy Bao smiled: real performers practice daily for years so difficult motions look effortless.",
+        "pt": "Com um giro suave do pulso, o Ben fez as mangas desenharem curvas no ar. A Mamã Bao explicou que os artistas treinam todos os dias para parecerem leves."
+      },
+      "overlay_text": {
+        "zh-TW": "袖子飛起來，像快樂蝴蝶！",
+        "zh-CN": "袖子飞起来，像快乐蝴蝶！",
+        "en": "Sleeves flutter like a bright butterfly!",
+        "pt": "A manga voa como borboleta!"
+      }
+    },
+    {
+      "page_no": 6,
+      "source_scene_id": "op_05b",
+      "branch_id": "B",
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "包媽媽在小包臉頰貼上一顆紅星，講解紅色象徵勇氣與真誠。照著鏡子，小包發現傳統戲曲的化妝並不是「戴面具」，而是幫演員把內心故事傳遞給最後一排觀眾。",
+        "zh-TW": "包媽媽在小包臉頰貼上一顆紅星，講解紅色象徵勇氣與真誠。照著鏡子，小包發現傳統戲曲的化妝並不是「戴面具」，而是幫演員把內心故事傳遞給最後一排觀眾。",
+        "zh-CN": "包妈妈在小包脸颊贴上一颗红星，讲解红色象征勇气与真诚。照着镜子，小包发现传统戏曲的化妆并不是“戴面具”，而是帮演员把内心故事传递给最后一排观众。",
+        "en": "Mommy Bao placed a tiny red star on Ben's cheek to symbolize bravery and sincerity. Looking in the mirror, Ben realized stage makeup helps carry a hero's feelings all the way to the back row.",
+        "pt": "A Mamã Bao colocou uma pequena estrela vermelha na face do Ben, símbolo de coragem. Ele percebeu que a maquilhagem ajuda a mostrar emoções até à última fila."
+      },
+      "full_text": {
+        "yue": "包媽媽在小包臉頰貼上一顆紅星，講解紅色象徵勇氣與真誠。照著鏡子，小包發現傳統戲曲的化妝並不是「戴面具」，而是幫演員把內心故事傳遞給最後一排觀眾。",
+        "zh-TW": "包媽媽在小包臉頰貼上一顆紅星，講解紅色象徵勇氣與真誠。照著鏡子，小包發現傳統戲曲的化妝並不是「戴面具」，而是幫演員把內心故事傳遞給最後一排觀眾。",
+        "zh-CN": "包妈妈在小包脸颊贴上一颗红星，讲解红色象征勇气与真诚。照着镜子，小包发现传统戏曲的化妆并不是“戴面具”，而是帮演员把内心故事传递给最后一排观众。",
+        "en": "Mommy Bao placed a tiny red star on Ben's cheek to symbolize bravery and sincerity. Looking in the mirror, Ben realized stage makeup helps carry a hero's feelings all the way to the back row.",
+        "pt": "A Mamã Bao colocou uma pequena estrela vermelha na face do Ben, símbolo de coragem. Ele percebeu que a maquilhagem ajuda a mostrar emoções até à última fila."
+      },
+      "overlay_text": {
+        "zh-TW": "小小紅星，勇敢又真誠。",
+        "zh-CN": "小小红星，勇敢又真诚。",
+        "en": "A tiny red star for courage.",
+        "pt": "Uma estrela vermelha de coragem."
+      }
+    },
+    {
+      "page_no": 7,
+      "source_scene_id": "op_06",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "演出尾聲掌聲如潮。小包看見白髮長輩和小朋友一起笑著拍手。原來粵劇像一條溫暖的絲帶，用熟悉的粵語音律把不同世代的回憶緊緊相連。",
+        "zh-TW": "演出尾聲掌聲如潮。小包看見白髮長輩和小朋友一起笑著拍手。原來粵劇像一條溫暖的絲帶，用熟悉的粵語音律把不同世代的回憶緊緊相連。",
+        "zh-CN": "演出尾声掌声如潮。小包看见白发长辈和小朋友一起笑着拍手。原来粤剧像一条温暖的丝带，用熟悉的粤语音律把不同世代的回忆紧紧相连。",
+        "en": "Thunderous applause filled the theatre. Watching grandparents and children cheer together, Ben saw how Cantonese opera acts as a bright ribbon linking generations through shared language and music.",
+        "pt": "Os aplausos encheram o teatro. Vendo avós e crianças sorrirem juntos, o Ben percebeu como a ópera cantonesa une gerações pela língua e pela música."
+      },
+      "full_text": {
+        "yue": "演出尾聲掌聲如潮。小包看見白髮長輩和小朋友一起笑著拍手。原來粵劇像一條溫暖的絲帶，用熟悉的粵語音律把不同世代的回憶緊緊相連。",
+        "zh-TW": "演出尾聲掌聲如潮。小包看見白髮長輩和小朋友一起笑著拍手。原來粵劇像一條溫暖的絲帶，用熟悉的粵語音律把不同世代的回憶緊緊相連。",
+        "zh-CN": "演出尾声掌声如潮。小包看见白发长辈和小朋友一起笑着拍手。原来粤剧像一条温暖的丝带，用熟悉的粤语音律把不同世代的回忆紧紧相连。",
+        "en": "Thunderous applause filled the theatre. Watching grandparents and children cheer together, Ben saw how Cantonese opera acts as a bright ribbon linking generations through shared language and music.",
+        "pt": "Os aplausos encheram o teatro. Vendo avós e crianças sorrirem juntos, o Ben percebeu como a ópera cantonesa une gerações pela língua e pela música."
+      },
+      "overlay_text": {
+        "zh-TW": "掌聲響起，故事代代傳承。",
+        "zh-CN": "掌声响起，故事代代传承。",
+        "en": "Applause links past stories to today.",
+        "pt": "Aplausos unem o passado e hoje."
+      }
+    },
+    {
+      "page_no": 8,
+      "source_scene_id": "story_isle_epilogue",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "夕陽化作滿天星斗，小包拿著親手畫的戲台回家，童畫島上綻放出一棵優雅的紫藍色藍花楹。傳統藝術只要有人欣賞與傳承，就永遠不會褪色。",
+        "zh-TW": "夕陽化作滿天星斗，小包拿著親手畫的戲台回家，童畫島上綻放出一棵優雅的紫藍色藍花楹。傳統藝術只要有人欣賞與傳承，就永遠不會褪色。",
+        "zh-CN": "夕阳化作满天星斗，小包拿着亲手画的戏台回家，童画岛上绽放出一棵优雅的紫蓝色蓝花楹。传统艺术只要有人欣赏与传承，就永远不会褪色。",
+        "en": "As dusk melted into starlight, Ben brought his opera drawing home and a violet jacaranda tree blossomed on Story Isle. Living art stays bright whenever new generations learn and care.",
+        "pt": "Sob as estrelas, o Ben levou o seu desenho e uma árvore jacarandá floresceu na ilha. A arte tradicional permanece viva enquanto for apreciada."
+      },
+      "full_text": {
+        "yue": "夕陽化作滿天星斗，小包拿著親手畫的戲台回家，童畫島上綻放出一棵優雅的紫藍色藍花楹。傳統藝術只要有人欣賞與傳承，就永遠不會褪色。",
+        "zh-TW": "夕陽化作滿天星斗，小包拿著親手畫的戲台回家，童畫島上綻放出一棵優雅的紫藍色藍花楹。傳統藝術只要有人欣賞與傳承，就永遠不會褪色。",
+        "zh-CN": "夕阳化作满天星斗，小包拿着亲手画的戏台回家，童画岛上绽放出一棵优雅的紫蓝色蓝花楹。传统艺术只要有人欣赏与传承，就永远不会褪色。",
+        "en": "As dusk melted into starlight, Ben brought his opera drawing home and a violet jacaranda tree blossomed on Story Isle. Living art stays bright whenever new generations learn and care.",
+        "pt": "Sob as estrelas, o Ben levou o seu desenho e uma árvore jacarandá floresceu na ilha. A arte tradicional permanece viva enquanto for apreciada."
+      },
+      "overlay_text": {
+        "zh-TW": "新故事長成大樹！",
+        "zh-CN": "新故事长成大树！",
+        "en": "A new tree grows!",
+        "pt": "Nasce uma nova árvore!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,674 @@
+{
+  "story_id": "cheung-chau-bun-festival-ben-3-6",
+  "theme": "長洲太平清醮",
+  "title": {
+    "zh-TW": "小包與長洲包山節",
+    "zh-CN": "小包与长洲包山节",
+    "en": "Ben and the Cheung Chau Bun Festival",
+    "pt": "Ben e o Festival dos Pães de Cheung Chau"
+  },
+  "provider": "openrouter",
+  "model": "bytedance-seed/seedream-5-5",
+  "target_dimensions": "832x1280",
+  "aspect_ratio": "0.65:1",
+  "reference_sheet_path": "./generated\\cheungchau_seedream5\\character_sheet.jpg",
+  "languages": [
+    "zh-TW",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "pages_generated": 8,
+  "pages": [
+    {
+      "page_no": 1,
+      "source_scene_id": "s_01",
+      "branch_id": null,
+      "raw_image_path": "./generated\\cheungchau_seedream5\\raw\\page_01.png",
+      "element_references_used": [
+        "Cheung Chau Ferry"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Cheung Chau Ferry"
+        ],
+        "usage": {
+          "prompt_tokens": 2017,
+          "completion_tokens": 3610,
+          "total_tokens": 5627,
+          "cost": 0.036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.036,
+            "upstream_inference_prompt_cost": 0.016,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-TW\\page_01.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "坐船去長洲"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-CN\\page_01.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "坐船去长洲"
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_seedream5\\en\\page_01.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Ferry to Cheung Chau"
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_seedream5\\pt\\page_01.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Ferry para Cheung Chau"
+        }
+      }
+    },
+    {
+      "page_no": 2,
+      "source_scene_id": "s_02",
+      "branch_id": null,
+      "raw_image_path": "./generated\\cheungchau_seedream5\\raw\\page_02.png",
+      "element_references_used": [
+        "Cheung Chau Bamboo Bun Tower (包山)"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Cheung Chau Bamboo Bun Tower ()"
+        ],
+        "usage": {
+          "prompt_tokens": 1960,
+          "completion_tokens": 3610,
+          "total_tokens": 5570,
+          "cost": 0.036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.036,
+            "upstream_inference_prompt_cost": 0.016,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-TW\\page_02.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "高高的包山"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-CN\\page_02.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "高高的包山"
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_seedream5\\en\\page_02.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Tall bun towers"
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_seedream5\\pt\\page_02.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Torres de pães"
+        }
+      }
+    },
+    {
+      "page_no": 3,
+      "source_scene_id": "s_03",
+      "branch_id": null,
+      "raw_image_path": "./generated\\cheungchau_seedream5\\raw\\page_03.png",
+      "element_references_used": [
+        "Cheung Chau Piu Sik Parade (飄色巡遊)"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Cheung Chau Piu Sik Parade ()"
+        ],
+        "usage": {
+          "prompt_tokens": 1947,
+          "completion_tokens": 3610,
+          "total_tokens": 5557,
+          "cost": 0.036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.036,
+            "upstream_inference_prompt_cost": 0.016,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-TW\\page_03.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "飄色巡遊來了"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-CN\\page_03.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "飘色巡游来了"
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_seedream5\\en\\page_03.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Parade time!"
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_seedream5\\pt\\page_03.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Chegou o desfile!"
+        }
+      }
+    },
+    {
+      "page_no": 4,
+      "source_scene_id": "s_04",
+      "branch_id": null,
+      "raw_image_path": "./generated\\cheungchau_seedream5\\raw\\page_04.png",
+      "element_references_used": [
+        "Ping On Bun (平安包)",
+        "Cheung Chau Piu Sik Parade (飄色巡遊)"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Ping On Bun ()",
+          "Cheung Chau Piu Sik Parade ()"
+        ],
+        "usage": {
+          "prompt_tokens": 2234,
+          "completion_tokens": 3610,
+          "total_tokens": 5844,
+          "cost": 0.044,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.044,
+            "upstream_inference_prompt_cost": 0.024,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-TW\\page_04.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "先做什麼呢？"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-CN\\page_04.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "先做什么呢？"
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_seedream5\\en\\page_04.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "What first?"
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_seedream5\\pt\\page_04.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "O que primeiro?"
+        }
+      }
+    },
+    {
+      "page_no": 5,
+      "source_scene_id": "s_05",
+      "branch_id": "A",
+      "raw_image_path": "./generated\\cheungchau_seedream5\\raw\\page_05.png",
+      "element_references_used": [
+        "Cheung Chau Piu Sik Parade (飄色巡遊)"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Cheung Chau Piu Sik Parade ()"
+        ],
+        "usage": {
+          "prompt_tokens": 1958,
+          "completion_tokens": 3610,
+          "total_tokens": 5568,
+          "cost": 0.036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.036,
+            "upstream_inference_prompt_cost": 0.016,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-TW\\page_05.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "像彩虹的巡遊"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-CN\\page_05.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "像彩虹的巡游"
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_seedream5\\en\\page_05.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "A rainbow parade"
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_seedream5\\pt\\page_05.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Desfile arco-íris"
+        }
+      }
+    },
+    {
+      "page_no": 6,
+      "source_scene_id": "s_06",
+      "branch_id": "B",
+      "raw_image_path": "./generated\\cheungchau_seedream5\\raw\\page_06.png",
+      "element_references_used": [
+        "Ping On Bun (平安包)"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Ping On Bun ()"
+        ],
+        "usage": {
+          "prompt_tokens": 1975,
+          "completion_tokens": 3610,
+          "total_tokens": 5585,
+          "cost": 0.036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.036,
+            "upstream_inference_prompt_cost": 0.016,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-TW\\page_06.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "我做的小包子"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-CN\\page_06.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "我做的小包子"
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_seedream5\\en\\page_06.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "My little bun"
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_seedream5\\pt\\page_06.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "O meu pãozinho"
+        }
+      }
+    },
+    {
+      "page_no": 7,
+      "source_scene_id": "s_07",
+      "branch_id": null,
+      "raw_image_path": "./generated\\cheungchau_seedream5\\raw\\page_07.png",
+      "element_references_used": [
+        "Cheung Chau Ferry"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Cheung Chau Ferry"
+        ],
+        "usage": {
+          "prompt_tokens": 1960,
+          "completion_tokens": 3610,
+          "total_tokens": 5570,
+          "cost": 0.036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.036,
+            "upstream_inference_prompt_cost": 0.016,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-TW\\page_07.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "一齊祈求平安"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-CN\\page_07.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "一起祈求平安"
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_seedream5\\en\\page_07.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Wishing for peace"
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_seedream5\\pt\\page_07.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Desejar paz"
+        }
+      }
+    },
+    {
+      "page_no": 8,
+      "source_scene_id": "s_07",
+      "branch_id": null,
+      "raw_image_path": "./generated\\cheungchau_seedream5\\raw\\page_08.png",
+      "element_references_used": [
+        "Cheung Chau Ferry"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Cheung Chau Ferry"
+        ],
+        "usage": {
+          "prompt_tokens": 1964,
+          "completion_tokens": 3610,
+          "total_tokens": 5574,
+          "cost": 0.036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.036,
+            "upstream_inference_prompt_cost": 0.016,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-TW\\page_08.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "一齊祈求平安"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_seedream5\\zh-CN\\page_08.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "一起祈求平安"
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_seedream5\\en\\page_08.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Wishing for peace"
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_seedream5\\pt\\page_08.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Desejar paz"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,726 @@
+{
+  "story_id": "taio-3-6",
+  "theme": "大澳棚屋",
+  "provider": "openrouter",
+  "model": "qwen/qwen-audio-3.1-tts-flash",
+  "languages": [
+    "yue",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "text_source": "full_text",
+  "pages_synthesized": 8,
+  "pages": [
+    {
+      "page_no": 1,
+      "speaker": "narrator",
+      "audio": {
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice\\zh-CN\\page_01.mp3",
+          "text": "今天，小包和包妈妈搭小船来到大澳。水道两旁有一排排木柱撑起的房子，那就是大澳的棚屋。",
+          "duration_seconds": 10.15,
+          "bytes": 203131,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 203131,
+            "tts_input": "今天，小包和包妈妈搭小船来到大澳。水道两旁有一排排木柱撑起的房子，那就是大澳的棚屋。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "yue": {
+          "output_path": "./generated\\taio_voice\\yue\\page_01.mp3",
+          "text": "今天，小包和包媽媽搭小船來到大澳。水道兩旁有一排排木柱撐起的房子，那就是大澳的棚屋。",
+          "duration_seconds": 12.41,
+          "bytes": 248251,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 248251,
+            "tts_input": "今天，小包和包麻媽搭小船來到大澳。水道兩旁有一排排木柱撐起的房子，那就是大澳的棚屋。",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice\\pt\\page_01.mp3",
+          "text": "Hoje, o Ben e a Mamã Bao foram de barco até Tai O. Ao longo da água havia fileiras de casas assentes em postes de madeira: são as casas de palafita.",
+          "duration_seconds": 12.74,
+          "bytes": 254971,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 254971,
+            "tts_input": "Hoje, o Ben e a Mamã Bao foram de barco até Tai O. Ao longo da água havia fileiras de casas assentes em postes de madeira: são as casas de palafita.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice\\en\\page_01.mp3",
+          "text": "Today, Ben and Mommy Bao took a small boat into Tai O. Rows of houses stood on wooden poles along the water—those are Tai O's stilt houses.",
+          "duration_seconds": 14.66,
+          "bytes": 293371,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 293371,
+            "tts_input": "Today, Ben and Mommy Bao took a small boat into Tai O. Rows of houses stood on wooden poles along the water—those are Tai O's stilt houses.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 2,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\taio_voice\\yue\\page_02.mp3",
+          "text": "包媽媽說：「水上人家以前靠捕魚生活，就住在這些棚屋裡。」小包向岸邊的婆婆揮了揮手。",
+          "duration_seconds": 11.18,
+          "bytes": 223771,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 223771,
+            "tts_input": "包麻媽說，水上人家以前靠捕魚生活，就住在這些棚屋裡。小包向岸邊的婆婆揮了揮手。",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "：「",
+                "to": "，",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice\\zh-CN\\page_02.mp3",
+          "text": "包妈妈说：“水上人家以前靠捕鱼生活，就住在这些棚屋里。”小包向岸边的婆婆挥了挥手。",
+          "duration_seconds": 9.72,
+          "bytes": 194491,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 194491,
+            "tts_input": "包妈妈说：“水上人家以前靠捕鱼生活，就住在这些棚屋里。”小包向岸边的婆婆挥了挥手。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice\\en\\page_02.mp3",
+          "text": "Mommy Bao said, 'Fishing families built these homes right over the water.' Ben gave a gentle wave to a grandmother on the porch.",
+          "duration_seconds": 10.32,
+          "bytes": 206491,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 206491,
+            "tts_input": "Mommy Bao said, 'Fishing families built these homes right over the water.' Ben gave a gentle wave to a grandmother on the porch.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice\\pt\\page_02.mp3",
+          "text": "A Mamã Bao explicou: «Famílias de pescadores construíram estas casas sobre a água.» O Ben acenou com calma a uma senhora na varanda.",
+          "duration_seconds": 12.5,
+          "bytes": 250171,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 250171,
+            "tts_input": "A Mamã Bao explicou: «Famílias de pescadores construíram estas casas sobre a água.» O Ben acenou com calma a uma senhora na varanda.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 3,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\taio_voice\\yue\\page_03.mp3",
+          "text": "船慢慢經過，小包看見棚屋底下粗粗的木柱、門外的小木梯，還有停在旁邊的小漁船。",
+          "duration_seconds": 10.58,
+          "bytes": 211771,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 211771,
+            "tts_input": "船慢慢經過，小包看見棚屋底下粗粗的木柱、門外的小木梯，還有停在旁邊的小漁船。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice\\en\\page_03.mp3",
+          "text": "As the boat glided by, Ben spotted sturdy wooden stilts underneath, little ladders by the doors, and small fishing boats tied alongside.",
+          "duration_seconds": 11.38,
+          "bytes": 227611,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 227611,
+            "tts_input": "As the boat glided by, Ben spotted sturdy wooden stilts underneath, little ladders by the doors, and small fishing boats tied alongside.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice\\zh-CN\\page_03.mp3",
+          "text": "船慢慢经过，小包看见棚屋底下粗粗的木柱、门外的小木梯，还有停在旁边的小渔船。",
+          "duration_seconds": 10.15,
+          "bytes": 203131,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 203131,
+            "tts_input": "船慢慢经过，小包看见棚屋底下粗粗的木柱、门外的小木梯，还有停在旁边的小渔船。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice\\pt\\page_03.mp3",
+          "text": "Enquanto o barco passava devagar, o Ben viu os postes grossos por baixo das casas, escadinhas de madeira junto às portas e pequenos barcos atracados ao lado.",
+          "duration_seconds": 12.67,
+          "bytes": 253531,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 253531,
+            "tts_input": "Enquanto o barco passava devagar, o Ben viu os postes grossos por baixo das casas, escadinhas de madeira junto às portas e pequenos barcos atracados ao lado.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 4,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\taio_voice\\yue\\page_04.mp3",
+          "text": "走到木碼頭，桌上放著畫紙和蠟筆。包媽媽問小包：「你要先看小船，還是先畫棚屋呢？」",
+          "duration_seconds": 8.83,
+          "bytes": 176731,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 176731,
+            "tts_input": "走到木碼頭，桌上放著畫紙和蠟筆。包麻媽問小包，你要先看小船，還是先畫棚屋呢？",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "：「",
+                "to": "，",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice\\zh-CN\\page_04.mp3",
+          "text": "走到木码头，桌上放着画纸和蜡笔。包妈妈问小包：“你要先看小船，还是先画棚屋呢？”",
+          "duration_seconds": 9.1,
+          "bytes": 182011,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 182011,
+            "tts_input": "走到木码头，桌上放着画纸和蜡笔。包妈妈问小包：“你要先看小船，还是先画棚屋呢？”",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice\\en\\page_04.mp3",
+          "text": "On the wooden pier sat a pad of paper and crayons. Mommy Bao asked, 'Do you want to watch the boats first, or draw the stilt houses?'",
+          "duration_seconds": 11.45,
+          "bytes": 229051,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 229051,
+            "tts_input": "On the wooden pier sat a pad of paper and crayons. Mommy Bao asked, 'Do you want to watch the boats first, or draw the stilt houses?'",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice\\pt\\page_04.mp3",
+          "text": "No cais de madeira havia papel e lápis de cera. A Mamã Bao perguntou: «Queres ver primeiro os barcos ou desenhar as casas de palafita?»",
+          "duration_seconds": 11.71,
+          "bytes": 234331,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 234331,
+            "tts_input": "No cais de madeira havia papel e lápis de cera. A Mamã Bao perguntou: «Queres ver primeiro os barcos ou desenhar as casas de palafita?»",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 5,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\taio_voice\\yue\\page_05.mp3",
+          "text": "小包選了先看小船。一艘小船慢慢開過來，船上的叔叔笑著向他點點頭。",
+          "duration_seconds": 9.98,
+          "bytes": 199771,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 199771,
+            "tts_input": "小包選了先看小船。一艘小船慢慢開過來，船上的叔叔笑著向他點點頭。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice\\zh-CN\\page_05.mp3",
+          "text": "小包选了先看小船。一艘小船慢慢开过来，船上的叔叔笑着向他点点头。",
+          "duration_seconds": 8.06,
+          "bytes": 161371,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 161371,
+            "tts_input": "小包选了先看小船。一艘小船慢慢开过来，船上的叔叔笑着向他点点头。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice\\pt\\page_05.mp3",
+          "text": "O Ben escolheu ver primeiro os barcos. Um barco passou devagar e o barqueiro sorriu e cumprimentou-o.",
+          "duration_seconds": 8.76,
+          "bytes": 175291,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 175291,
+            "tts_input": "O Ben escolheu ver primeiro os barcos. Um barco passou devagar e o barqueiro sorriu e cumprimentou-o.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice\\en\\page_05.mp3",
+          "text": "Ben chose to watch the boats first. A wooden boat drifted past slowly, and the boatman smiled and nodded to him.",
+          "duration_seconds": 9.36,
+          "bytes": 187291,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 187291,
+            "tts_input": "Ben chose to watch the boats first. A wooden boat drifted past slowly, and the boatman smiled and nodded to him.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 6,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\taio_voice\\yue\\page_06.mp3",
+          "text": "看完小船，小包坐在桌旁畫了一座棚屋和兩隻小船。包媽媽說：「我們輕輕說話，別打擾居民。」",
+          "duration_seconds": 11.54,
+          "bytes": 230971,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 230971,
+            "tts_input": "看完小船，小包坐在桌旁畫了一座棚屋和兩隻小船。包麻媽說，我們輕輕說話，別打擾居民。",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "：「",
+                "to": "，",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice\\zh-CN\\page_06.mp3",
+          "text": "看完小船，小包坐在桌旁画了一座棚屋和两只小船。包妈妈说：“我们轻轻说话，别打扰居民。”",
+          "duration_seconds": 9.89,
+          "bytes": 197851,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 197851,
+            "tts_input": "看完小船，小包坐在桌旁画了一座棚屋和两只小船。包妈妈说：“我们轻轻说话，别打扰居民。”",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice\\en\\page_06.mp3",
+          "text": "After watching the boats, Ben sat at the table and drew a stilt house with two little boats. Mommy Bao reminded him, 'Let's keep our voices soft for the neighbours.'",
+          "duration_seconds": 12.84,
+          "bytes": 256891,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 256891,
+            "tts_input": "After watching the boats, Ben sat at the table and drew a stilt house with two little boats. Mommy Bao reminded him, 'Let's keep our voices soft for the neighbours.'",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice\\pt\\page_06.mp3",
+          "text": "Depois de ver os barcos, o Ben sentou-se à mesa e desenhou uma casa de palafita e dois barquinhos. A Mamã Bao disse: «Vamos falar baixinho para não incomodar os moradores.»",
+          "duration_seconds": 13.37,
+          "bytes": 267451,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 267451,
+            "tts_input": "Depois de ver os barcos, o Ben sentou-se à mesa e desenhou uma casa de palafita e dois barquinhos. A Mamã Bao disse: «Vamos falar baixinho para não incomodar os moradores.»",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 7,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\taio_voice\\yue\\page_07.mp3",
+          "text": "小包選了先畫棚屋。他拿起蠟筆，認真畫出木柱、小窗戶和藍藍的水道。",
+          "duration_seconds": 9.29,
+          "bytes": 185851,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 185851,
+            "tts_input": "小包選了先畫棚屋。他拿起蠟筆，認真畫出木柱、小窗戶和藍藍的水道。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice\\zh-CN\\page_07.mp3",
+          "text": "小包选了先画棚屋。他拿起蜡笔，认真画出木柱、小窗户和蓝蓝的水道。",
+          "duration_seconds": 8.93,
+          "bytes": 178651,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 178651,
+            "tts_input": "小包选了先画棚屋。他拿起蜡笔，认真画出木柱、小窗户和蓝蓝的水道。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice\\en\\page_07.mp3",
+          "text": "Ben chose to draw first. Picking up his crayons, he carefully drew wooden stilts, tiny windows, and the calm blue waterway.",
+          "duration_seconds": 11.88,
+          "bytes": 237691,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 237691,
+            "tts_input": "Ben chose to draw first. Picking up his crayons, he carefully drew wooden stilts, tiny windows, and the calm blue waterway.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice\\pt\\page_07.mp3",
+          "text": "O Ben escolheu desenhar primeiro. Com os lápis de cera, desenhou com cuidado os postes, as janelinhas e o canal azul.",
+          "duration_seconds": 11.18,
+          "bytes": 223771,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 223771,
+            "tts_input": "O Ben escolheu desenhar primeiro. Com os lápis de cera, desenhou com cuidado os postes, as janelinhas e o canal azul.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 8,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\taio_voice\\yue\\page_08.mp3",
+          "text": "畫完棚屋，小包又站在碼頭邊看了一會兒小船，把畫紙小心收進書包裡帶回家。",
+          "duration_seconds": 10.58,
+          "bytes": 211771,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 211771,
+            "tts_input": "畫完棚屋，小包又站在碼頭邊看了一會兒小船，把畫紙小心收進書包裡帶回家。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice\\zh-CN\\page_08.mp3",
+          "text": "画完棚屋，小包又站在码头边看了一会儿小船，把画纸小心收进书包里带回家。",
+          "duration_seconds": 7.9,
+          "bytes": 158011,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 158011,
+            "tts_input": "画完棚屋，小包又站在码头边看了一会儿小船，把画纸小心收进书包里带回家。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice\\en\\page_08.mp3",
+          "text": "Once his drawing was done, Ben watched the passing boats for a few more minutes, then tucked his picture safely into his backpack.",
+          "duration_seconds": 9.72,
+          "bytes": 194491,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 194491,
+            "tts_input": "Once his drawing was done, Ben watched the passing boats for a few more minutes, then tucked his picture safely into his backpack.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice\\pt\\page_08.mp3",
+          "text": "Quando acabou o desenho, observou mais um pouco os barcos a passar e guardou a folha com cuidado na mochila.",
+          "duration_seconds": 9.1,
+          "bytes": 182011,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 182011,
+            "tts_input": "Quando acabou o desenho, observou mais um pouco os barcos a passar e guardou a folha com cuidado na mochila.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    }
+  ]
+}

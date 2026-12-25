@@ -1,0 +1,511 @@
+{
+  "story_id": "ding-ding-tram-ride",
+  "theme": "叮叮電車",
+  "age_band": "3-6",
+  "target_languages": [
+    "zh-TW",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "title": {
+    "zh-TW": "小包搭叮叮",
+    "zh-CN": "小包坐叮叮",
+    "en": "Ben Rides the Ding Ding",
+    "pt": "Ben anda no Ding Ding"
+  },
+  "provider": "deepseek",
+  "source_mode": "deepseek:deepseek-chat",
+  "page_count": 8,
+  "comic_layout": {
+    "aspect_ratio": "0.65:1",
+    "width_to_height": 0.65,
+    "target_width": 832,
+    "target_height": 1280,
+    "api_fallback_ratio": "2:3",
+    "split_type": "vertical_two_panel_comic",
+    "upper_panel_ratio": 0.48,
+    "gutter_ratio": 0.04,
+    "lower_panel_ratio": 0.48,
+    "lower_safe_zone_ratio": 0.2,
+    "gutter_style": "clean crisp white horizontal comic gutter with rounded panel borders",
+    "text_overlay_strategy": "programmatic_safe_zone_overlay"
+  },
+  "image_style": {
+    "id": "citytales_cartoon_v1",
+    "tags": [
+      "childish",
+      "colourful",
+      "cartoon"
+    ],
+    "style_prompt": "Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), warm joyful lighting, cute expressive cartoon proportions, clean storybook background, NO text, NO letters, NO speech bubbles, NO empty speech bubbles, NO watermarks inside the image.",
+    "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons"
+  },
+  "character_sheet_prompt": "Character design turnaround reference sheet on a clean plain white background, Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), warm joyful lighting, cute expressive cartoon proportions, clean storybook background, NO text, NO letters, NO speech bubbles, NO empty speech bubbles, NO watermarks inside the image. Show both characters standing side by side at accurate height ratio (Mommy Bao is about twice as tall as Ben), including front view, three-quarter view, happy smiling expression, and curious excited expression. CHARACTER 1 — Adorable 5-year-old Hong Kong cartoon boy named Ben (小包), round chubby rosy cheeks, big sparkling dark-brown eyes, cheerful wide smile, neat short dark-brown hair with one playful little tuft on top; wearing a bright sunshine-yellow hooded vest with a tiny smiling white steamed-bun pin on the chest over a sky-blue and white striped T-shirt, coral-orange shorts, small mint-teal backpack, and bright red sneakers. CHARACTER 2 — Warm, loving Hong Kong cartoon mother in her early 30s named Mommy Bao (包媽媽), kind smiling eyes, gentle rosy cheeks, shoulder-length dark-brown hair tied in a soft low ponytail with a bright coral-red ribbon scrunchie; wearing a cheerful mint-green knitted cardigan over a cream rounded-collar blouse, warm mustard-yellow knee-length skirt, woven straw tote bag, and comfortable chestnut-brown flat shoes. Keep outfits, hair, colours, bun pin, coral ribbon scrunchie, and proportions 100% consistent across all poses.",
+  "characters": [
+    {
+      "id": "char_ben",
+      "name": {
+        "zh-TW": "小包",
+        "zh-CN": "小包",
+        "en": "Ben",
+        "pt": "Ben"
+      },
+      "role": "protagonist",
+      "visual_traits": "Adorable 5-year-old Hong Kong cartoon boy named Ben (小包), round chubby rosy cheeks, big sparkling dark-brown eyes, cheerful wide smile, neat short dark-brown hair with one playful little tuft on top; wearing a bright sunshine-yellow hooded vest with a tiny smiling white steamed-bun pin on the chest over a sky-blue and white striped T-shirt, coral-orange shorts, small mint-teal backpack, and bright red sneakers.",
+      "short_anchor": "Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers)"
+    },
+    {
+      "id": "char_mom",
+      "name": {
+        "zh-TW": "包媽媽",
+        "zh-CN": "包妈妈",
+        "en": "Mommy Bao",
+        "pt": "Mamã Bao"
+      },
+      "role": "mom",
+      "visual_traits": "Warm, loving Hong Kong cartoon mother in her early 30s named Mommy Bao (包媽媽), kind smiling eyes, gentle rosy cheeks, shoulder-length dark-brown hair tied in a soft low ponytail with a bright coral-red ribbon scrunchie; wearing a cheerful mint-green knitted cardigan over a cream rounded-collar blouse, warm mustard-yellow knee-length skirt, woven straw tote bag, and comfortable chestnut-brown flat shoes.",
+      "short_anchor": "Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats)"
+    }
+  ],
+  "element_references": [
+    {
+      "id": "elem_hk_tram",
+      "name": "Hong Kong Double-Decker Tram (叮叮)",
+      "visual_focus": "classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole",
+      "page_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "search_queries": [
+        "en:Hong Kong Tramways"
+      ],
+      "images": [
+        {
+          "title": "Hong Kong Tramways",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hong_Kong_Tramways_in_2017.jpg/960px-Hong_Kong_Tramways_in_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Hong_Kong_Tramways",
+          "width": 640,
+          "height": 427,
+          "summary": "Hong Kong Tramways (HKT) is a 3 ft 6 in (1,067 mm) narrow-gauge tram system in Hong Kong. Owned and operated by RATP Dev Asia, the tramway runs on Hong Kong Island between Kennedy Town and Shau Kei Wan, with a branch circulating...",
+          "source": "wikipedia_pageimages_en",
+          "local_path": "./generated\\tram_refs\\elem_hk_tram.jpg"
+        },
+        {
+          "title": "Trams in Hong Kong",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Hong_kong_tram.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://en.wikipedia.org/wiki/Trams_in_Hong_Kong",
+          "width": 280,
+          "height": 430,
+          "summary": "Trams in Hong Kong include the Hong Kong Tramways, the Peak Tram (a funicular railway which is always referred to as a tram) and the Light Rail Transit (MTR Light Rail, LRT; formerly KCR Light Rail).",
+          "source": "wikipedia_pageimages_en"
+        }
+      ],
+      "selected_image": {
+        "title": "Hong Kong Tramways",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hong_Kong_Tramways_in_2017.jpg/960px-Hong_Kong_Tramways_in_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page_url": "https://en.wikipedia.org/wiki/Hong_Kong_Tramways",
+        "width": 640,
+        "height": 427,
+        "summary": "Hong Kong Tramways (HKT) is a 3 ft 6 in (1,067 mm) narrow-gauge tram system in Hong Kong. Owned and operated by RATP Dev Asia, the tramway runs on Hong Kong Island between Kennedy Town and Shau Kei Wan, with a branch circulating...",
+        "source": "wikipedia_pageimages_en",
+        "local_path": "./generated\\tram_refs\\elem_hk_tram.jpg"
+      },
+      "local_path": "./generated\\tram_refs\\elem_hk_tram.jpg"
+    }
+  ],
+  "pages": [
+    {
+      "page_no": 1,
+      "source_scene_id": "s_01",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "morning",
+      "upper_panel": {
+        "camera_shot": "wide establishing shot",
+        "action": "Sunny Hong Kong tram stop in morning light. Ben, a 5-year-old boy with short dark-brown hair and a little top tuft, rosy cheeks, sunshine-yellow hooded vest with a tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, and red sneakers, stands excitedly on the pavement beside Mommy Bao, who has a low dark-brown ponytail with a coral-red ribbon scrunchie, mint-green cardigan, cream blouse, mustard-yellow skirt, woven straw tote, and brown flats. Both stand on the same solid pavement, natural human scale. Colourful shops with blank awnings and leafy trees behind them.",
+        "mood": "cheerful and sunny"
+      },
+      "lower_panel": {
+        "camera_shot": "medium wide shot",
+        "action": "A bright green double-decker tram rolls slowly along the road toward the stop. Ben and Mommy Bao stand safely on the pavement, holding hands, watching it approach. Ben's eyes are wide with excitement. Both characters are grounded on the same pavement, natural scale relative to the tram.",
+        "mood": "excited and curious"
+      },
+      "overlay_text": {
+        "zh-TW": "叮叮！電車來了",
+        "zh-CN": "叮叮！电车来了",
+        "en": "Ding ding! Here comes the tram",
+        "pt": "Ding ding! Aí vem o elétrico"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "今天陽光暖暖的。小包和包媽媽站在電車站，聽到「叮叮、叮叮」的聲音。一輛綠色電車慢慢駛來了。",
+        "zh-CN": "今天阳光暖暖的。小包和包妈妈站在电车站，听到「叮叮、叮叮」的声音。一辆绿色电车慢慢驶来了。",
+        "en": "The sun is warm today. Ben and Mommy Bao stand at the tram stop and hear a ding ding sound. A green tram rolls slowly closer.",
+        "pt": "Hoje o sol está quentinho. O Ben e a Mamã Bao estão na paragem e ouvem um ding ding. Um elétrico verde aproxima-se devagar."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (morning): bright clear morning sky, fresh soft pastel morning sunlight, crisp cheerful shadows; BOTH upper and lower panels share the exact same bright morning lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide establishing shot — Sunny Hong Kong tram stop in morning light. Ben, a 5-year-old boy with short dark-brown hair and a little top tuft, rosy cheeks, sunshine-yellow hooded vest with a tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, and red sneakers, stands excitedly on the pavement beside Mommy Bao, who has a low dark-brown ponytail with a coral-red ribbon scrunchie, mint-green cardigan, cream blouse, mustard-yellow skirt, woven straw tote, and brown flats. Both stand on the same solid pavement, natural human scale. Colourful shops with blank awnings and leafy trees behind them. (mood: cheerful and sunny). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium wide shot — A bright green double-decker tram rolls slowly along the road toward the stop. Ben and Mommy Bao stand safely on the pavement, holding hands, watching it approach. Ben's eyes are wide with excitement. Both characters are grounded on the same pavement, natural scale relative to the tram. (mood: excited and curious); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_hk_tram"
+      ],
+      "element_references": [
+        {
+          "id": "elem_hk_tram",
+          "name": "Hong Kong Double-Decker Tram (叮叮)",
+          "visual_focus": "classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hong_Kong_Tramways_in_2017.jpg/960px-Hong_Kong_Tramways_in_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Hong_Kong_Tramways",
+          "local_path": "./generated\\tram_refs\\elem_hk_tram.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "source_scene_id": "s_02",
+      "branch_id": null,
+      "speaker": "char_ben",
+      "time_of_day": "morning",
+      "upper_panel": {
+        "camera_shot": "medium shot",
+        "action": "Ben and Mommy Bao step safely onto the green double-decker tram, holding hands. Mommy Bao guides Ben carefully. Warm wooden seats and big windows are visible inside the tram. Both characters are grounded on the tram floor, natural human scale.",
+        "mood": "safe and happy"
+      },
+      "lower_panel": {
+        "camera_shot": "medium shot",
+        "action": "Inside the tram, Ben sits on a warm wooden window seat with his mint-teal backpack resting beside him on the seat. Mommy Bao sits next to him smiling. Ben looks out the big window with sparkling eyes. Friendly passengers sit nearby. Both characters are grounded on the seats.",
+        "mood": "wonder and delight"
+      },
+      "overlay_text": {
+        "zh-TW": "靠窗的座位",
+        "zh-CN": "靠窗的座位",
+        "en": "A window seat",
+        "pt": "Um lugar à janela"
+      },
+      "overlay_render_style": "speech_bubble",
+      "narration_snippet": {
+        "zh-TW": "包媽媽牽著小包的手，小心地走上電車。小包找到一個靠窗的座位，眼睛亮亮的。",
+        "zh-CN": "包妈妈牵着小包的手，小心地走上电车。小包找到一个靠窗的座位，眼睛亮亮的。",
+        "en": "Mommy Bao holds Ben's hand as they step safely onto the tram. Ben finds a window seat, and his eyes sparkle.",
+        "pt": "A Mamã Bao dá a mão ao Ben e sobem com cuidado para o elétrico. O Ben encontra um lugar à janela e os olhos brilham."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (morning): bright clear morning sky, fresh soft pastel morning sunlight, crisp cheerful shadows; BOTH upper and lower panels share the exact same bright morning lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): medium shot — Ben and Mommy Bao step safely onto the green double-decker tram, holding hands. Mommy Bao guides Ben carefully. Warm wooden seats and big windows are visible inside the tram. Both characters are grounded on the tram floor, natural human scale. (mood: safe and happy). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium shot — Inside the tram, Ben sits on a warm wooden window seat with his mint-teal backpack resting beside him on the seat. Mommy Bao sits next to him smiling. Ben looks out the big window with sparkling eyes. Friendly passengers sit nearby. Both characters are grounded on the seats. (mood: wonder and delight); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_hk_tram"
+      ],
+      "element_references": [
+        {
+          "id": "elem_hk_tram",
+          "name": "Hong Kong Double-Decker Tram (叮叮)",
+          "visual_focus": "classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hong_Kong_Tramways_in_2017.jpg/960px-Hong_Kong_Tramways_in_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Hong_Kong_Tramways",
+          "local_path": "./generated\\tram_refs\\elem_hk_tram.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "source_scene_id": "s_03",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "daytime",
+      "upper_panel": {
+        "camera_shot": "interior wide shot",
+        "action": "View from inside the green tram. Ben and Mommy Bao sit by the big window, pointing outside at colourful shops with blank awnings, leafy trees, and smiling people passing by. The tram glides along the street. Both characters are grounded on the seats, natural scale.",
+        "mood": "playful and lively"
+      },
+      "lower_panel": {
+        "camera_shot": "medium shot",
+        "action": "Ben waves cheerfully through the tram window while Mommy Bao smiles beside him. Outside, smiling people wave back as the colourful street glides past. Both characters are grounded on the seats.",
+        "mood": "friendly and joyful"
+      },
+      "overlay_text": {
+        "zh-TW": "窗外慢慢經過",
+        "zh-CN": "窗外慢慢经过",
+        "en": "Slowly passing by",
+        "pt": "A passar devagar"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "電車慢慢走，窗外的商店、大樹和行人都慢慢經過。小包揮揮手，大家都笑了。",
+        "zh-CN": "电车慢慢走，窗外的商店、大树和行人都慢慢经过。小包挥挥手，大家都笑了。",
+        "en": "The tram moves slowly, and shops, big trees, and people glide past the window. Ben waves, and everyone smiles.",
+        "pt": "O elétrico anda devagar, e lojas, árvores grandes e pessoas passam pela janela. O Ben acena, e todos sorriem."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (daytime): bright cheerful sunny daytime sky with soft fluffy clouds, even warm daylight; BOTH upper and lower panels share the exact same daytime lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): interior wide shot — View from inside the green tram. Ben and Mommy Bao sit by the big window, pointing outside at colourful shops with blank awnings, leafy trees, and smiling people passing by. The tram glides along the street. Both characters are grounded on the seats, natural scale. (mood: playful and lively). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium shot — Ben waves cheerfully through the tram window while Mommy Bao smiles beside him. Outside, smiling people wave back as the colourful street glides past. Both characters are grounded on the seats. (mood: friendly and joyful); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_hk_tram"
+      ],
+      "element_references": [
+        {
+          "id": "elem_hk_tram",
+          "name": "Hong Kong Double-Decker Tram (叮叮)",
+          "visual_focus": "classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hong_Kong_Tramways_in_2017.jpg/960px-Hong_Kong_Tramways_in_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Hong_Kong_Tramways",
+          "local_path": "./generated\\tram_refs\\elem_hk_tram.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 4,
+      "source_scene_id": "s_04",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "daytime",
+      "upper_panel": {
+        "camera_shot": "medium shot",
+        "action": "The green tram slows near a stop. Ben looks out the window with a curious, happy face while Mommy Bao smiles beside him. Through the window, a cosy tram gallery with a little tram display is visible on one side. Both characters are grounded on the seats.",
+        "mood": "curious and thoughtful"
+      },
+      "lower_panel": {
+        "camera_shot": "wide shot",
+        "action": "Ben and Mommy Bao stand on the tram platform looking out toward two gentle choices: on one side a cosy tram gallery with a little tram display, on the other a bright harbour with colourful boats. Ben tilts his head, thinking happily. Both characters are grounded on the platform, natural scale.",
+        "mood": "wondering and excited"
+      },
+      "overlay_text": {
+        "zh-TW": "選一選吧！",
+        "zh-CN": "选一选吧！",
+        "en": "Let's choose!",
+        "pt": "Vamos escolher!"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "電車快到站了。小包想一想：我們下車去看電車文化館，還是去海邊看船呢？",
+        "zh-CN": "电车快到站了。小包想一想：我们下车去看电车文化馆，还是去海边看船呢？",
+        "en": "The tram is almost at the stop. Ben wonders: shall we visit the tram gallery, or go see the boats by the sea?",
+        "pt": "O elétrico está quase na paragem. O Ben pensa: vamos visitar a galeria do elétrico ou ver os barcos no mar?"
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (daytime): bright cheerful sunny daytime sky with soft fluffy clouds, even warm daylight; BOTH upper and lower panels share the exact same daytime lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): medium shot — The green tram slows near a stop. Ben looks out the window with a curious, happy face while Mommy Bao smiles beside him. Through the window, a cosy tram gallery with a little tram display is visible on one side. Both characters are grounded on the seats. (mood: curious and thoughtful). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): wide shot — Ben and Mommy Bao stand on the tram platform looking out toward two gentle choices: on one side a cosy tram gallery with a little tram display, on the other a bright harbour with colourful boats. Ben tilts his head, thinking happily. Both characters are grounded on the platform, natural scale. (mood: wondering and excited); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_hk_tram"
+      ],
+      "element_references": [
+        {
+          "id": "elem_hk_tram",
+          "name": "Hong Kong Double-Decker Tram (叮叮)",
+          "visual_focus": "classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hong_Kong_Tramways_in_2017.jpg/960px-Hong_Kong_Tramways_in_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Hong_Kong_Tramways",
+          "local_path": "./generated\\tram_refs\\elem_hk_tram.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 5,
+      "source_scene_id": "s_05",
+      "branch_id": "A",
+      "speaker": "char_ben",
+      "time_of_day": "afternoon",
+      "upper_panel": {
+        "camera_shot": "medium wide shot",
+        "action": "Inside a cosy tram-themed gallery with warm lights and bright colours. Ben and Mommy Bao stand happily looking at a little model tram resting on a display table. Old tram pictures hang on the wall. Both characters are grounded on the gallery floor, natural scale.",
+        "mood": "delighted and warm"
+      },
+      "lower_panel": {
+        "camera_shot": "medium shot",
+        "action": "Ben leans forward to admire the little model tram on the display table while Mommy Bao smiles beside him. The model tram rests solidly on the table. Both characters are grounded on the gallery floor.",
+        "mood": "amazed and happy"
+      },
+      "overlay_text": {
+        "zh-TW": "小電車模型",
+        "zh-CN": "小电车模型",
+        "en": "Little tram models",
+        "pt": "Pequenos elétricos"
+      },
+      "overlay_render_style": "speech_bubble",
+      "narration_snippet": {
+        "zh-TW": "小包選了電車文化館。館裡有小電車模型和舊照片，小包看得好開心。",
+        "zh-CN": "小包选了电车文化馆。馆里有小电车模型和旧照片，小包看得好开心。",
+        "en": "Ben chose the tram gallery. Inside are little tram models and old photos, and Ben is delighted.",
+        "pt": "O Ben escolheu a galeria do elétrico. Lá dentro há pequenos modelos de elétricos e fotos antigas, e o Ben fica encantado."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (afternoon): warm sunny late-afternoon golden-tinted daylight, gentle soft shadows; BOTH upper and lower panels share the exact same warm afternoon lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): medium wide shot — Inside a cosy tram-themed gallery with warm lights and bright colours. Ben and Mommy Bao stand happily looking at a little model tram resting on a display table. Old tram pictures hang on the wall. Both characters are grounded on the gallery floor, natural scale. (mood: delighted and warm). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium shot — Ben leans forward to admire the little model tram on the display table while Mommy Bao smiles beside him. The model tram rests solidly on the table. Both characters are grounded on the gallery floor. (mood: amazed and happy); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_hk_tram"
+      ],
+      "element_references": [
+        {
+          "id": "elem_hk_tram",
+          "name": "Hong Kong Double-Decker Tram (叮叮)",
+          "visual_focus": "classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hong_Kong_Tramways_in_2017.jpg/960px-Hong_Kong_Tramways_in_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Hong_Kong_Tramways",
+          "local_path": "./generated\\tram_refs\\elem_hk_tram.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 6,
+      "source_scene_id": "s_06",
+      "branch_id": "A",
+      "speaker": "char_mom",
+      "time_of_day": "afternoon",
+      "upper_panel": {
+        "camera_shot": "wide shot",
+        "action": "Ben and Mommy Bao stand outside the gallery on the pavement, smiling. The green tram passes behind them along the road. Ben waves goodbye. Bright sunny sky and cheerful cartoon colours. Both characters are grounded on the pavement, natural scale.",
+        "mood": "cheerful and fond"
+      },
+      "lower_panel": {
+        "camera_shot": "medium shot",
+        "action": "Mommy Bao smiles warmly at Ben, and Ben grins back with a happy wave. The green tram continues along the road behind them. Both characters are grounded on the pavement.",
+        "mood": "happy and hopeful"
+      },
+      "overlay_text": {
+        "zh-TW": "下次再來坐",
+        "zh-CN": "下次再来坐",
+        "en": "Let's ride again",
+        "pt": "Vamos andar outra vez"
+      },
+      "overlay_render_style": "speech_bubble",
+      "narration_snippet": {
+        "zh-TW": "包媽媽說：「叮叮電車真有趣！」小包笑著說：「下次我們再來坐！」",
+        "zh-CN": "包妈妈说：「叮叮电车真有趣！」小包笑着说：「下次我们再来坐！」",
+        "en": "Mommy Bao says, “The ding ding tram is so fun!” Ben smiles and says, “Let's ride it again next time!”",
+        "pt": "A Mamã Bao diz: “O elétrico ding ding é tão divertido!” O Ben sorri e diz: “Vamos andar outra vez!”"
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (afternoon): warm sunny late-afternoon golden-tinted daylight, gentle soft shadows; BOTH upper and lower panels share the exact same warm afternoon lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide shot — Ben and Mommy Bao stand outside the gallery on the pavement, smiling. The green tram passes behind them along the road. Ben waves goodbye. Bright sunny sky and cheerful cartoon colours. Both characters are grounded on the pavement, natural scale. (mood: cheerful and fond). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium shot — Mommy Bao smiles warmly at Ben, and Ben grins back with a happy wave. The green tram continues along the road behind them. Both characters are grounded on the pavement. (mood: happy and hopeful); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_hk_tram"
+      ],
+      "element_references": [
+        {
+          "id": "elem_hk_tram",
+          "name": "Hong Kong Double-Decker Tram (叮叮)",
+          "visual_focus": "classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hong_Kong_Tramways_in_2017.jpg/960px-Hong_Kong_Tramways_in_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Hong_Kong_Tramways",
+          "local_path": "./generated\\tram_refs\\elem_hk_tram.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 7,
+      "source_scene_id": "s_07",
+      "branch_id": "B",
+      "speaker": "char_ben",
+      "time_of_day": "afternoon",
+      "upper_panel": {
+        "camera_shot": "wide shot",
+        "action": "Ben and Mommy Bao stand safely by the bright harbour on the solid promenade, watching colourful boats on the blue water. Ben points excitedly at the boats. Blue sky and sparkling sea. Both characters are grounded on the promenade, natural scale.",
+        "mood": "excited and bright"
+      },
+      "lower_panel": {
+        "camera_shot": "medium shot",
+        "action": "Ben laughs happily and points at the little boats floating on the water while Mommy Bao smiles beside him. Both characters are grounded on the promenade.",
+        "mood": "joyful and playful"
+      },
+      "overlay_text": {
+        "zh-TW": "海上的小船",
+        "zh-CN": "海上的小船",
+        "en": "Boats on the sea",
+        "pt": "Barcos no mar"
+      },
+      "overlay_render_style": "speech_bubble",
+      "narration_snippet": {
+        "zh-TW": "小包選了海邊。藍藍的海上有好多小船，小包指著船，笑得好開心。",
+        "zh-CN": "小包选了海边。蓝蓝的海上有好多小船，小包指着船，笑得好开心。",
+        "en": "Ben chose the seaside. Many little boats float on the blue water, and Ben points and laughs happily.",
+        "pt": "O Ben escolheu o mar. Muitos barquinhos flutuam na água azul, e o Ben aponta e ri feliz."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (afternoon): warm sunny late-afternoon golden-tinted daylight, gentle soft shadows; BOTH upper and lower panels share the exact same warm afternoon lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide shot — Ben and Mommy Bao stand safely by the bright harbour on the solid promenade, watching colourful boats on the blue water. Ben points excitedly at the boats. Blue sky and sparkling sea. Both characters are grounded on the promenade, natural scale. (mood: excited and bright). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium shot — Ben laughs happily and points at the little boats floating on the water while Mommy Bao smiles beside him. Both characters are grounded on the promenade. (mood: joyful and playful); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [],
+      "element_references": []
+    },
+    {
+      "page_no": 8,
+      "source_scene_id": "s_08",
+      "branch_id": "B",
+      "speaker": "char_mom",
+      "time_of_day": "sunset",
+      "upper_panel": {
+        "camera_shot": "wide shot",
+        "action": "Ben and Mommy Bao walk hand in hand along the sunny harbour promenade at sunset, the green ding ding tram passing nearby on the road. Ben waves goodbye to the tram. Warm orange sky and cheerful cartoon colours. Both characters are grounded on the promenade, natural scale.",
+        "mood": "warm and happy"
+      },
+      "lower_panel": {
+        "camera_shot": "medium shot",
+        "action": "Mommy Bao smiles at Ben as they walk together along the harbour. Ben grins and waves toward the passing green tram. Both characters are grounded on the promenade.",
+        "mood": "content and cheerful"
+      },
+      "overlay_text": {
+        "zh-TW": "叮叮真好玩",
+        "zh-CN": "叮叮真好玩",
+        "en": "The ding ding is fun",
+        "pt": "O ding ding é divertido"
+      },
+      "overlay_render_style": "speech_bubble",
+      "narration_snippet": {
+        "zh-TW": "包媽媽說：「看船真好看！」小包笑著說：「叮叮電車也好好玩！」",
+        "zh-CN": "包妈妈说：「看船真好看！」小包笑着说：「叮叮电车也好好玩！」",
+        "en": "Mommy Bao says, “The boats are so pretty!” Ben smiles and says, “The ding ding tram is so fun too!”",
+        "pt": "A Mamã Bao diz: “Os barcos são tão bonitos!” O Ben sorri e diz: “O elétrico ding ding também é muito divertido!”"
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (sunset): warm orange-gold sunset sky with glowing peach-pink clouds and long golden highlights (NO blue midday sky and NO pitch-black midnight sky); BOTH upper and lower panels share the exact same golden-orange sunset lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide shot — Ben and Mommy Bao walk hand in hand along the sunny harbour promenade at sunset, the green ding ding tram passing nearby on the road. Ben waves goodbye to the tram. Warm orange sky and cheerful cartoon colours. Both characters are grounded on the promenade, natural scale. (mood: warm and happy). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium shot — Mommy Bao smiles at Ben as they walk together along the harbour. Ben grins and waves toward the passing green tram. Both characters are grounded on the promenade. (mood: content and cheerful); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_hk_tram"
+      ],
+      "element_references": [
+        {
+          "id": "elem_hk_tram",
+          "name": "Hong Kong Double-Decker Tram (叮叮)",
+          "visual_focus": "classic slim green Hong Kong double-decker electric streetcar with overhead pantograph pole",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hong_Kong_Tramways_in_2017.jpg/960px-Hong_Kong_Tramways_in_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Hong_Kong_Tramways",
+          "local_path": "./generated\\tram_refs\\elem_hk_tram.jpg"
+        }
+      ]
+    }
+  ],
+  "element_image_search": {
+    "provider": "live_image_search",
+    "search_used": true,
+    "download_dir": "./generated\\tram_refs",
+    "fetched_at": "2026-12-24T05:33:49Z",
+    "warnings": []
+  },
+  "validation": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "safety_flags": [],
+    "stage2_compliance": {
+      "stage": 2,
+      "name": "pre_illustration_safety",
+      "passed": true,
+      "flags": [],
+      "rules_checked": [
+        "unsafe_climbing",
+        "fire_hazard",
+        "sharp_weapon",
+        "scary_content"
+      ]
+    },
+    "stats": {
+      "page_count": 8,
+      "expected_pages": 8,
+      "prompts_complete": "8/8",
+      "aspect_ratio": "0.65:1",
+      "target_dimensions": "832x1280",
+      "split_type": "vertical_two_panel_comic",
+      "safety_flags_count": 0,
+      "time_progression_valid": true,
+      "has_character_sheet_prompt": true,
+      "element_references_count": 1,
+      "pages_with_element_refs": 7
+    }
+  }
+}

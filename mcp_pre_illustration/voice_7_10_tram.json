@@ -1,0 +1,221 @@
+{
+  "story_id": "tram-7-10",
+  "theme": "叮叮電車",
+  "age_band": "7-10",
+  "target_languages": [
+    "yue",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "pages": [
+    {
+      "page_no": 1,
+      "source_scene_id": "tr_01",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "「叮叮！叮叮！」一輛墨綠色雙層電車沿著鋼軌緩緩靠站。香港電車自 1904 年通車以來已超過一百二十年，清脆的雙響車鈴成為香港島北岸最熟悉的城市聲音。",
+        "zh-TW": "「叮叮！叮叮！」一輛墨綠色雙層電車沿著鋼軌緩緩靠站。香港電車自 1904 年通車以來已超過一百二十年，清脆的雙響車鈴成為香港島北岸最熟悉的城市聲音。",
+        "zh-CN": "“叮叮！叮叮！”一辆墨绿色双层电车沿着钢轨缓缓靠站。香港电车自 1904 年通车以来已超过一百二十年，清脆的双响车铃成为香港岛北岸最熟悉的城市声音。",
+        "en": "'Ding ding!' A classic green double-decker tram rolled smoothly to the stop. Running since 1904, Hong Kong Tramways has rung its unmistakable double bell across Hong Kong Island for over a century.",
+        "pt": "'Ding ding!' Um elétrico verde de dois andares parou suavemente. Em circulação desde 1904, o seu toque duplo é um dos sons mais icónicos de Hong Kong."
+      },
+      "full_text": {
+        "yue": "「叮叮！叮叮！」一輛墨綠色雙層電車沿著鋼軌緩緩靠站。香港電車自 1904 年通車以來已超過一百二十年，清脆的雙響車鈴成為香港島北岸最熟悉的城市聲音。",
+        "zh-TW": "「叮叮！叮叮！」一輛墨綠色雙層電車沿著鋼軌緩緩靠站。香港電車自 1904 年通車以來已超過一百二十年，清脆的雙響車鈴成為香港島北岸最熟悉的城市聲音。",
+        "zh-CN": "“叮叮！叮叮！”一辆墨绿色双层电车沿着钢轨缓缓靠站。香港电车自 1904 年通车以来已超过一百二十年，清脆的双响车铃成为香港岛北岸最熟悉的城市声音。",
+        "en": "'Ding ding!' A classic green double-decker tram rolled smoothly to the stop. Running since 1904, Hong Kong Tramways has rung its unmistakable double bell across Hong Kong Island for over a century.",
+        "pt": "'Ding ding!' Um elétrico verde de dois andares parou suavemente. Em circulação desde 1904, o seu toque duplo é um dos sons mais icónicos de Hong Kong."
+      },
+      "overlay_text": {
+        "zh-TW": "叮叮！百歲綠色電車來了！",
+        "zh-CN": "叮叮！百岁绿色电车来了！",
+        "en": "Ding ding! Here comes the tram!",
+        "pt": "Ding ding! Chega o eléctrico verde!"
+      }
+    },
+    {
+      "page_no": 2,
+      "source_scene_id": "tr_02",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "包媽媽帶小包登上二樓前排。她解釋，早年車身大多漆成墨綠色，是因為二戰後沿用了剩餘的軍用綠漆，想不到竟成為深受全球旅客喜愛的經典標誌！",
+        "zh-TW": "包媽媽帶小包登上二樓前排。她解釋，早年車身大多漆成墨綠色，是因為二戰後沿用了剩餘的軍用綠漆，想不到竟成為深受全球旅客喜愛的經典標誌！",
+        "zh-CN": "包妈妈带小包登上二楼前排。她解释，早年车身大多漆成墨绿色，是因为二战后沿用了剩余的军用绿漆，想不到竟成为深受全球旅客喜爱的经典标志！",
+        "en": "Mommy Bao led Ben to the breezy upper deck. She shared a fun secret: the classic deep green paint began after WWII using surplus paint—and unexpectedly became one of Hong Kong's most beloved symbols.",
+        "pt": "A Mamã Bao levou o Ben ao andar de cima. Contou-lhe que o verde clássico começou após a guerra, reaproveitando tinta sobrante até se tornar um símbolo adorado."
+      },
+      "full_text": {
+        "yue": "包媽媽帶小包登上二樓前排。她解釋，早年車身大多漆成墨綠色，是因為二戰後沿用了剩餘的軍用綠漆，想不到竟成為深受全球旅客喜愛的經典標誌！",
+        "zh-TW": "包媽媽帶小包登上二樓前排。她解釋，早年車身大多漆成墨綠色，是因為二戰後沿用了剩餘的軍用綠漆，想不到竟成為深受全球旅客喜愛的經典標誌！",
+        "zh-CN": "包妈妈带小包登上二楼前排。她解释，早年车身大多漆成墨绿色，是因为二战后沿用了剩余的军用绿漆，想不到竟成为深受全球旅客喜爱的经典标志！",
+        "en": "Mommy Bao led Ben to the breezy upper deck. She shared a fun secret: the classic deep green paint began after WWII using surplus paint—and unexpectedly became one of Hong Kong's most beloved symbols.",
+        "pt": "A Mamã Bao levou o Ben ao andar de cima. Contou-lhe que o verde clássico começou após a guerra, reaproveitando tinta sobrante até se tornar um símbolo adorado."
+      },
+      "overlay_text": {
+        "zh-TW": "二樓吹海風，城市排排站。",
+        "zh-CN": "二楼吹海风，城市排排站。",
+        "en": "Upper deck views with cool breezes.",
+        "pt": "Brisa fresca no andar de cima."
+      }
+    },
+    {
+      "page_no": 3,
+      "source_scene_id": "tr_03",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "電車以悠閒的節奏穿行在舊式唐樓與現代摩天大廈之間。小包透過木窗框數著五彩招牌、老榕樹與熱鬧街景，發現只要放慢腳步，城市處處都藏著歷史痕跡。",
+        "zh-TW": "電車以悠閒的節奏穿行在舊式唐樓與現代摩天大廈之間。小包透過木窗框數著五彩招牌、老榕樹與熱鬧街景，發現只要放慢腳步，城市處處都藏著歷史痕跡。",
+        "zh-CN": "电车以悠闲的节奏穿行在旧式唐楼与现代摩天大厦之间。小包通过木窗框数着五彩招牌、老榕树与热闹街景，发现只要放慢脚步，城市处处都藏着历史痕迹。",
+        "en": "The tram cruised calmly between heritage tenements and gleaming skyscrapers. Peeking through the wooden window frame, Ben noticed how slowing down reveals layers of history tucked between shops and banyan trees.",
+        "pt": "O elétrico avançava calmamente entre edifícios antigos e arranha-céus. Pela janela de madeira, o Ben descobriu que abrandar revela a história escondida em cada esquina."
+      },
+      "full_text": {
+        "yue": "電車以悠閒的節奏穿行在舊式唐樓與現代摩天大廈之間。小包透過木窗框數著五彩招牌、老榕樹與熱鬧街景，發現只要放慢腳步，城市處處都藏著歷史痕跡。",
+        "zh-TW": "電車以悠閒的節奏穿行在舊式唐樓與現代摩天大廈之間。小包透過木窗框數著五彩招牌、老榕樹與熱鬧街景，發現只要放慢腳步，城市處處都藏著歷史痕跡。",
+        "zh-CN": "电车以悠闲的节奏穿行在旧式唐楼与现代摩天大厦之间。小包通过木窗框数着五彩招牌、老榕树与热闹街景，发现只要放慢脚步，城市处处都藏着历史痕迹。",
+        "en": "The tram cruised calmly between heritage tenements and gleaming skyscrapers. Peeking through the wooden window frame, Ben noticed how slowing down reveals layers of history tucked between shops and banyan trees.",
+        "pt": "O elétrico avançava calmamente entre edifícios antigos e arranha-céus. Pela janela de madeira, o Ben descobriu que abrandar revela a história escondida em cada esquina."
+      },
+      "overlay_text": {
+        "zh-TW": "慢慢走，看見城市小驚喜。",
+        "zh-CN": "慢慢走，看见城市小惊喜。",
+        "en": "Go slow to spot little wonders.",
+        "pt": "Devagar vemos pequenas maravilhas."
+      }
+    },
+    {
+      "page_no": 4,
+      "source_scene_id": "tr_04",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "電車停在十字路口，眼前出現兩道風景：一邊是能俯瞰維港的海邊大公園，另一邊是充滿社區人情味的老街市。小包興致勃勃地問：「包媽媽，我們先去探索哪一站？」",
+        "zh-TW": "電車停在十字路口，眼前出現兩道風景：一邊是能俯瞰維港的海邊大公園，另一邊是充滿社區人情味的老街市。小包興致勃勃地問：「包媽媽，我們先去探索哪一站？」",
+        "zh-CN": "电车停在十字路口，眼前出现两道风景：一边是能俯瞰维港的海边大公园，另一边是充满社区人情味的老街市。小包兴致勃勃地问：“包妈妈，我们先去探索哪一站？”",
+        "en": "Paused at a crossing, two vibrant worlds waited nearby: a breezy harbourfront park with kites, or a bustling heritage street market. Ben grinned: which stop should we explore next?",
+        "pt": "Num cruzamento, duas opções vibrantes esperavam por eles: um parque junto ao porto ou um mercado tradicional cheio de cor."
+      },
+      "full_text": {
+        "yue": "電車停在十字路口，眼前出現兩道風景：一邊是能俯瞰維港的海邊大公園，另一邊是充滿社區人情味的老街市。小包興致勃勃地問：「包媽媽，我們先去探索哪一站？」",
+        "zh-TW": "電車停在十字路口，眼前出現兩道風景：一邊是能俯瞰維港的海邊大公園，另一邊是充滿社區人情味的老街市。小包興致勃勃地問：「包媽媽，我們先去探索哪一站？」",
+        "zh-CN": "电车停在十字路口，眼前出现两道风景：一边是能俯瞰维港的海边大公园，另一边是充满社区人情味的老街市。小包兴致勃勃地问：“包妈妈，我们先去探索哪一站？”",
+        "en": "Paused at a crossing, two vibrant worlds waited nearby: a breezy harbourfront park with kites, or a bustling heritage street market. Ben grinned: which stop should we explore next?",
+        "pt": "Num cruzamento, duas opções vibrantes esperavam por eles: um parque junto ao porto ou um mercado tradicional cheio de cor."
+      },
+      "overlay_text": {
+        "zh-TW": "去海邊公園，還是老街市？",
+        "zh-CN": "去海边公园，还是老街市？",
+        "en": "Seaside park or lively market?",
+        "pt": "Parque do mar ou mercado?"
+      }
+    },
+    {
+      "page_no": 5,
+      "source_scene_id": "tr_05a",
+      "branch_id": "A",
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "海風帶著青草香吹進公園。高樓林立的城市裡，保留綠色休憩空間非常重要，既能讓居民散步放鬆，也能替繁忙的街道調節氣溫、留下藍天與樹蔭。",
+        "zh-TW": "海風帶著青草香吹進公園。高樓林立的城市裡，保留綠色休憩空間非常重要，既能讓居民散步放鬆，也能替繁忙的街道調節氣溫、留下藍天與樹蔭。",
+        "zh-CN": "海风带着青草香吹进公园。高楼林立的城市里，保留绿色休憩空间非常重要，既能让居民散步放松，也能替繁忙的街道调节气温、留下蓝天与树荫。",
+        "en": "Fresh grass scent drifted into the open windows. In a dense skyline like Hong Kong's, green parks offer shade, cooler air, and joyful breathing room for families and kites alike.",
+        "pt": "O aroma da relva entrou pelas janelas. Numa cidade cheia de arranha-céus, os parques oferecem sombra, ar fresco e espaço para as famílias."
+      },
+      "full_text": {
+        "yue": "海風帶著青草香吹進公園。高樓林立的城市裡，保留綠色休憩空間非常重要，既能讓居民散步放鬆，也能替繁忙的街道調節氣溫、留下藍天與樹蔭。",
+        "zh-TW": "海風帶著青草香吹進公園。高樓林立的城市裡，保留綠色休憩空間非常重要，既能讓居民散步放鬆，也能替繁忙的街道調節氣溫、留下藍天與樹蔭。",
+        "zh-CN": "海风带着青草香吹进公园。高楼林立的城市里，保留绿色休憩空间非常重要，既能让居民散步放松，也能替繁忙的街道调节气温、留下蓝天与树荫。",
+        "en": "Fresh grass scent drifted into the open windows. In a dense skyline like Hong Kong's, green parks offer shade, cooler air, and joyful breathing room for families and kites alike.",
+        "pt": "O aroma da relva entrou pelas janelas. Numa cidade cheia de arranha-céus, os parques oferecem sombra, ar fresco e espaço para as famílias."
+      },
+      "overlay_text": {
+        "zh-TW": "綠色公園，讓城市深呼吸。",
+        "zh-CN": "绿色公园，让城市深呼吸。",
+        "en": "Green parks help the city breathe.",
+        "pt": "Parques verdes alegram a cidade."
+      }
+    },
+    {
+      "page_no": 6,
+      "source_scene_id": "tr_05b",
+      "branch_id": "B",
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "穿過老街市，紅蘋果、金黃橙子與翠綠蔬菜整齊排列。許多攤檔已傳承好幾代，熟客與檔主熱絡寒暄，這正是香港最珍貴的鄰里人情味。",
+        "zh-TW": "穿過老街市，紅蘋果、金黃橙子與翠綠蔬菜整齊排列。許多攤檔已傳承好幾代，熟客與檔主熱絡寒暄，這正是香港最珍貴的鄰里人情味。",
+        "zh-CN": "穿过老街市，红苹果、金黄橙子与翠绿蔬菜整齐排列。许多摊档已传承好几代，熟客与档主热络寒暄，这正是香港最珍贵的邻里人情味。",
+        "en": "Through the heritage street market, neat pyramids of apples and oranges shone under warm canopies. Many stalls have served neighbours for generations—where friendly chats matter as much as fresh fruit.",
+        "pt": "No mercado antigo, frutas frescas alinhavam-se sob toldos coloridos. Muitas bancas servem vizinhos há várias gerações com sorrisos calorosos."
+      },
+      "full_text": {
+        "yue": "穿過老街市，紅蘋果、金黃橙子與翠綠蔬菜整齊排列。許多攤檔已傳承好幾代，熟客與檔主熱絡寒暄，這正是香港最珍貴的鄰里人情味。",
+        "zh-TW": "穿過老街市，紅蘋果、金黃橙子與翠綠蔬菜整齊排列。許多攤檔已傳承好幾代，熟客與檔主熱絡寒暄，這正是香港最珍貴的鄰里人情味。",
+        "zh-CN": "穿过老街市，红苹果、金黄橙子与翠绿蔬菜整齐排列。许多摊档已传承好几代，熟客与档主热络寒暄，这正是香港最珍贵的邻里人情味。",
+        "en": "Through the heritage street market, neat pyramids of apples and oranges shone under warm canopies. Many stalls have served neighbours for generations—where friendly chats matter as much as fresh fruit.",
+        "pt": "No mercado antigo, frutas frescas alinhavam-se sob toldos coloridos. Muitas bancas servem vizinhos há várias gerações com sorrisos calorosos."
+      },
+      "overlay_text": {
+        "zh-TW": "繽紛街市，暖暖香港人情味。",
+        "zh-CN": "缤纷街市，暖暖香港人情味。",
+        "en": "Bright stalls and warm smiles.",
+        "pt": "Mercado colorido cheio de sorrisos."
+      }
+    },
+    {
+      "page_no": 7,
+      "source_scene_id": "tr_06",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "金橘色夕陽照亮鋼軌，電車叮叮作響駛向歸途。小包靠在包媽媽肩上微笑：「原來只要用心觀察，每一座城市都像一本翻不完的立體歷史繪本！」",
+        "zh-TW": "金橘色夕陽照亮鋼軌，電車叮叮作響駛向歸途。小包靠在包媽媽肩上微笑：「原來只要用心觀察，每一座城市都像一本翻不完的立體歷史繪本！」",
+        "zh-CN": "金橘色夕阳照亮钢轨，电车叮叮作响驶向归途。小包靠在包妈妈肩上微笑：“原来只要用心观察，每一座城市都像一本翻不完的立体历史绘本！”",
+        "en": "Golden sunset glowed along the rails as the tram chimed homeward. Leaning gently against Mommy Bao, Ben smiled: when we look closely, our whole city reads like a living storybook.",
+        "pt": "O pôr do sol dourado iluminava os carris no regresso a casa. O Ben sorriu: quando observamos com atenção, a cidade inteira parece um livro vivo."
+      },
+      "full_text": {
+        "yue": "金橘色夕陽照亮鋼軌，電車叮叮作響駛向歸途。小包靠在包媽媽肩上微笑：「原來只要用心觀察，每一座城市都像一本翻不完的立體歷史繪本！」",
+        "zh-TW": "金橘色夕陽照亮鋼軌，電車叮叮作響駛向歸途。小包靠在包媽媽肩上微笑：「原來只要用心觀察，每一座城市都像一本翻不完的立體歷史繪本！」",
+        "zh-CN": "金橘色夕阳照亮钢轨，电车叮叮作响驶向归途。小包靠在包妈妈肩上微笑：“原来只要用心观察，每一座城市都像一本翻不完的立体历史绘本！”",
+        "en": "Golden sunset glowed along the rails as the tram chimed homeward. Leaning gently against Mommy Bao, Ben smiled: when we look closely, our whole city reads like a living storybook.",
+        "pt": "O pôr do sol dourado iluminava os carris no regresso a casa. O Ben sorriu: quando observamos com atenção, a cidade inteira parece um livro vivo."
+      },
+      "overlay_text": {
+        "zh-TW": "城市像一本讀不完的繪本！",
+        "zh-CN": "城市像一本读不完的绘本！",
+        "en": "Our city is a living storybook!",
+        "pt": "A cidade é um livro mágico!"
+      }
+    },
+    {
+      "page_no": 8,
+      "source_scene_id": "story_isle_epilogue",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "星光點亮街道，小包和包媽媽帶著滿滿城市見聞回家。童畫島上長出一棵閃耀金黃的黃花風鈴木，記錄下這趟橫跨百年的叮叮之旅。",
+        "zh-TW": "星光點亮街道，小包和包媽媽帶著滿滿城市見聞回家。童畫島上長出一棵閃耀金黃的黃花風鈴木，記錄下這趟橫跨百年的叮叮之旅。",
+        "zh-CN": "星光点亮街道，小包和包妈妈带着满满城市见闻回家。童画岛上长出一棵闪耀金黄的黄花风铃木，记录下这趟横跨百年的叮叮之旅。",
+        "en": "As streetlamps twinkled under indigo skies, Ben and Mommy Bao walked home with drawings of their journey. A golden trumpet tree bloomed on Story Isle, celebrating a century of Ding Ding memories.",
+        "pt": "Sob os candeeiros da noite estrelada, um ipê-amarelo floresceu na ilha, celebrando mais de um século de memórias do elétrico Ding Ding."
+      },
+      "full_text": {
+        "yue": "星光點亮街道，小包和包媽媽帶著滿滿城市見聞回家。童畫島上長出一棵閃耀金黃的黃花風鈴木，記錄下這趟橫跨百年的叮叮之旅。",
+        "zh-TW": "星光點亮街道，小包和包媽媽帶著滿滿城市見聞回家。童畫島上長出一棵閃耀金黃的黃花風鈴木，記錄下這趟橫跨百年的叮叮之旅。",
+        "zh-CN": "星光点亮街道，小包和包妈妈带着满满城市见闻回家。童画岛上长出一棵闪耀金黄的黄花风铃木，记录下这趟横跨百年的叮叮之旅。",
+        "en": "As streetlamps twinkled under indigo skies, Ben and Mommy Bao walked home with drawings of their journey. A golden trumpet tree bloomed on Story Isle, celebrating a century of Ding Ding memories.",
+        "pt": "Sob os candeeiros da noite estrelada, um ipê-amarelo floresceu na ilha, celebrando mais de um século de memórias do elétrico Ding Ding."
+      },
+      "overlay_text": {
+        "zh-TW": "新故事長成大樹！",
+        "zh-CN": "新故事长成大树！",
+        "en": "A new tree grows!",
+        "pt": "Nasce uma nova árvore!"
+      }
+    }
+  ]
+}

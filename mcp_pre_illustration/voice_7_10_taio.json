@@ -1,0 +1,221 @@
+{
+  "story_id": "taio-7-10",
+  "theme": "大澳棚屋",
+  "age_band": "7-10",
+  "target_languages": [
+    "yue",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "pages": [
+    {
+      "page_no": 1,
+      "source_scene_id": "to_01",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "早晨的陽光灑在大澳河涌上，一排排木造棚屋高高架在水面。這座位於大嶼山西南端的水鄉，因水道縱橫、漁船穿梭，被譽為「香港威尼斯」。",
+        "zh-TW": "早晨的陽光灑在大澳河涌上，一排排木造棚屋高高架在水面。這座位於大嶼山西南端的水鄉，因水道縱橫、漁船穿梭，被譽為「香港威尼斯」。",
+        "zh-CN": "早晨的阳光洒在大澳河涌上，一排排木造棚屋高高架在水面。这座位于大屿山西南端的水乡，因水道纵横、渔船穿梭，被誉为“香港威尼斯”。",
+        "en": "Morning sunlight sparkled across Tai O Creek as rows of timber stilt houses stood above the water. Nestled on western Lantau Island, this historic fishing village is affectionately nicknamed the 'Venice of Hong Kong'.",
+        "pt": "O sol matinal brilhava no canal de Tai O sobre as casas de madeira em estacas. Situada a oeste da Ilha de Lantau, esta aldeia piscatória é chamada a 'Veneza de Hong Kong'."
+      },
+      "full_text": {
+        "yue": "早晨的陽光灑在大澳河涌上，一排排木造棚屋高高架在水面。這座位於大嶼山西南端的水鄉，因水道縱橫、漁船穿梭，被譽為「香港威尼斯」。",
+        "zh-TW": "早晨的陽光灑在大澳河涌上，一排排木造棚屋高高架在水面。這座位於大嶼山西南端的水鄉，因水道縱橫、漁船穿梭，被譽為「香港威尼斯」。",
+        "zh-CN": "早晨的阳光洒在大澳河涌上，一排排木造棚屋高高架在水面。这座位于大屿山西南端的水乡，因水道纵横、渔船穿梭，被誉为“香港威尼斯”。",
+        "en": "Morning sunlight sparkled across Tai O Creek as rows of timber stilt houses stood above the water. Nestled on western Lantau Island, this historic fishing village is affectionately nicknamed the 'Venice of Hong Kong'.",
+        "pt": "O sol matinal brilhava no canal de Tai O sobre as casas de madeira em estacas. Situada a oeste da Ilha de Lantau, esta aldeia piscatória é chamada a 'Veneza de Hong Kong'."
+      },
+      "overlay_text": {
+        "zh-TW": "踩著木柱的水上小屋！",
+        "zh-CN": "踩着木柱的水上小屋！",
+        "en": "Wooden homes standing above water!",
+        "pt": "Casas de madeira sobre a água!"
+      }
+    },
+    {
+      "page_no": 2,
+      "source_scene_id": "to_02",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "包媽媽解釋，棚屋下方插在河床裡的支柱大多採用堅韌耐鹹水的「坤甸木」。這樣即使每天漲潮退潮，屋內依然乾爽安全，漁船也能直接停泊在門前通道旁。",
+        "zh-TW": "包媽媽解釋，棚屋下方插在河床裡的支柱大多採用堅韌耐鹹水的「坤甸木」。這樣即使每天漲潮退潮，屋內依然乾爽安全，漁船也能直接停泊在門前通道旁。",
+        "zh-CN": "包妈妈解释，棚屋下方插在河床里的支柱大多采用坚韧耐咸水的“坤甸木”。这样即使每天涨潮退潮，屋内依然干爽安全，渔船也能直接停泊在门前通道旁。",
+        "en": "Mommy Bao explained that the stilts are traditionally made of durable saltwater-resistant hardwood. They keep living spaces dry through rising tides while wooden bridges connect neighbours and moor fishing boats right outside.",
+        "pt": "A Mamã Bao explicou que as estacas usam madeira dura resistente à água salgada. Mantêm as casas secas durante a maré cheia e ligam os vizinhos por passadiços."
+      },
+      "full_text": {
+        "yue": "包媽媽解釋，棚屋下方插在河床裡的支柱大多採用堅韌耐鹹水的「坤甸木」。這樣即使每天漲潮退潮，屋內依然乾爽安全，漁船也能直接停泊在門前通道旁。",
+        "zh-TW": "包媽媽解釋，棚屋下方插在河床裡的支柱大多採用堅韌耐鹹水的「坤甸木」。這樣即使每天漲潮退潮，屋內依然乾爽安全，漁船也能直接停泊在門前通道旁。",
+        "zh-CN": "包妈妈解释，棚屋下方插在河床里的支柱大多采用坚韧耐咸水的“坤甸木”。这样即使每天涨潮退潮，屋内依然干爽安全，渔船也能直接停泊在门前通道旁。",
+        "en": "Mommy Bao explained that the stilts are traditionally made of durable saltwater-resistant hardwood. They keep living spaces dry through rising tides while wooden bridges connect neighbours and moor fishing boats right outside.",
+        "pt": "A Mamã Bao explicou que as estacas usam madeira dura resistente à água salgada. Mantêm as casas secas durante a maré cheia e ligam os vizinhos por passadiços."
+      },
+      "overlay_text": {
+        "zh-TW": "木柱擋海潮，鄰居連一起。",
+        "zh-CN": "木柱挡海潮，邻居连一起。",
+        "en": "Stilts keep dry; bridges link neighbors.",
+        "pt": "Pilares secam; pontes unem vizinhos."
+      }
+    },
+    {
+      "page_no": 3,
+      "source_scene_id": "to_03",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "陽光曬暖了竹籃與海味架，空氣裡飄著海風與鹹鮮氣息。大澳居民世代依靠海邊日照與季風曬製鹹魚與蝦醬，同時懂得保護紅樹林濕地，與海岸生態和諧共處。",
+        "zh-TW": "陽光曬暖了竹籃與海味架，空氣裡飄著海風與鹹鮮氣息。大澳居民世代依靠海邊日照與季風曬製鹹魚與蝦醬，同時懂得保護紅樹林濕地，與海岸生態和諧共處。",
+        "zh-CN": "阳光晒暖了竹篮与海味架，空气里飘着海风与咸鲜气息。大澳居民世代依靠海边日照与季风晒制咸鱼与虾酱，同时懂得保护红树林湿地，与海岸生态和谐共处。",
+        "en": "Sunlight warmed woven baskets along the path. For generations, Tai O families have relied on coastal sun and breeze to dry salted fish and ferment shrimp paste, while protecting nearby mangrove wetlands.",
+        "pt": "O sol aquecia os cestos de bambu. Há gerações as famílias secam peixe salgado e pasta de camarão com o sol e a brisa, protegendo também os manguezais."
+      },
+      "full_text": {
+        "yue": "陽光曬暖了竹籃與海味架，空氣裡飄著海風與鹹鮮氣息。大澳居民世代依靠海邊日照與季風曬製鹹魚與蝦醬，同時懂得保護紅樹林濕地，與海岸生態和諧共處。",
+        "zh-TW": "陽光曬暖了竹籃與海味架，空氣裡飄著海風與鹹鮮氣息。大澳居民世代依靠海邊日照與季風曬製鹹魚與蝦醬，同時懂得保護紅樹林濕地，與海岸生態和諧共處。",
+        "zh-CN": "阳光晒暖了竹篮与海味架，空气里飘着海风与咸鲜气息。大澳居民世代依靠海边日照与季风晒制咸鱼与虾酱，同时懂得保护红树林湿地，与海岸生态和谐共处。",
+        "en": "Sunlight warmed woven baskets along the path. For generations, Tai O families have relied on coastal sun and breeze to dry salted fish and ferment shrimp paste, while protecting nearby mangrove wetlands.",
+        "pt": "O sol aquecia os cestos de bambu. Há gerações as famílias secam peixe salgado e pasta de camarão com o sol e a brisa, protegendo também os manguezais."
+      },
+      "overlay_text": {
+        "zh-TW": "跟大海做朋友，愛護水鄉。",
+        "zh-CN": "跟大海做朋友，爱护水乡。",
+        "en": "Friends with the sea and tides.",
+        "pt": "Amigos do mar e das marés."
+      }
+    },
+    {
+      "page_no": 4,
+      "source_scene_id": "to_04",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "午後光線柔和，河口水面閃閃發亮。包媽媽讓小包決定下一站：要搭傳統小艇出海尋找中華白海豚的蹤影，還是留在木橋邊用顏料記錄棚屋的倒影呢？",
+        "zh-TW": "午後光線柔和，河口水面閃閃發亮。包媽媽讓小包決定下一站：要搭傳統小艇出海尋找中華白海豚的蹤影，還是留在木橋邊用顏料記錄棚屋的倒影呢？",
+        "zh-CN": "午后光线柔和，河口水面闪闪发亮。包妈妈让小包决定下一站：要搭传统小艇出海寻找中华白海豚的踪影，还是留在木桥边用颜料记录棚屋的倒影呢？",
+        "en": "In gentle afternoon light, the estuary shimmered. Mommy Bao asked Ben: should they ride a small wooden boat toward the bay to spot Chinese white dolphins, or stay to paint the stilt-house reflections?",
+        "pt": "À luz suave da tarde, a Mamã Bao deixou o Ben escolher: ir de barco à baía procurar golfinhos-brancos-chineses ou pintar o reflexo das casas de palafita."
+      },
+      "full_text": {
+        "yue": "午後光線柔和，河口水面閃閃發亮。包媽媽讓小包決定下一站：要搭傳統小艇出海尋找中華白海豚的蹤影，還是留在木橋邊用顏料記錄棚屋的倒影呢？",
+        "zh-TW": "午後光線柔和，河口水面閃閃發亮。包媽媽讓小包決定下一站：要搭傳統小艇出海尋找中華白海豚的蹤影，還是留在木橋邊用顏料記錄棚屋的倒影呢？",
+        "zh-CN": "午后光线柔和，河口水面闪闪发亮。包妈妈让小包决定下一站：要搭传统小艇出海寻找中华白海豚的踪影，还是留在木桥边用颜料记录棚屋的倒影呢？",
+        "en": "In gentle afternoon light, the estuary shimmered. Mommy Bao asked Ben: should they ride a small wooden boat toward the bay to spot Chinese white dolphins, or stay to paint the stilt-house reflections?",
+        "pt": "À luz suave da tarde, a Mamã Bao deixou o Ben escolher: ir de barco à baía procurar golfinhos-brancos-chineses ou pintar o reflexo das casas de palafita."
+      },
+      "overlay_text": {
+        "zh-TW": "坐船看海，還是畫下日落？",
+        "zh-CN": "坐船看海，还是画下日落？",
+        "en": "Ride the boat or paint sunset?",
+        "pt": "Ir de barco ou pintar?"
+      }
+    },
+    {
+      "page_no": 5,
+      "source_scene_id": "to_05a",
+      "branch_id": "A",
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "小船緩緩駛向開闊海面。遠處忽然躍出一道淡粉紅的弧線！包媽媽輕聲告訴小包，那是珍貴的中華白海豚。牠們需要安靜清潔的海域，所以賞豚時一定要保持安全距離。",
+        "zh-TW": "小船緩緩駛向開闊海面。遠處忽然躍出一道淡粉紅的弧線！包媽媽輕聲告訴小包，那是珍貴的中華白海豚。牠們需要安靜清潔的海域，所以賞豚時一定要保持安全距離。",
+        "zh-CN": "小船缓缓驶向开阔海面。远处忽然跃出一道淡粉红的弧线！包妈妈轻声告诉小包，那是珍贵的中华白海豚。它们需要安静清洁的海域，所以赏豚时一定要保持安全距离。",
+        "en": "As the boat glided into open bay water, a pale pink arc breached ahead! Mommy Bao whispered that it was a Chinese white dolphin. Responsible dolphin-watching keeps engines slow and distance respectful.",
+        "pt": "No mar calmo, um arco cor-de-rosa saltou à distância! Era um golfinho-branco-chinês. Observar com respeito exige manter velocidade lenta e boa distância."
+      },
+      "full_text": {
+        "yue": "小船緩緩駛向開闊海面。遠處忽然躍出一道淡粉紅的弧線！包媽媽輕聲告訴小包，那是珍貴的中華白海豚。牠們需要安靜清潔的海域，所以賞豚時一定要保持安全距離。",
+        "zh-TW": "小船緩緩駛向開闊海面。遠處忽然躍出一道淡粉紅的弧線！包媽媽輕聲告訴小包，那是珍貴的中華白海豚。牠們需要安靜清潔的海域，所以賞豚時一定要保持安全距離。",
+        "zh-CN": "小船缓缓驶向开阔海面。远处忽然跃出一道淡粉红的弧线！包妈妈轻声告诉小包，那是珍贵的中华白海豚。它们需要安静清洁的海域，所以赏豚时一定要保持安全距离。",
+        "en": "As the boat glided into open bay water, a pale pink arc breached ahead! Mommy Bao whispered that it was a Chinese white dolphin. Responsible dolphin-watching keeps engines slow and distance respectful.",
+        "pt": "No mar calmo, um arco cor-de-rosa saltou à distância! Era um golfinho-branco-chinês. Observar com respeito exige manter velocidade lenta e boa distância."
+      },
+      "overlay_text": {
+        "zh-TW": "守護海洋，再見粉紅海豚！",
+        "zh-CN": "守护海洋，再见粉红海豚！",
+        "en": "Protect the sea for pink dolphins!",
+        "pt": "Cuidar do mar pelos golfinhos!"
+      }
+    },
+    {
+      "page_no": 6,
+      "source_scene_id": "to_05b",
+      "branch_id": "B",
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "小包拿起畫筆，仔細觀察棚屋的木柱角度、鐵皮屋頂與水面倒影，調出橘紅與青藍色彩。畫畫原來不只是塗顏色，更是一種細心紀錄社區歷史的方式！",
+        "zh-TW": "小包拿起畫筆，仔細觀察棚屋的木柱角度、鐵皮屋頂與水面倒影，調出橘紅與青藍色彩。畫畫原來不只是塗顏色，更是一種細心紀錄社區歷史的方式！",
+        "zh-CN": "小包拿起画笔，仔细观察棚屋的木柱角度、铁皮屋顶与水面倒影，调出橘红与青蓝色彩。画画原来不只是涂颜色，更是一种细心纪录社区历史的方式！",
+        "en": "Ben painted carefully, studying how timber stilts, tin roofs, and shimmering reflections lined up. Mixing warm orange and teal hues, he discovered art can preserve a village's living history.",
+        "pt": "O Ben pintou observando com atenção as estacas, os telhados e os reflexos na água, descobrindo que a arte também guarda a história viva da aldeia."
+      },
+      "full_text": {
+        "yue": "小包拿起畫筆，仔細觀察棚屋的木柱角度、鐵皮屋頂與水面倒影，調出橘紅與青藍色彩。畫畫原來不只是塗顏色，更是一種細心紀錄社區歷史的方式！",
+        "zh-TW": "小包拿起畫筆，仔細觀察棚屋的木柱角度、鐵皮屋頂與水面倒影，調出橘紅與青藍色彩。畫畫原來不只是塗顏色，更是一種細心紀錄社區歷史的方式！",
+        "zh-CN": "小包拿起画笔，仔细观察棚屋的木柱角度、铁皮屋顶与水面倒影，调出橘红与青蓝色彩。画画原来不只是涂颜色，更是一种细心纪录社区历史的方式！",
+        "en": "Ben painted carefully, studying how timber stilts, tin roofs, and shimmering reflections lined up. Mixing warm orange and teal hues, he discovered art can preserve a village's living history.",
+        "pt": "O Ben pintou observando com atenção as estacas, os telhados e os reflexos na água, descobrindo que a arte também guarda a história viva da aldeia."
+      },
+      "overlay_text": {
+        "zh-TW": "橘紅藍綠，畫下水鄉溫度。",
+        "zh-CN": "橘红蓝绿，画下水乡温度。",
+        "en": "Orange and teal capture village warmth.",
+        "pt": "Cores quentes pintam a aldeia."
+      }
+    },
+    {
+      "page_no": 7,
+      "source_scene_id": "to_06",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "入夜後，靛藍星空下亮起一盞盞暖黃燈籠，窗光映在平靜河涌上。小包懂了：大澳最動人的風景，是人與大海互相尊重、鄰里守望相助的深厚情誼。",
+        "zh-TW": "入夜後，靛藍星空下亮起一盞盞暖黃燈籠，窗光映在平靜河涌上。小包懂了：大澳最動人的風景，是人與大海互相尊重、鄰里守望相助的深厚情誼。",
+        "zh-CN": "入夜后，靛蓝星空下亮起一盏盏暖黄灯笼，窗光映在平静河涌上。小包懂了：大澳最动人的风景，是人与大海互相尊重、邻里守望相助的深厚情谊。",
+        "en": "Under indigo skies, warm yellow lanterns reflected softly across the creek. Ben realized Tai O's truest beauty lies in harmony between people and nature—and neighbours looking out for one another.",
+        "pt": "Sob o céu índigo, as lanternas quentes refletiam-se no canal. O Ben percebeu que a beleza de Tai O está na harmonia com o mar e na entreajuda entre vizinhos."
+      },
+      "full_text": {
+        "yue": "入夜後，靛藍星空下亮起一盞盞暖黃燈籠，窗光映在平靜河涌上。小包懂了：大澳最動人的風景，是人與大海互相尊重、鄰里守望相助的深厚情誼。",
+        "zh-TW": "入夜後，靛藍星空下亮起一盞盞暖黃燈籠，窗光映在平靜河涌上。小包懂了：大澳最動人的風景，是人與大海互相尊重、鄰里守望相助的深厚情誼。",
+        "zh-CN": "入夜后，靛蓝星空下亮起一盏盏暖黄灯笼，窗光映在平静河涌上。小包懂了：大澳最动人的风景，是人与大海互相尊重、邻里守望相助的深厚情谊。",
+        "en": "Under indigo skies, warm yellow lanterns reflected softly across the creek. Ben realized Tai O's truest beauty lies in harmony between people and nature—and neighbours looking out for one another.",
+        "pt": "Sob o céu índigo, as lanternas quentes refletiam-se no canal. O Ben percebeu que a beleza de Tai O está na harmonia com o mar e na entreajuda entre vizinhos."
+      },
+      "overlay_text": {
+        "zh-TW": "燈光倒影，水鄉裡滿滿是愛。",
+        "zh-CN": "灯光倒影，水乡里满满是爱。",
+        "en": "Warm lights glow across the creek.",
+        "pt": "Luzes quentes brilham sobre a água."
+      }
+    },
+    {
+      "page_no": 8,
+      "source_scene_id": "story_isle_epilogue",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "星光閃爍，小包牽著包媽媽走過木棧道回家，把水鄉智慧種成童畫島上茂盛的細葉榕。守護海洋與文化，就是守護我們共同的家園。",
+        "zh-TW": "星光閃爍，小包牽著包媽媽走過木棧道回家，把水鄉智慧種成童畫島上茂盛的細葉榕。守護海洋與文化，就是守護我們共同的家園。",
+        "zh-CN": "星光闪烁，小包牵着包妈妈走过木栈道回家，把水乡智慧种成童画岛上茂盛的细叶榕。守护海洋与文化，就是守护我们共同的家园。",
+        "en": "Walking hand-in-hand beneath starry lanterns, Ben planted Tai O's story as a lush banyan tree on Story Isle. Protecting both ocean habitats and heritage helps communities thrive.",
+        "pt": "De mãos dadas sob as estrelas, o Ben plantou a história de Tai O como uma figueira frondosa na ilha. Cuidar do mar e do património protege o lar de todos."
+      },
+      "full_text": {
+        "yue": "星光閃爍，小包牽著包媽媽走過木棧道回家，把水鄉智慧種成童畫島上茂盛的細葉榕。守護海洋與文化，就是守護我們共同的家園。",
+        "zh-TW": "星光閃爍，小包牽著包媽媽走過木棧道回家，把水鄉智慧種成童畫島上茂盛的細葉榕。守護海洋與文化，就是守護我們共同的家園。",
+        "zh-CN": "星光闪烁，小包牵着包妈妈走过木栈道回家，把水乡智慧种成童画岛上茂盛的细叶榕。守护海洋与文化，就是守护我们共同的家园。",
+        "en": "Walking hand-in-hand beneath starry lanterns, Ben planted Tai O's story as a lush banyan tree on Story Isle. Protecting both ocean habitats and heritage helps communities thrive.",
+        "pt": "De mãos dadas sob as estrelas, o Ben plantou a história de Tai O como uma figueira frondosa na ilha. Cuidar do mar e do património protege o lar de todos."
+      },
+      "overlay_text": {
+        "zh-TW": "新故事長成大樹！",
+        "zh-CN": "新故事长成大树！",
+        "en": "A new tree grows!",
+        "pt": "Nasce uma nova árvore!"
+      }
+    }
+  ]
+}

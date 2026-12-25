@@ -1,0 +1,221 @@
+{
+  "story_id": "cheungchau-7-10",
+  "theme": "長洲太平清醮",
+  "age_band": "7-10",
+  "target_languages": [
+    "yue",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "pages": [
+    {
+      "page_no": 1,
+      "source_scene_id": "cc_01",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "清晨，小包跟著包媽媽搭渡輪抵達長洲碼頭。海風送來清脆的鼓點，整座小島正迎接每年農曆四月初八前後最盛大的「太平清醮」。這項傳統節慶已傳承超過一百年，展現了居民祈求平安的信念。",
+        "zh-TW": "清晨，小包跟著包媽媽搭渡輪抵達長洲碼頭。海風送來清脆的鼓點，整座小島正迎接每年農曆四月初八前後最盛大的「太平清醮」。這項傳統節慶已傳承超過一百年，展現了居民祈求平安的信念。",
+        "zh-CN": "清晨，小包跟着包妈妈搭渡轮抵达长洲码头。海风送来清脆的鼓点，整座小岛正迎接每年农历四月初八前后最盛大的“太平清醮”。这项传统节庆已传承超过一百年，展现了居民祈求平安的信念。",
+        "en": "Early in the morning, Ben and Mommy Bao stepped off the ferry at Cheung Chau Pier. Drumbeats rolled over the sea breeze as the island welcomed its century-old Jiao Festival, held around the 4th lunar month to pray for peace and safety.",
+        "pt": "Logo pela manhã, o Ben e a Mamã Bao saíram do ferry em Cheung Chau. Os tambores ecoavam na brisa marinha celebrando a Festa dos Pães, uma tradição centenária realizada no 4.º mês lunar para pedir paz e proteção."
+      },
+      "full_text": {
+        "yue": "清晨，小包跟著包媽媽搭渡輪抵達長洲碼頭。海風送來清脆的鼓點，整座小島正迎接每年農曆四月初八前後最盛大的「太平清醮」。這項傳統節慶已傳承超過一百年，展現了居民祈求平安的信念。",
+        "zh-TW": "清晨，小包跟著包媽媽搭渡輪抵達長洲碼頭。海風送來清脆的鼓點，整座小島正迎接每年農曆四月初八前後最盛大的「太平清醮」。這項傳統節慶已傳承超過一百年，展現了居民祈求平安的信念。",
+        "zh-CN": "清晨，小包跟着包妈妈搭渡轮抵达长洲码头。海风送来清脆的鼓点，整座小岛正迎接每年农历四月初八前后最盛大的“太平清醮”。这项传统节庆已传承超过一百年，展现了居民祈求平安的信念。",
+        "en": "Early in the morning, Ben and Mommy Bao stepped off the ferry at Cheung Chau Pier. Drumbeats rolled over the sea breeze as the island welcomed its century-old Jiao Festival, held around the 4th lunar month to pray for peace and safety.",
+        "pt": "Logo pela manhã, o Ben e a Mamã Bao saíram do ferry em Cheung Chau. Os tambores ecoavam na brisa marinha celebrando a Festa dos Pães, uma tradição centenária realizada no 4.º mês lunar para pedir paz e proteção."
+      },
+      "overlay_text": {
+        "zh-TW": "咚咚鼓聲，歡迎來到長洲！",
+        "zh-CN": "咚咚鼓声，欢迎来到长洲！",
+        "en": "Drums echo—welcome to Cheung Chau!",
+        "pt": "Tambores soam em Cheung Chau!"
+      }
+    },
+    {
+      "page_no": 2,
+      "source_scene_id": "cc_02",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "走進北帝廟前廣場，三座高約十四米的大包山巍然矗立。師傅先以竹子紮成堅固圓錐棚架，再一排排掛滿蒸熟的白色平安包。遠遠望去，像三座守護小島的雲朵寶塔。",
+        "zh-TW": "走進北帝廟前廣場，三座高約十四米的大包山巍然矗立。師傅先以竹子紮成堅固圓錐棚架，再一排排掛滿蒸熟的白色平安包。遠遠望去，像三座守護小島的雲朵寶塔。",
+        "zh-CN": "走进北帝庙前广场，三座高约十四米的大包山巍然矗立。师傅先以竹子扎成坚固圆锥棚架，再一排排挂满蒸熟的白色平安包。远远望去，像三座守护小岛的云朵宝塔。",
+        "en": "Outside Pak Tai Temple, three bamboo bun towers rose nearly 14 metres high. Skilled craftsmen lashed flexible bamboo poles into sturdy cones and covered them with thousands of soft white buns like towering clouds.",
+        "pt": "Em frente ao Templo Pak Tai erguiam-se três torres de bambu com cerca de 14 metros. Mestres artesãos ataram bambus em cones firmes cobertos por milhares de pães brancos como nuvens."
+      },
+      "full_text": {
+        "yue": "走進北帝廟前廣場，三座高約十四米的大包山巍然矗立。師傅先以竹子紮成堅固圓錐棚架，再一排排掛滿蒸熟的白色平安包。遠遠望去，像三座守護小島的雲朵寶塔。",
+        "zh-TW": "走進北帝廟前廣場，三座高約十四米的大包山巍然矗立。師傅先以竹子紮成堅固圓錐棚架，再一排排掛滿蒸熟的白色平安包。遠遠望去，像三座守護小島的雲朵寶塔。",
+        "zh-CN": "走进北帝庙前广场，三座高约十四米的大包山巍然矗立。师傅先以竹子扎成坚固圆锥棚架，再一排排挂满蒸熟的白色平安包。远远望去，像三座守护小岛的云朵宝塔。",
+        "en": "Outside Pak Tai Temple, three bamboo bun towers rose nearly 14 metres high. Skilled craftsmen lashed flexible bamboo poles into sturdy cones and covered them with thousands of soft white buns like towering clouds.",
+        "pt": "Em frente ao Templo Pak Tai erguiam-se três torres de bambu com cerca de 14 metros. Mestres artesãos ataram bambus em cones firmes cobertos por milhares de pães brancos como nuvens."
+      },
+      "overlay_text": {
+        "zh-TW": "高高包山，像白色小雲朵。",
+        "zh-CN": "高高包山，像白色小云朵。",
+        "en": "Tall bun towers like white clouds.",
+        "pt": "Torres altas parecem nuvens brancas."
+      }
+    },
+    {
+      "page_no": 3,
+      "source_scene_id": "cc_03",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "包媽媽指著木桌上的印章，向小包解釋平安包的由來。師傅把紅食用色素沾在刻有「平安」字樣的木印上，穩穩蓋在每個蓮蓉或豆沙包頂端，讓大家把健康與祝福一起吃進心裡。",
+        "zh-TW": "包媽媽指著木桌上的印章，向小包解釋平安包的由來。師傅把紅食用色素沾在刻有「平安」字樣的木印上，穩穩蓋在每個蓮蓉或豆沙包頂端，讓大家把健康與祝福一起吃進心裡。",
+        "zh-CN": "包妈妈指着木桌上的印章，向小包解释平安包的由来。师傅把红食用色素沾在刻有“平安”字样的木印上，稳稳盖在每个莲蓉或豆沙包顶端，让大家把健康与祝福一起吃进心里。",
+        "en": "Mommy Bao pointed to the carved wooden stamp on the table. Bakers press red food-safe ink spelling 'Ping On' (Peace) onto every lotus-seed or red-bean bun, turning a simple treat into a shared wish for good health.",
+        "pt": "A Mamã Bao explicou o carimbo de madeira na mesa. Os padeiros imprimem 'Ping On' (Paz) em vermelho sobre cada pão de pasta de lótus ou feijão doce, transformando-o num desejo partilhado de saúde."
+      },
+      "full_text": {
+        "yue": "包媽媽指著木桌上的印章，向小包解釋平安包的由來。師傅把紅食用色素沾在刻有「平安」字樣的木印上，穩穩蓋在每個蓮蓉或豆沙包頂端，讓大家把健康與祝福一起吃進心裡。",
+        "zh-TW": "包媽媽指著木桌上的印章，向小包解釋平安包的由來。師傅把紅食用色素沾在刻有「平安」字樣的木印上，穩穩蓋在每個蓮蓉或豆沙包頂端，讓大家把健康與祝福一起吃進心裡。",
+        "zh-CN": "包妈妈指着木桌上的印章，向小包解释平安包的由来。师傅把红食用色素沾在刻有“平安”字样的木印上，稳稳盖在每个莲蓉或豆沙包顶端，让大家把健康与祝福一起吃进心里。",
+        "en": "Mommy Bao pointed to the carved wooden stamp on the table. Bakers press red food-safe ink spelling 'Ping On' (Peace) onto every lotus-seed or red-bean bun, turning a simple treat into a shared wish for good health.",
+        "pt": "A Mamã Bao explicou o carimbo de madeira na mesa. Os padeiros imprimem 'Ping On' (Paz) em vermelho sobre cada pão de pasta de lótus ou feijão doce, transformando-o num desejo partilhado de saúde."
+      },
+      "overlay_text": {
+        "zh-TW": "紅紅「平安」印，暖暖祝福心。",
+        "zh-CN": "红红“平安”印，暖暖祝福心。",
+        "en": "A red peace stamp on every bun.",
+        "pt": "Carimbo vermelho traz paz a todos."
+      }
+    },
+    {
+      "page_no": 4,
+      "source_scene_id": "cc_04",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "廣場兩側熱鬧非凡！左邊的製包體驗攤散發麵團清香，右邊的彩旗與「飄色會景巡遊」正準備登場。小包好奇地拉拉包媽媽：「我們先體驗蓋平安印，還是去看會『飄浮』的巡遊隊呢？」",
+        "zh-TW": "廣場兩側熱鬧非凡！左邊的製包體驗攤散發麵團清香，右邊的彩旗與「飄色會景巡遊」正準備登場。小包好奇地拉拉包媽媽：「我們先體驗蓋平安印，還是去看會『飄浮』的巡遊隊呢？」",
+        "zh-CN": "广场两侧热闹非凡！左边的制包体验摊散发面团清香，右边的彩旗与“飘色会景巡游”正准备登场。小包好奇地拉拉包妈妈：“我们先体验盖平安印，还是去看会‘飘浮’的巡游队呢？”",
+        "en": "Both sides of the square buzzed with life! On the left, a bun-stamping stall smelled sweet and warm. On the right, banners fluttered for the Piu Sik floating parade. Ben asked: which tradition should we explore first?",
+        "pt": "Os dois lados da praça fervilhavam de alegria! À esquerda, a banca de carimbos; à direita, as bandeiras do desfile Piu Sik. O Ben perguntou qual tradição deviam descobrir primeiro."
+      },
+      "full_text": {
+        "yue": "廣場兩側熱鬧非凡！左邊的製包體驗攤散發麵團清香，右邊的彩旗與「飄色會景巡遊」正準備登場。小包好奇地拉拉包媽媽：「我們先體驗蓋平安印，還是去看會『飄浮』的巡遊隊呢？」",
+        "zh-TW": "廣場兩側熱鬧非凡！左邊的製包體驗攤散發麵團清香，右邊的彩旗與「飄色會景巡遊」正準備登場。小包好奇地拉拉包媽媽：「我們先體驗蓋平安印，還是去看會『飄浮』的巡遊隊呢？」",
+        "zh-CN": "广场两侧热闹非凡！左边的制包体验摊散发面团清香，右边的彩旗与“飘色会景巡游”正准备登场。小包好奇地拉拉包妈妈：“我们先体验盖平安印，还是去看会‘飘浮’的巡游队呢？”",
+        "en": "Both sides of the square buzzed with life! On the left, a bun-stamping stall smelled sweet and warm. On the right, banners fluttered for the Piu Sik floating parade. Ben asked: which tradition should we explore first?",
+        "pt": "Os dois lados da praça fervilhavam de alegria! À esquerda, a banca de carimbos; à direita, as bandeiras do desfile Piu Sik. O Ben perguntou qual tradição deviam descobrir primeiro."
+      },
+      "overlay_text": {
+        "zh-TW": "先蓋平安包，還是看飄色？",
+        "zh-CN": "先盖平安包，还是看飘色？",
+        "en": "Stamp buns or watch the parade?",
+        "pt": "Carimbar pães ou ver o desfile?"
+      }
+    },
+    {
+      "page_no": 5,
+      "source_scene_id": "cc_05a",
+      "branch_id": "A",
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "小包深吸一口氣，雙手扶穩木印，「咚！」在熱騰騰的包子上蓋出端正又清晰的紅色「平安」。攤主笑著稱讚他的專注，這份小小的工藝正承載著鄰里互相祝福的心意。",
+        "zh-TW": "小包深吸一口氣，雙手扶穩木印，「咚！」在熱騰騰的包子上蓋出端正又清晰的紅色「平安」。攤主笑著稱讚他的專注，這份小小的工藝正承載著鄰里互相祝福的心意。",
+        "zh-CN": "小包深吸一口气，双手扶稳木印，“咚！”在热腾腾的包子上盖出端正又清晰的红色“平安”。摊主笑着称赞他的专注，这份小小的工艺正承载着邻里互相祝福的心意。",
+        "en": "Ben took a steady breath and pressed the wooden stamp cleanly onto a warm bun. A crisp red 'Peace' mark appeared! The baker praised his care—every small gesture of craftsmanship keeps the island's goodwill alive.",
+        "pt": "O Ben respirou fundo e pressionou o carimbo com firmeza. Apareceu um nítido sinal vermelho de 'Paz'! O padeiro elogiou o cuidado que mantém viva a boa vontade da ilha."
+      },
+      "full_text": {
+        "yue": "小包深吸一口氣，雙手扶穩木印，「咚！」在熱騰騰的包子上蓋出端正又清晰的紅色「平安」。攤主笑著稱讚他的專注，這份小小的工藝正承載著鄰里互相祝福的心意。",
+        "zh-TW": "小包深吸一口氣，雙手扶穩木印，「咚！」在熱騰騰的包子上蓋出端正又清晰的紅色「平安」。攤主笑著稱讚他的專注，這份小小的工藝正承載著鄰里互相祝福的心意。",
+        "zh-CN": "小包深吸一口气，双手扶稳木印，“咚！”在热腾腾的包子上盖出端正又清晰的红色“平安”。摊主笑着称赞他的专注，这份小小的工艺正承载着邻里互相祝福的心意。",
+        "en": "Ben took a steady breath and pressed the wooden stamp cleanly onto a warm bun. A crisp red 'Peace' mark appeared! The baker praised his care—every small gesture of craftsmanship keeps the island's goodwill alive.",
+        "pt": "O Ben respirou fundo e pressionou o carimbo com firmeza. Apareceu um nítido sinal vermelho de 'Paz'! O padeiro elogiou o cuidado que mantém viva a boa vontade da ilha."
+      },
+      "overlay_text": {
+        "zh-TW": "蓋上紅印，把快樂送給大家！",
+        "zh-CN": "盖上红印，把快乐送给大家！",
+        "en": "One neat stamp spreads island joy!",
+        "pt": "Um carimbo leva alegria à ilha!"
+      }
+    },
+    {
+      "page_no": 6,
+      "source_scene_id": "cc_05b",
+      "branch_id": "B",
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "小包和包媽媽站在安全護欄後欣賞「飄色」和醒獅隊。彩衣小朋友站在隱藏的鋼鐵支架上揮手微笑，鼓聲與歡呼聲在窄窄老街迴盪，讓整個社區凝聚成一片歡樂海洋。",
+        "zh-TW": "小包和包媽媽站在安全護欄後欣賞「飄色」和醒獅隊。彩衣小朋友站在隱藏的鋼鐵支架上揮手微笑，鼓聲與歡呼聲在窄窄老街迴盪，讓整個社區凝聚成一片歡樂海洋。",
+        "zh-CN": "小包和包妈妈站在安全护栏后欣赏“飘色”和醒狮队。彩衣小朋友站在隐藏的钢铁支架上挥手微笑，鼓声与欢呼声在窄窄老街回荡，让整个社区凝聚成一片欢乐海洋。",
+        "en": "Behind the safe barrier, Ben and Mommy Bao watched Piu Sik performers and vibrant lions pass by. Hidden steel frames inside wide sleeves made young performers appear to float while drums echoed down the narrow lanes.",
+        "pt": "Atrás da barreira segura, o Ben e a Mamã Bao viram o desfile e os leões coloridos. Armações metálicas escondidas nas mangas faziam as crianças parecerem flutuar ao som dos tambores."
+      },
+      "full_text": {
+        "yue": "小包和包媽媽站在安全護欄後欣賞「飄色」和醒獅隊。彩衣小朋友站在隱藏的鋼鐵支架上揮手微笑，鼓聲與歡呼聲在窄窄老街迴盪，讓整個社區凝聚成一片歡樂海洋。",
+        "zh-TW": "小包和包媽媽站在安全護欄後欣賞「飄色」和醒獅隊。彩衣小朋友站在隱藏的鋼鐵支架上揮手微笑，鼓聲與歡呼聲在窄窄老街迴盪，讓整個社區凝聚成一片歡樂海洋。",
+        "zh-CN": "小包和包妈妈站在安全护栏后欣赏“飘色”和醒狮队。彩衣小朋友站在隐藏的钢铁支架上挥手微笑，鼓声与欢呼声在窄窄老街回荡，让整个社区凝聚成一片欢乐海洋。",
+        "en": "Behind the safe barrier, Ben and Mommy Bao watched Piu Sik performers and vibrant lions pass by. Hidden steel frames inside wide sleeves made young performers appear to float while drums echoed down the narrow lanes.",
+        "pt": "Atrás da barreira segura, o Ben e a Mamã Bao viram o desfile e os leões coloridos. Armações metálicas escondidas nas mangas faziam as crianças parecerem flutuar ao som dos tambores."
+      },
+      "overlay_text": {
+        "zh-TW": "彩旗飄揚，大家一起笑哈哈！",
+        "zh-CN": "彩旗飘扬，大家一起笑哈哈！",
+        "en": "Flags wave, everyone smiles together!",
+        "pt": "Bandeiras voam e todos sorriem!"
+      }
+    },
+    {
+      "page_no": 7,
+      "source_scene_id": "cc_06",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "黃昏時分，金橘色夕陽映照海灣。小包與包媽媽坐在海濱長椅上，細細品嚐溫熱的平安包。他明白了：節慶真正的價值，不只是熱鬧的風景，而是人們彼此祝福、代代傳承的團結力量。",
+        "zh-TW": "黃昏時分，金橘色夕陽映照海灣。小包與包媽媽坐在海濱長椅上，細細品嚐溫熱的平安包。他明白了：節慶真正的價值，不只是熱鬧的風景，而是人們彼此祝福、代代傳承的團結力量。",
+        "zh-CN": "黄昏时分，金橘色夕阳映照海湾。小包与包妈妈坐在海滨长椅上，细细品尝温热的平安包。他明白了：节庆真正的价值，不只是热闹的风景，而是人们彼此祝福、代代传承的团结力量。",
+        "en": "As golden-orange sunset settled over the harbour, Ben and Mommy Bao shared warm Ping On buns on a seaside bench. Ben realized the festival's real magic isn't just the spectacle—it's gratitude and community spirit passed down through generations.",
+        "pt": "Ao pôr do sol dourado, o Ben e a Mamã Bao partilharam pães quentes junto ao mar. Ele percebeu que a verdadeira magia da festa é a gratidão e a união passadas de geração em geração."
+      },
+      "full_text": {
+        "yue": "黃昏時分，金橘色夕陽映照海灣。小包與包媽媽坐在海濱長椅上，細細品嚐溫熱的平安包。他明白了：節慶真正的價值，不只是熱鬧的風景，而是人們彼此祝福、代代傳承的團結力量。",
+        "zh-TW": "黃昏時分，金橘色夕陽映照海灣。小包與包媽媽坐在海濱長椅上，細細品嚐溫熱的平安包。他明白了：節慶真正的價值，不只是熱鬧的風景，而是人們彼此祝福、代代傳承的團結力量。",
+        "zh-CN": "黄昏时分，金橘色夕阳映照海湾。小包与包妈妈坐在海滨长椅上，细细品尝温热的平安包。他明白了：节庆真正的价值，不只是热闹的风景，而是人们彼此祝福、代代传承的团结力量。",
+        "en": "As golden-orange sunset settled over the harbour, Ben and Mommy Bao shared warm Ping On buns on a seaside bench. Ben realized the festival's real magic isn't just the spectacle—it's gratitude and community spirit passed down through generations.",
+        "pt": "Ao pôr do sol dourado, o Ben e a Mamã Bao partilharam pães quentes junto ao mar. Ele percebeu que a verdadeira magia da festa é a gratidão e a união passadas de geração em geração."
+      },
+      "overlay_text": {
+        "zh-TW": "分享平安，海邊夕陽真溫暖。",
+        "zh-CN": "分享平安，海边夕阳真温暖。",
+        "en": "Share peace under the golden sunset.",
+        "pt": "Partilhar paz ao pôr do sol."
+      }
+    },
+    {
+      "page_no": 8,
+      "source_scene_id": "story_isle_epilogue",
+      "branch_id": null,
+      "speaker": "narrator",
+      "narration_snippet": {
+        "yue": "夜幕降臨，燈火溫柔亮起。帶著今天的筆記與回憶，小包把長洲太平清醮的故事種進童畫島。懂得珍惜傳統文化，我們就能把這份溫暖繼續傳給未來！",
+        "zh-TW": "夜幕降臨，燈火溫柔亮起。帶著今天的筆記與回憶，小包把長洲太平清醮的故事種進童畫島。懂得珍惜傳統文化，我們就能把這份溫暖繼續傳給未來！",
+        "zh-CN": "夜幕降临，灯火温柔亮起。带着今天的笔记与回忆，小包把长洲太平清醮的故事种进童画岛。懂得珍惜传统文化，我们就能把这份温暖继续传给未来！",
+        "en": "Under the starry evening lanterns, Ben carried his festival sketches home and planted a new story tree on Story Isle. By remembering living heritage, we keep its warmth growing for future generations.",
+        "pt": "Sob as lanternas da noite estrelada, o Ben levou os seus desenhos e plantou uma nova árvore na ilha. Recordar as tradições ajuda a mantê-las vivas para o futuro."
+      },
+      "full_text": {
+        "yue": "夜幕降臨，燈火溫柔亮起。帶著今天的筆記與回憶，小包把長洲太平清醮的故事種進童畫島。懂得珍惜傳統文化，我們就能把這份溫暖繼續傳給未來！",
+        "zh-TW": "夜幕降臨，燈火溫柔亮起。帶著今天的筆記與回憶，小包把長洲太平清醮的故事種進童畫島。懂得珍惜傳統文化，我們就能把這份溫暖繼續傳給未來！",
+        "zh-CN": "夜幕降临，灯火温柔亮起。带着今天的笔记与回忆，小包把长洲太平清醮的故事种进童画岛。懂得珍惜传统文化，我们就能把这份温暖继续传给未来！",
+        "en": "Under the starry evening lanterns, Ben carried his festival sketches home and planted a new story tree on Story Isle. By remembering living heritage, we keep its warmth growing for future generations.",
+        "pt": "Sob as lanternas da noite estrelada, o Ben levou os seus desenhos e plantou uma nova árvore na ilha. Recordar as tradições ajuda a mantê-las vivas para o futuro."
+      },
+      "overlay_text": {
+        "zh-TW": "新故事長成大樹！",
+        "zh-CN": "新故事长成大树！",
+        "en": "A new tree grows!",
+        "pt": "Nasce uma nova árvore!"
+      }
+    }
+  ]
+}

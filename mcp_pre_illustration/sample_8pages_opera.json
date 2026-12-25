@@ -1,0 +1,593 @@
+{
+  "story_id": "canton-opera-ben-and-mommy-bao",
+  "theme": "粵劇",
+  "age_band": "3-6",
+  "target_languages": [
+    "zh-TW",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "title": {
+    "zh-TW": "小包看大戲",
+    "zh-CN": "小包看大戏",
+    "en": "Ben Watches Cantonese Opera",
+    "pt": "Ben Vê Ópera Cantonesa"
+  },
+  "provider": "deepseek",
+  "source_mode": "deepseek:deepseek-chat",
+  "page_count": 8,
+  "comic_layout": {
+    "aspect_ratio": "0.65:1",
+    "width_to_height": 0.65,
+    "target_width": 832,
+    "target_height": 1280,
+    "api_fallback_ratio": "2:3",
+    "split_type": "vertical_two_panel_comic",
+    "upper_panel_ratio": 0.48,
+    "gutter_ratio": 0.04,
+    "lower_panel_ratio": 0.48,
+    "lower_safe_zone_ratio": 0.2,
+    "gutter_style": "clean crisp white horizontal comic gutter with rounded panel borders",
+    "text_overlay_strategy": "programmatic_safe_zone_overlay"
+  },
+  "image_style": {
+    "id": "citytales_cartoon_v1",
+    "tags": [
+      "childish",
+      "colourful",
+      "cartoon"
+    ],
+    "style_prompt": "Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), warm joyful lighting, cute expressive cartoon proportions, clean storybook background, NO text, NO letters, NO speech bubbles, NO empty speech bubbles, NO watermarks inside the image.",
+    "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons"
+  },
+  "character_sheet_prompt": "Character design turnaround reference sheet on a clean plain white background, Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), warm joyful lighting, cute expressive cartoon proportions, clean storybook background, NO text, NO letters, NO speech bubbles, NO empty speech bubbles, NO watermarks inside the image. Show both characters standing side by side at accurate height ratio (Mommy Bao is about twice as tall as Ben), including front view, three-quarter view, happy smiling expression, and curious excited expression. CHARACTER 1 — Adorable 5-year-old Hong Kong cartoon boy named Ben (小包), round chubby rosy cheeks, big sparkling dark-brown eyes, cheerful wide smile, neat short dark-brown hair with one playful little tuft on top; wearing a bright sunshine-yellow hooded vest with a tiny smiling white steamed-bun pin on the chest over a sky-blue and white striped T-shirt, coral-orange shorts, small mint-teal backpack, and bright red sneakers. CHARACTER 2 — Warm, loving Hong Kong cartoon mother in her early 30s named Mommy Bao (包媽媽), kind smiling eyes, gentle rosy cheeks, shoulder-length dark-brown hair tied in a soft low ponytail with a bright coral-red ribbon scrunchie; wearing a cheerful mint-green knitted cardigan over a cream rounded-collar blouse, warm mustard-yellow knee-length skirt, woven straw tote bag, and comfortable chestnut-brown flat shoes. Keep outfits, hair, colours, bun pin, coral ribbon scrunchie, and proportions 100% consistent across all poses.",
+  "characters": [
+    {
+      "id": "char_ben",
+      "name": {
+        "zh-TW": "小包",
+        "zh-CN": "小包",
+        "en": "Ben",
+        "pt": "Ben"
+      },
+      "role": "protagonist",
+      "visual_traits": "Adorable 5-year-old Hong Kong cartoon boy named Ben (小包), round chubby rosy cheeks, big sparkling dark-brown eyes, cheerful wide smile, neat short dark-brown hair with one playful little tuft on top; wearing a bright sunshine-yellow hooded vest with a tiny smiling white steamed-bun pin on the chest over a sky-blue and white striped T-shirt, coral-orange shorts, small mint-teal backpack, and bright red sneakers.",
+      "short_anchor": "Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers)"
+    },
+    {
+      "id": "char_mom",
+      "name": {
+        "zh-TW": "包媽媽",
+        "zh-CN": "包妈妈",
+        "en": "Mommy Bao",
+        "pt": "Mamã Bao"
+      },
+      "role": "mom",
+      "visual_traits": "Warm, loving Hong Kong cartoon mother in her early 30s named Mommy Bao (包媽媽), kind smiling eyes, gentle rosy cheeks, shoulder-length dark-brown hair tied in a soft low ponytail with a bright coral-red ribbon scrunchie; wearing a cheerful mint-green knitted cardigan over a cream rounded-collar blouse, warm mustard-yellow knee-length skirt, woven straw tote bag, and comfortable chestnut-brown flat shoes.",
+      "short_anchor": "Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats)"
+    }
+  ],
+  "element_references": [
+    {
+      "id": "elem_cantonese_opera_costume",
+      "name": "Cantonese Opera Costume and Headdress",
+      "visual_focus": "ornate embroidered Cantonese opera silk robes, flowing white water sleeves, and sparkling beaded headdress",
+      "page_numbers": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "search_queries": [
+        "en:Cantonese opera"
+      ],
+      "images": [
+        {
+          "title": "Cantonese opera",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg/960px-Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cantonese_opera",
+          "width": 640,
+          "height": 423,
+          "summary": "Cantonese opera is one of the major categories in Chinese opera, originating in southern China's Guangdong Province. It is popular in Guangdong, Guangxi, Hong Kong, Macau and among Chinese communities in Southeast Asia. Like...",
+          "source": "wikipedia_pageimages_en",
+          "local_path": "./generated\\opera_refs\\elem_cantonese_opera_costume.jpg"
+        },
+        {
+          "title": "Chinese opera costume",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Models_of_Chinese_opera_performers%2C_Maritime_Experiential_Museum_%26_Aquarium_-_20111006.jpg/960px-Models_of_Chinese_opera_performers%2C_Maritime_Experiential_Museum_%26_Aquarium_-_20111006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Chinese_opera_costume",
+          "width": 640,
+          "height": 474,
+          "summary": "Xifu (Chinese: 戏服; pinyin: xìfú), also known as Chinese opera costume in English, are the stage clothes and attire worn in Chinese opera, such as Kunqu, Cantonese opera, Beijing opera, Huangmei opera. Some of these costumes...",
+          "source": "wikipedia_pageimages_en"
+        }
+      ],
+      "selected_image": {
+        "title": "Cantonese opera",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg/960px-Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page_url": "https://en.wikipedia.org/wiki/Cantonese_opera",
+        "width": 640,
+        "height": 423,
+        "summary": "Cantonese opera is one of the major categories in Chinese opera, originating in southern China's Guangdong Province. It is popular in Guangdong, Guangxi, Hong Kong, Macau and among Chinese communities in Southeast Asia. Like...",
+        "source": "wikipedia_pageimages_en",
+        "local_path": "./generated\\opera_refs\\elem_cantonese_opera_costume.jpg"
+      },
+      "local_path": "./generated\\opera_refs\\elem_cantonese_opera_costume.jpg"
+    },
+    {
+      "id": "elem_bamboo_theatre",
+      "name": "Hong Kong Bamboo Theatre (戲棚)",
+      "visual_focus": "traditional colourful temporary bamboo festival opera theatre adorned with red lanterns and patterned awnings",
+      "page_numbers": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "search_queries": [
+        "en:Bamboo theatre"
+      ],
+      "images": [
+        {
+          "title": "Bamboo scaffolding",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bamboo_scaffolding_around_a_water_tower.jpg/960px-Bamboo_scaffolding_around_a_water_tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Bamboo_scaffolding",
+          "width": 640,
+          "height": 954,
+          "summary": "Bamboo scaffolding has been widely used in construction work for centuries. Many landmarks, notably the Great Wall of China, were built using scaffolding made from bamboo, and its use continues today in some parts of the...",
+          "source": "wikipedia_pageimages_en",
+          "local_path": "./generated\\opera_refs\\elem_bamboo_theatre.jpg"
+        },
+        {
+          "title": "Horse and Bamboo Theatre",
+          "image_url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Woodcarver.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "page_url": "https://en.wikipedia.org/wiki/Horse_and_Bamboo_Theatre",
+          "width": 500,
+          "height": 348,
+          "summary": "Horse and Bamboo Theatre, or Horse + Bamboo Theatre, is a British theatre company founded in 1978 by Bob Frith. The company was known for using distinctive masks and visual, puppet, physical and music-based forms rather than...",
+          "source": "wikipedia_pageimages_en"
+        }
+      ],
+      "selected_image": {
+        "title": "Bamboo scaffolding",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bamboo_scaffolding_around_a_water_tower.jpg/960px-Bamboo_scaffolding_around_a_water_tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page_url": "https://en.wikipedia.org/wiki/Bamboo_scaffolding",
+        "width": 640,
+        "height": 954,
+        "summary": "Bamboo scaffolding has been widely used in construction work for centuries. Many landmarks, notably the Great Wall of China, were built using scaffolding made from bamboo, and its use continues today in some parts of the...",
+        "source": "wikipedia_pageimages_en",
+        "local_path": "./generated\\opera_refs\\elem_bamboo_theatre.jpg"
+      },
+      "local_path": "./generated\\opera_refs\\elem_bamboo_theatre.jpg"
+    }
+  ],
+  "pages": [
+    {
+      "page_no": 1,
+      "source_scene_id": "s_01",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "daytime",
+      "upper_panel": {
+        "camera_shot": "wide establishing shot",
+        "action": "Ben and Mommy Bao stand side by side on a solid stone-paved street outside a colourful Hong Kong opera shed made of bamboo scaffolding and blank red-and-yellow awnings. Ben wears his sunshine-yellow hooded vest, sky-blue striped tee, coral-orange shorts, mint-teal backpack and red sneakers, and looks up at the shed with wide curious eyes. Mommy Bao, about one and a half times his height, wears her mint-green cardigan, mustard-yellow skirt and brown flats, carrying her woven straw tote, and smiles down at him. Bright red lanterns hang from the bamboo roof, and cheerful crowds of adults and children stand on the same pavement in the background under a clear daytime sky.",
+        "mood": "curious and festive"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot at the shed entrance",
+        "action": "At the open entrance of the opera shed, Ben and Mommy Bao stand on the same solid wooden threshold. Ben leans forward slightly and peeks inside with a curious smile, his small hands resting safely on the low wooden rail beside him. Mommy Bao stands right behind him with one hand gently on his shoulder, smiling warmly. Inside the shed, colourful paper lanterns and red curtains glow, and the silhouettes of seated audience members are visible on the wooden floor. The bamboo entrance frame and red lanterns hang above them.",
+        "mood": "eager and warm"
+      },
+      "overlay_text": {
+        "zh-TW": "戲棚好熱鬧！",
+        "zh-CN": "戏棚好热闹！",
+        "en": "The opera shed is lively!",
+        "pt": "O pavilhão está animado!"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "今天，小包和包媽媽來到戲棚。裡面傳來好熱鬧的鑼鼓聲，小包好奇地探頭看。",
+        "zh-CN": "今天，小包和包妈妈来到戏棚。里面传来好热闹的锣鼓声，小包好奇地探头看。",
+        "en": "Today Ben and Mommy Bao visit the opera shed. Lively gongs and drums ring out, and Ben peeks in with curiosity.",
+        "pt": "Hoje, o Ben e a Mamã Bao visitam o pavilhão de ópera. Soam gongos e tambores animados, e o Ben espreita com curiosidade."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (daytime): bright cheerful sunny daytime sky with soft fluffy clouds, even warm daylight; BOTH upper and lower panels share the exact same daytime lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide establishing shot — Ben and Mommy Bao stand side by side on a solid stone-paved street outside a colourful Hong Kong opera shed made of bamboo scaffolding and blank red-and-yellow awnings. Ben wears his sunshine-yellow hooded vest, sky-blue striped tee, coral-orange shorts, mint-teal backpack and red sneakers, and looks up at the shed with wide curious eyes. Mommy Bao, about one and a half times his height, wears her mint-green cardigan, mustard-yellow skirt and brown flats, carrying her woven straw tote, and smiles down at him. Bright red lanterns hang from the bamboo roof, and cheerful crowds of adults and children stand on the same pavement in the background under a clear daytime sky. (mood: curious and festive). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot at the shed entrance — At the open entrance of the opera shed, Ben and Mommy Bao stand on the same solid wooden threshold. Ben leans forward slightly and peeks inside with a curious smile, his small hands resting safely on the low wooden rail beside him. Mommy Bao stands right behind him with one hand gently on his shoulder, smiling warmly. Inside the shed, colourful paper lanterns and red curtains glow, and the silhouettes of seated audience members are visible on the wooden floor. The bamboo entrance frame and red lanterns hang above them. (mood: eager and warm); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic ornate embroidered Cantonese opera silk robes, flowing white water sleeves, and sparkling beaded headdress; traditional colourful temporary bamboo festival opera theatre adorned with red lanterns and patterned awnings, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_cantonese_opera_costume",
+        "elem_bamboo_theatre"
+      ],
+      "element_references": [
+        {
+          "id": "elem_cantonese_opera_costume",
+          "name": "Cantonese Opera Costume and Headdress",
+          "visual_focus": "ornate embroidered Cantonese opera silk robes, flowing white water sleeves, and sparkling beaded headdress",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg/960px-Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cantonese_opera",
+          "local_path": "./generated\\opera_refs\\elem_cantonese_opera_costume.jpg"
+        },
+        {
+          "id": "elem_bamboo_theatre",
+          "name": "Hong Kong Bamboo Theatre (戲棚)",
+          "visual_focus": "traditional colourful temporary bamboo festival opera theatre adorned with red lanterns and patterned awnings",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bamboo_scaffolding_around_a_water_tower.jpg/960px-Bamboo_scaffolding_around_a_water_tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Bamboo_scaffolding",
+          "local_path": "./generated\\opera_refs\\elem_bamboo_theatre.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "source_scene_id": "s_02",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "daytime",
+      "upper_panel": {
+        "camera_shot": "wide shot of the opera stage",
+        "action": "Inside the opera shed, a Cantonese opera performer stands centre stage on a solid wooden stage floor, wearing a colourful embroidered costume with long flowing sleeves and an ornate headdress. The performer's full body is visible, arms extended gracefully as the long sleeves sweep through the air. Warm stage lights shine down, and deep red curtains frame the stage. In the front row below, Ben and Mommy Bao sit safely on wooden seats, both looking up at the stage with happy faces.",
+        "mood": "magical and bright"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot from the front row",
+        "action": "Ben and Mommy Bao sit side by side on the same wooden bench in the front row. Ben leans forward with sparkling eyes and a big open smile, his hands clasped together in delight. Mommy Bao sits beside him, smiling and watching the stage with him. Behind them, the colourful stage with red curtains and warm lights is visible, and the performer's flowing sleeves can be seen at the edge of the stage.",
+        "mood": "delighted and enchanted"
+      },
+      "overlay_text": {
+        "zh-TW": "閃亮戲服真好看！",
+        "zh-CN": "闪亮戏服真好看！",
+        "en": "Shiny opera costumes!",
+        "pt": "Fatos brilhantes de ópera!"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "台上，演員穿著閃亮的戲服，甩著長長的水袖，唱得真好聽。小包看得眼睛亮晶晶。",
+        "zh-CN": "台上，演员穿着闪亮的戏服，甩着长长的水袖，唱得真好听。小包看得眼睛亮晶晶。",
+        "en": "On stage, a performer wears a shiny costume and waves long flowing sleeves, singing beautifully. Ben watches with sparkling eyes.",
+        "pt": "No palco, uma artista usa um fato brilhante e agita longas mangas fluidas, cantando lindamente. O Ben observa com olhos brilhantes."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (daytime): bright cheerful sunny daytime sky with soft fluffy clouds, even warm daylight; BOTH upper and lower panels share the exact same daytime lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide shot of the opera stage — Inside the opera shed, a Cantonese opera performer stands centre stage on a solid wooden stage floor, wearing a colourful embroidered costume with long flowing sleeves and an ornate headdress. The performer's full body is visible, arms extended gracefully as the long sleeves sweep through the air. Warm stage lights shine down, and deep red curtains frame the stage. In the front row below, Ben and Mommy Bao sit safely on wooden seats, both looking up at the stage with happy faces. (mood: magical and bright). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot from the front row — Ben and Mommy Bao sit side by side on the same wooden bench in the front row. Ben leans forward with sparkling eyes and a big open smile, his hands clasped together in delight. Mommy Bao sits beside him, smiling and watching the stage with him. Behind them, the colourful stage with red curtains and warm lights is visible, and the performer's flowing sleeves can be seen at the edge of the stage. (mood: delighted and enchanted); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic ornate embroidered Cantonese opera silk robes, flowing white water sleeves, and sparkling beaded headdress; traditional colourful temporary bamboo festival opera theatre adorned with red lanterns and patterned awnings, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_cantonese_opera_costume",
+        "elem_bamboo_theatre"
+      ],
+      "element_references": [
+        {
+          "id": "elem_cantonese_opera_costume",
+          "name": "Cantonese Opera Costume and Headdress",
+          "visual_focus": "ornate embroidered Cantonese opera silk robes, flowing white water sleeves, and sparkling beaded headdress",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg/960px-Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cantonese_opera",
+          "local_path": "./generated\\opera_refs\\elem_cantonese_opera_costume.jpg"
+        },
+        {
+          "id": "elem_bamboo_theatre",
+          "name": "Hong Kong Bamboo Theatre (戲棚)",
+          "visual_focus": "traditional colourful temporary bamboo festival opera theatre adorned with red lanterns and patterned awnings",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bamboo_scaffolding_around_a_water_tower.jpg/960px-Bamboo_scaffolding_around_a_water_tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Bamboo_scaffolding",
+          "local_path": "./generated\\opera_refs\\elem_bamboo_theatre.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "source_scene_id": "s_03",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "daytime",
+      "upper_panel": {
+        "camera_shot": "wide shot of the orchestra pit",
+        "action": "Beside the stage, a group of musicians sit on a solid wooden platform in the orchestra pit. Each musician's full upper body is visible behind their instruments: one holds a round drum resting on a stand, another holds a brass gong hanging from a frame, and another holds a two-stringed fiddle resting on their lap. Ben and Mommy Bao sit safely on wooden seats beside the pit, watching the musicians. Colourful lanterns hang from the ceiling above them.",
+        "mood": "lively and musical"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot beside the pit",
+        "action": "Ben and Mommy Bao sit together on the same wooden bench beside the orchestra pit. Ben rests his cheeks in his hands with a big happy smile, listening closely. Mommy Bao sits beside him, smiling and gently nodding along to the music. Behind them, the musicians' full upper bodies are visible on the platform, one tapping the round drum and another drawing the bow across the two-stringed fiddle. Colourful lanterns glow above.",
+        "mood": "joyful and attentive"
+      },
+      "overlay_text": {
+        "zh-TW": "樂器叮叮咚咚！",
+        "zh-CN": "乐器叮叮咚咚！",
+        "en": "Instruments go tink-tink!",
+        "pt": "Instrumentos a tilintar!"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "樂師們敲鑼打鼓，還拉著二胡。叮叮咚咚的聲音，好像會跳舞一樣。",
+        "zh-CN": "乐师们敲锣打鼓，还拉着二胡。叮叮咚咚的声音，好像会跳舞一样。",
+        "en": "Musicians play gongs, drums and a two-stringed fiddle. The tinkling sounds seem to dance in the air.",
+        "pt": "Os músicos tocam gongos, tambores e uma rabeca de duas cordas. Os sons tilintantes parecem dançar no ar."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (daytime): bright cheerful sunny daytime sky with soft fluffy clouds, even warm daylight; BOTH upper and lower panels share the exact same daytime lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide shot of the orchestra pit — Beside the stage, a group of musicians sit on a solid wooden platform in the orchestra pit. Each musician's full upper body is visible behind their instruments: one holds a round drum resting on a stand, another holds a brass gong hanging from a frame, and another holds a two-stringed fiddle resting on their lap. Ben and Mommy Bao sit safely on wooden seats beside the pit, watching the musicians. Colourful lanterns hang from the ceiling above them. (mood: lively and musical). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot beside the pit — Ben and Mommy Bao sit together on the same wooden bench beside the orchestra pit. Ben rests his cheeks in his hands with a big happy smile, listening closely. Mommy Bao sits beside him, smiling and gently nodding along to the music. Behind them, the musicians' full upper bodies are visible on the platform, one tapping the round drum and another drawing the bow across the two-stringed fiddle. Colourful lanterns glow above. (mood: joyful and attentive); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic traditional colourful temporary bamboo festival opera theatre adorned with red lanterns and patterned awnings, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_bamboo_theatre"
+      ],
+      "element_references": [
+        {
+          "id": "elem_bamboo_theatre",
+          "name": "Hong Kong Bamboo Theatre (戲棚)",
+          "visual_focus": "traditional colourful temporary bamboo festival opera theatre adorned with red lanterns and patterned awnings",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bamboo_scaffolding_around_a_water_tower.jpg/960px-Bamboo_scaffolding_around_a_water_tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Bamboo_scaffolding",
+          "local_path": "./generated\\opera_refs\\elem_bamboo_theatre.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 4,
+      "source_scene_id": "s_04",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "daytime",
+      "upper_panel": {
+        "camera_shot": "wide shot of the backstage viewing area",
+        "action": "Ben and Mommy Bao stand together on a clean wooden floor in a bright, safe backstage viewing area. On the left, a rack of colourful embroidered opera costumes and ornate headdresses hangs from a sturdy wooden stand. On the right, a table holds traditional instruments including a small gong, a round drum and a two-stringed fiddle, all resting solidly on the tabletop. Ben stands between the two displays, looking from one to the other with an excited smile. Mommy Bao stands beside him, smiling warmly.",
+        "mood": "excited and curious"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot",
+        "action": "Ben and Mommy Bao stand on the same wooden floor. Ben points toward the costume rack with one hand while looking up at Mommy Bao with a happy, thoughtful smile. Mommy Bao kneels down to his eye level, smiling and nodding gently, one hand resting on her knee. Behind them, the costume rack with embroidered robes and the instrument table are both clearly visible, with all items resting on their stands and tabletop.",
+        "mood": "happy and thoughtful"
+      },
+      "overlay_text": {
+        "zh-TW": "先看什麼呢？",
+        "zh-CN": "先看什么呢？",
+        "en": "What shall we see first?",
+        "pt": "O que vemos primeiro?"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "包媽媽說：「小包，你想先看什麼呢？」小包想一想，笑得好開心。",
+        "zh-CN": "包妈妈说：「小包，你想先看什么呢？」小包想一想，笑得好开心。",
+        "en": "Mommy Bao says, “Ben, what would you like to see first?” Ben thinks and smiles happily.",
+        "pt": "A Mamã Bao diz: “Ben, o que gostarias de ver primeiro?” O Ben pensa e sorri feliz."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (daytime): bright cheerful sunny daytime sky with soft fluffy clouds, even warm daylight; BOTH upper and lower panels share the exact same daytime lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide shot of the backstage viewing area — Ben and Mommy Bao stand together on a clean wooden floor in a bright, safe backstage viewing area. On the left, a rack of colourful embroidered opera costumes and ornate headdresses hangs from a sturdy wooden stand. On the right, a table holds traditional instruments including a small gong, a round drum and a two-stringed fiddle, all resting solidly on the tabletop. Ben stands between the two displays, looking from one to the other with an excited smile. Mommy Bao stands beside him, smiling warmly. (mood: excited and curious). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot — Ben and Mommy Bao stand on the same wooden floor. Ben points toward the costume rack with one hand while looking up at Mommy Bao with a happy, thoughtful smile. Mommy Bao kneels down to his eye level, smiling and nodding gently, one hand resting on her knee. Behind them, the costume rack with embroidered robes and the instrument table are both clearly visible, with all items resting on their stands and tabletop. (mood: happy and thoughtful); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic ornate embroidered Cantonese opera silk robes, flowing white water sleeves, and sparkling beaded headdress; traditional colourful temporary bamboo festival opera theatre adorned with red lanterns and patterned awnings, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_cantonese_opera_costume",
+        "elem_bamboo_theatre"
+      ],
+      "element_references": [
+        {
+          "id": "elem_cantonese_opera_costume",
+          "name": "Cantonese Opera Costume and Headdress",
+          "visual_focus": "ornate embroidered Cantonese opera silk robes, flowing white water sleeves, and sparkling beaded headdress",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg/960px-Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cantonese_opera",
+          "local_path": "./generated\\opera_refs\\elem_cantonese_opera_costume.jpg"
+        },
+        {
+          "id": "elem_bamboo_theatre",
+          "name": "Hong Kong Bamboo Theatre (戲棚)",
+          "visual_focus": "traditional colourful temporary bamboo festival opera theatre adorned with red lanterns and patterned awnings",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bamboo_scaffolding_around_a_water_tower.jpg/960px-Bamboo_scaffolding_around_a_water_tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Bamboo_scaffolding",
+          "local_path": "./generated\\opera_refs\\elem_bamboo_theatre.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 5,
+      "source_scene_id": "s_05",
+      "branch_id": "A",
+      "speaker": "narrator",
+      "time_of_day": "daytime",
+      "upper_panel": {
+        "camera_shot": "medium wide shot at the costume rack",
+        "action": "Ben and Mommy Bao stand on the solid wooden floor in front of a tall rack of colourful Cantonese opera costumes. The rack holds embroidered robes with floral patterns, long flowing sleeves and ornate headdresses hanging from hooks. A friendly staff member stands fully visible behind the rack, showing head, shoulders, torso and both arms, gently holding a small shiny headpiece up for Ben to see. Ben looks up with wonder and a wide smile. Mommy Bao stands beside him, smiling.",
+        "mood": "wondrous and bright"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot",
+        "action": "Ben and Mommy Bao stand together on the same wooden floor. Ben reaches out carefully to touch the edge of a long embroidered sleeve hanging from the rack, his face full of delight. Mommy Bao stands right beside him, smiling and watching him with one hand gently on his backpack strap. The friendly staff member stands fully visible behind the rack, holding the small headpiece safely in both hands. Colourful costumes and headdresses fill the rack behind them.",
+        "mood": "delighted and gentle"
+      },
+      "overlay_text": {
+        "zh-TW": "戲服真漂亮！",
+        "zh-CN": "戏服真漂亮！",
+        "en": "Beautiful costumes!",
+        "pt": "Fatos tão bonitos!"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "小包選了戲服。嘩！有繡花、有長袖，還有亮亮的頭飾。每一件都好漂亮。",
+        "zh-CN": "小包选了戏服。哗！有绣花、有长袖，还有亮亮的头饰。每一件都好漂亮。",
+        "en": "Ben chooses the costumes. Wow! There are embroidered flowers, long sleeves and shiny headdresses. Each one is beautiful.",
+        "pt": "O Ben escolhe os fatos. Uau! Há flores bordadas, mangas compridas e adornos brilhantes. Cada um é lindo."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (daytime): bright cheerful sunny daytime sky with soft fluffy clouds, even warm daylight; BOTH upper and lower panels share the exact same daytime lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): medium wide shot at the costume rack — Ben and Mommy Bao stand on the solid wooden floor in front of a tall rack of colourful Cantonese opera costumes. The rack holds embroidered robes with floral patterns, long flowing sleeves and ornate headdresses hanging from hooks. A friendly staff member stands fully visible behind the rack, showing head, shoulders, torso and both arms, gently holding a small shiny headpiece up for Ben to see. Ben looks up with wonder and a wide smile. Mommy Bao stands beside him, smiling. (mood: wondrous and bright). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot — Ben and Mommy Bao stand together on the same wooden floor. Ben reaches out carefully to touch the edge of a long embroidered sleeve hanging from the rack, his face full of delight. Mommy Bao stands right beside him, smiling and watching him with one hand gently on his backpack strap. The friendly staff member stands fully visible behind the rack, holding the small headpiece safely in both hands. Colourful costumes and headdresses fill the rack behind them. (mood: delighted and gentle); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic ornate embroidered Cantonese opera silk robes, flowing white water sleeves, and sparkling beaded headdress, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_cantonese_opera_costume"
+      ],
+      "element_references": [
+        {
+          "id": "elem_cantonese_opera_costume",
+          "name": "Cantonese Opera Costume and Headdress",
+          "visual_focus": "ornate embroidered Cantonese opera silk robes, flowing white water sleeves, and sparkling beaded headdress",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg/960px-Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cantonese_opera",
+          "local_path": "./generated\\opera_refs\\elem_cantonese_opera_costume.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 6,
+      "source_scene_id": "s_06",
+      "branch_id": "B",
+      "speaker": "narrator",
+      "time_of_day": "daytime",
+      "upper_panel": {
+        "camera_shot": "medium wide shot beside the orchestra area",
+        "action": "Ben and Mommy Bao sit safely on wooden seats beside the orchestra area. A friendly musician sits fully visible on a wooden stool behind a low table, showing head, shoulders, torso and both arms. The musician gently holds a small gong in one hand and a drumstick in the other, with a round drum resting solidly on the table. Ben watches closely with a big smile. Mommy Bao sits beside him, smiling. Colourful lanterns and red curtains hang in the background.",
+        "mood": "curious and cheerful"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot",
+        "action": "Ben and Mommy Bao sit together on the same wooden bench. Ben claps his hands happily with a big open smile, his eyes bright. Mommy Bao sits beside him, smiling and clapping gently along. Behind them, the friendly musician sits fully visible on the stool, one hand resting on the small gong on the table and the other holding the drumstick above the round drum, which rests solidly on the tabletop. Colourful lanterns and red curtains glow in the background.",
+        "mood": "joyful and playful"
+      },
+      "overlay_text": {
+        "zh-TW": "小包拍拍手！",
+        "zh-CN": "小包拍拍手！",
+        "en": "Ben claps along!",
+        "pt": "O Ben bate palmas!"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "小包選了樂器。樂師輕輕敲一下小鑼，又敲一下鼓。小包跟著拍拍手，好開心。",
+        "zh-CN": "小包选了乐器。乐师轻轻敲一下小锣，又敲一下鼓。小包跟着拍拍手，好开心。",
+        "en": "Ben chooses the instruments. A musician gently taps a small gong and a drum. Ben claps along, very happy.",
+        "pt": "O Ben escolhe os instrumentos. Um músico bate suavemente num pequeno gongo e num tambor. O Ben bate palmas, muito feliz."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (daytime): bright cheerful sunny daytime sky with soft fluffy clouds, even warm daylight; BOTH upper and lower panels share the exact same daytime lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): medium wide shot beside the orchestra area — Ben and Mommy Bao sit safely on wooden seats beside the orchestra area. A friendly musician sits fully visible on a wooden stool behind a low table, showing head, shoulders, torso and both arms. The musician gently holds a small gong in one hand and a drumstick in the other, with a round drum resting solidly on the table. Ben watches closely with a big smile. Mommy Bao sits beside him, smiling. Colourful lanterns and red curtains hang in the background. (mood: curious and cheerful). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot — Ben and Mommy Bao sit together on the same wooden bench. Ben claps his hands happily with a big open smile, his eyes bright. Mommy Bao sits beside him, smiling and clapping gently along. Behind them, the friendly musician sits fully visible on the stool, one hand resting on the small gong on the table and the other holding the drumstick above the round drum, which rests solidly on the tabletop. Colourful lanterns and red curtains glow in the background. (mood: joyful and playful); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [],
+      "element_references": []
+    },
+    {
+      "page_no": 7,
+      "source_scene_id": "s_07",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "sunset",
+      "upper_panel": {
+        "camera_shot": "wide shot outside the opera shed at sunset",
+        "action": "Ben and Mommy Bao stand together on the solid stone-paved street outside the opera shed, waving goodbye. Ben holds a small paper opera mask craft in one hand, resting safely against his chest, and waves with the other. Mommy Bao stands beside him, waving with one hand and holding her woven straw tote in the other. Warm golden sunset light fills the sky, and the red lanterns on the bamboo shed glow softly. The shed's blank awnings and bamboo frame are visible behind them.",
+        "mood": "warm and grateful"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot on the street",
+        "action": "Ben and Mommy Bao walk together on the same stone-paved street under a warm sunset sky. Ben looks up at Mommy Bao with a big happy smile, still holding his small paper opera mask craft. Mommy Bao smiles down at him and holds his little hand gently. The glowing red lanterns of the opera shed are visible behind them, and the sunset sky glows orange and pink.",
+        "mood": "happy and loving"
+      },
+      "overlay_text": {
+        "zh-TW": "粵劇真好聽！",
+        "zh-CN": "粤剧真好听！",
+        "en": "Cantonese opera is lovely!",
+        "pt": "A ópera é tão bonita!"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "回家的路上，小包說：「粵劇真好聽又好看！」包媽媽笑著點頭，牽著他的小手。",
+        "zh-CN": "回家的路上，小包说：「粤剧真好听又好看！」包妈妈笑着点头，牵着他的小手。",
+        "en": "On the way home, Ben says, “Cantonese opera is so lovely to hear and see!” Mommy Bao smiles and holds his little hand.",
+        "pt": "No caminho para casa, o Ben diz: “A ópera cantonesa é tão bonita de ouvir e ver!” A Mamã Bao sorri e segura-lhe a mãozinha."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (sunset): warm orange-gold sunset sky with glowing peach-pink clouds and long golden highlights (NO blue midday sky and NO pitch-black midnight sky); BOTH upper and lower panels share the exact same golden-orange sunset lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide shot outside the opera shed at sunset — Ben and Mommy Bao stand together on the solid stone-paved street outside the opera shed, waving goodbye. Ben holds a small paper opera mask craft in one hand, resting safely against his chest, and waves with the other. Mommy Bao stands beside him, waving with one hand and holding her woven straw tote in the other. Warm golden sunset light fills the sky, and the red lanterns on the bamboo shed glow softly. The shed's blank awnings and bamboo frame are visible behind them. (mood: warm and grateful). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot on the street — Ben and Mommy Bao walk together on the same stone-paved street under a warm sunset sky. Ben looks up at Mommy Bao with a big happy smile, still holding his small paper opera mask craft. Mommy Bao smiles down at him and holds his little hand gently. The glowing red lanterns of the opera shed are visible behind them, and the sunset sky glows orange and pink. (mood: happy and loving); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic ornate embroidered Cantonese opera silk robes, flowing white water sleeves, and sparkling beaded headdress; traditional colourful temporary bamboo festival opera theatre adorned with red lanterns and patterned awnings, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_cantonese_opera_costume",
+        "elem_bamboo_theatre"
+      ],
+      "element_references": [
+        {
+          "id": "elem_cantonese_opera_costume",
+          "name": "Cantonese Opera Costume and Headdress",
+          "visual_focus": "ornate embroidered Cantonese opera silk robes, flowing white water sleeves, and sparkling beaded headdress",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg/960px-Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cantonese_opera",
+          "local_path": "./generated\\opera_refs\\elem_cantonese_opera_costume.jpg"
+        },
+        {
+          "id": "elem_bamboo_theatre",
+          "name": "Hong Kong Bamboo Theatre (戲棚)",
+          "visual_focus": "traditional colourful temporary bamboo festival opera theatre adorned with red lanterns and patterned awnings",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bamboo_scaffolding_around_a_water_tower.jpg/960px-Bamboo_scaffolding_around_a_water_tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Bamboo_scaffolding",
+          "local_path": "./generated\\opera_refs\\elem_bamboo_theatre.jpg"
+        }
+      ]
+    },
+    {
+      "page_no": 8,
+      "source_scene_id": "s_07",
+      "branch_id": null,
+      "speaker": "narrator",
+      "time_of_day": "evening_night",
+      "upper_panel": {
+        "camera_shot": "wide shot on the street at night",
+        "action": "Ben and Mommy Bao walk hand in hand along the solid stone-paved street under a deep blue evening sky with twinkling stars. Ben holds his small paper opera mask craft safely against his chest and smiles up at Mommy Bao. Mommy Bao smiles back, carrying her woven straw tote. Behind them, the opera shed's red lanterns glow warmly in the distance, and the street lamps cast soft golden light on the pavement.",
+        "mood": "peaceful and cozy"
+      },
+      "lower_panel": {
+        "camera_shot": "medium two-shot at home doorway",
+        "action": "At the open doorway of their home, Ben and Mommy Bao stand together on the solid doorstep under a starry evening sky. Ben holds up his small paper opera mask craft with both hands, showing it proudly with a big smile. Mommy Bao stands beside him, smiling warmly with one hand gently on his shoulder. A warm yellow light glows from inside the home behind them, and a small red lantern hangs beside the door.",
+        "mood": "proud and happy"
+      },
+      "overlay_text": {
+        "zh-TW": "粵劇真好聽！",
+        "zh-CN": "粤剧真好听！",
+        "en": "Cantonese opera is lovely!",
+        "pt": "A ópera é tão bonita!"
+      },
+      "overlay_render_style": "caption_card",
+      "narration_snippet": {
+        "zh-TW": "回家的路上，小包說：「粵劇真好聽又好看！」包媽媽笑著點頭，牽著他的小手。",
+        "zh-CN": "回家的路上，小包说：「粤剧真好听又好看！」包妈妈笑着点头，牵着他的小手。",
+        "en": "On the way home, Ben says, “Cantonese opera is so lovely to hear and see!” Mommy Bao smiles and holds his little hand.",
+        "pt": "No caminho para casa, o Ben diz: “A ópera cantonesa é tão bonita de ouvir e ver!” A Mamã Bao sorri e segura-lhe a mãozinha."
+      },
+      "image_prompt": "Vertical portrait 0.65:1 aspect ratio (832x1280), 2-panel vertical split comic page divided horizontally into an UPPER PANEL (top 48%) and a LOWER PANEL (bottom 48%) separated by a clean crisp white horizontal comic gutter (4%) with rounded panel borders. Childish, colourful 2D cartoon picture-book illustration, playful rounded hand-drawn ink outlines, vibrant candy-bright cheerful colours (sunshine yellow, sky blue, coral pink, mint green), cute expressive cartoon proportions, NO text, NO letters, NO numbers, NO speech bubbles, NO empty speech bubbles, NO panel numbers, NO watermarks anywhere inside the image, NO shop signboards, NO restaurant signs, NO wall menus, NO posters, NO plaques, NO banners with writing, NO logos, NO faux-Chinese gibberish or random symbols — keep every storefront awning, signboard, wall, menu frame, cup, and banner 100% blank or picture-icon only. Consistent characters: Ben (5yo HK cartoon boy, short dark-brown hair with little top tuft, rosy cheeks, sunshine-yellow hooded vest with tiny white bun pin, sky-blue striped tee, coral-orange shorts, mint-teal backpack, red sneakers) AND Mommy Bao (warm 30s HK cartoon mom, low dark-brown ponytail with coral-red ribbon scrunchie, mint-green cardigan over cream blouse, mustard-yellow skirt, woven straw tote, brown flats). CAST COUNT PER PANEL: Show ONLY ONE solo boy (Ben) and ONE solo mother (Mommy Bao) per panel (never duplicate Ben or Mommy Bao, no lookalikes). If a supporting shopkeeper, tea master, or artisan holds or pours any item, draw that person's FULL visible upper body (head, shoulders, torso, and attached arms) — NEVER crop out their body. CHARACTER SCALE & GROUNDING: Keep natural, realistic cartoon human scale relative to bridges, railings, buildings, boats, and vehicles. Mommy Bao is a normal adult (~1.6x Ben's height; 5-year-old Ben's head reaches Mommy Bao's chest/waist). In wide and medium shots, BOTH Ben and Mommy Bao stand side-by-side on the SAME solid ground plane (walkway, bridge deck, pavement, floor, or seated inside a boat/tram) — NEVER giant, NEVER floating over water, NEVER clipped through bridge planks or railings. PHYSICAL GROUNDING & ATTACHED ANATOMY: ZERO floating or levitating objects, utensils, tea strainers, teapots, cups, food, or props in mid-air — every object MUST rest solidly on a table, counter, tray, or floor, hang from a visible string/hook, or be held directly by a clearly visible person's attached hand. ZERO disembodied hands, floating hands, severed forearms, or arms poking in from the frame edge without a visible body — every hand and arm MUST connect naturally to a visible character's shoulders, torso, and head inside the panel. NO thought bubbles or detached floating icons. TIME OF DAY & LIGHTING (evening_night): deep indigo-purple twilight starry night sky lit warmly by glowing golden lanterns and house windows (NO bright sunrise, NO bright orange sunset, NO daytime blue sky); BOTH upper and lower panels share the exact same starry evening lighting. UPPER PANEL (top half — solo pair: 1 Ben + 1 Mommy Bao only): wide shot on the street at night — Ben and Mommy Bao walk hand in hand along the solid stone-paved street under a deep blue evening sky with twinkling stars. Ben holds his small paper opera mask craft safely against his chest and smiles up at Mommy Bao. Mommy Bao smiles back, carrying her woven straw tote. Behind them, the opera shed's red lanterns glow warmly in the distance, and the street lamps cast soft golden light on the pavement. (mood: peaceful and cozy). LOWER PANEL (bottom half — solo pair: at most 1 Ben + 1 Mommy Bao): medium two-shot at home doorway — At the open doorway of their home, Ben and Mommy Bao stand together on the solid doorstep under a starry evening sky. Ben holds up his small paper opera mask craft with both hands, showing it proudly with a big smile. Mommy Bao stands beside him, smiling warmly with one hand gently on his shoulder. A warm yellow light glows from inside the home behind them, and a small red lantern hangs beside the door. (mood: proud and happy); keep the bottom 20% of the lower panel uncluttered (soft ground, water, or pastel margin) for programmatic multilingual text overlay. Keep Ben and Mommy Bao matching the master character reference sheet in faces, hairstyles, outfits, bun pin, coral ribbon scrunchie, and colours across both panels. Cultural visual accuracy cue: depict authentic ornate embroidered Cantonese opera silk robes, flowing white water sleeves, and sparkling beaded headdress, re-drawn in the same childish colourful 2D cartoon picture-book style.",
+      "negative_prompt": "photorealistic, 3D CGI render, dark gloomy lighting, realistic adult proportions, anime shading, text, letters, captions, speech bubbles, empty speech bubble, blank speech bubble, watermark, logo, extra limbs, distorted faces, duplicate character, two boys, two Bens, two mothers, two moms, twins, clones, multiple poses of the same character, disembodied hand, floating hand, severed hand, hand without body, detached arm, cropped arm entering frame, floating objects, levitating objects, floating utensils, floating strainer, floating cup, floating food, mid-air props, thought bubbles, detached floating icons, panel numbers, comic captions, sound effect words, single unsplit panel, messy overlapping borders, turnaround sheet layout, repeated character in same panel, giant oversized character, inconsistent character height, mismatched scale with buildings or bridge, floating over water, body clipped through bridge or railing, morning or midday sky in an evening or sunset scene, mismatched time of day between upper and lower panels, shop signboards, restaurant signs, neon signs, menu boards, wall posters, plaques, calligraphy, hanzi, kanji, gibberish Chinese characters, written signage, logos, brand names, disembodied hand, floating hand, severed forearm, hand without body, detached arm entering frame, floating objects, levitating utensils, floating tea strainer, floating cup, floating food, mid-air props, unheld pouring utensil, thought bubbles, detached floating icons",
+      "element_reference_ids": [
+        "elem_cantonese_opera_costume"
+      ],
+      "element_references": [
+        {
+          "id": "elem_cantonese_opera_costume",
+          "name": "Cantonese Opera Costume and Headdress",
+          "visual_focus": "ornate embroidered Cantonese opera silk robes, flowing white water sleeves, and sparkling beaded headdress",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg/960px-Vancouver_Cantonese_Opera_Extravaganza_22May2005_-_11_crop.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "page_url": "https://en.wikipedia.org/wiki/Cantonese_opera",
+          "local_path": "./generated\\opera_refs\\elem_cantonese_opera_costume.jpg"
+        }
+      ]
+    }
+  ],
+  "element_image_search": {
+    "provider": "live_image_search",
+    "search_used": true,
+    "download_dir": "./generated\\opera_refs",
+    "fetched_at": "2026-12-24T05:31:16Z",
+    "warnings": []
+  },
+  "validation": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "safety_flags": [],
+    "stage2_compliance": {
+      "stage": 2,
+      "name": "pre_illustration_safety",
+      "passed": true,
+      "flags": [],
+      "rules_checked": [
+        "unsafe_climbing",
+        "fire_hazard",
+        "sharp_weapon",
+        "scary_content"
+      ]
+    },
+    "stats": {
+      "page_count": 8,
+      "expected_pages": 8,
+      "prompts_complete": "8/8",
+      "aspect_ratio": "0.65:1",
+      "target_dimensions": "832x1280",
+      "split_type": "vertical_two_panel_comic",
+      "safety_flags_count": 0,
+      "time_progression_valid": true,
+      "has_character_sheet_prompt": true,
+      "element_references_count": 2,
+      "pages_with_element_refs": 7
+    }
+  }
+}

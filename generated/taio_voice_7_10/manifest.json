@@ -1,0 +1,732 @@
+{
+  "story_id": "taio-7-10",
+  "theme": "大澳棚屋",
+  "provider": "openrouter",
+  "model": "qwen/qwen-audio-3.1-tts-flash",
+  "languages": [
+    "yue",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "text_source": "full_text",
+  "pages_synthesized": 8,
+  "pages": [
+    {
+      "page_no": 1,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\taio_voice_7_10\\yue\\page_01.mp3",
+          "text": "星期六上午，小包和包媽媽搭小船駛進大澳的水道。兩旁整齊排列著由木柱架高的鐵皮屋和木屋，這就是大澳最出名的傳統建築——棚屋。",
+          "duration_seconds": 13.9,
+          "bytes": 278011,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 278011,
+            "tts_input": "星期六上午，小包和包麻媽搭小船洗進大澳的水道。兩旁整齊排列著由木柱架高的鐵皮屋和木屋，這就是大澳最出名的傳統建築——棚屋。",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "駛",
+                "to": "洗",
+                "source": "lexicon"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice_7_10\\zh-CN\\page_01.mp3",
+          "text": "星期六上午，小包和包妈妈搭小船驶进大澳的水道。两旁整齐排列着由木柱架高的铁皮屋和木屋，这就是大澳最出名的传统建筑——棚屋。",
+          "duration_seconds": 14.93,
+          "bytes": 298651,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 298651,
+            "tts_input": "星期六上午，小包和包妈妈搭小船驶进大澳的水道。两旁整齐排列着由木柱架高的铁皮屋和木屋，这就是大澳最出名的传统建筑——棚屋。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice_7_10\\en\\page_01.mp3",
+          "text": "On Saturday morning, Ben and Mommy Bao rode a small boat into Tai O's waterway. On both banks stood rows of timber-and-tin homes lifted high on wooden posts—Tai O's famous stilt houses.",
+          "duration_seconds": 17.02,
+          "bytes": 340411,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 340411,
+            "tts_input": "On Saturday morning, Ben and Mommy Bao rode a small boat into Tai O's waterway. On both banks stood rows of timber-and-tin homes lifted high on wooden posts—Tai O's famous stilt houses.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice_7_10\\pt\\page_01.mp3",
+          "text": "Numa manhã de sábado, o Ben e a Mamã Bao entraram de barco pelo canal de Tai O. Nas duas margens viam-se casas de madeira e metal erguidas sobre postes: as famosas casas de palafita.",
+          "duration_seconds": 17.18,
+          "bytes": 343771,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 343771,
+            "tts_input": "Numa manhã de sábado, o Ben e a Mamã Bao entraram de barco pelo canal de Tai O. Nas duas margens viam-se casas de madeira e metal erguidas sobre postes: as famosas casas de palafita.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 2,
+      "speaker": "narrator",
+      "audio": {
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice_7_10\\zh-CN\\page_02.mp3",
+          "text": "包妈妈解释，大澳过去是繁荣的渔村，不少蛋家居民把屋子建在潮间带上。木柱能把屋身垫高，就算海水涨潮，水也不容易淹进家里。",
+          "duration_seconds": 13.37,
+          "bytes": 267451,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 267451,
+            "tts_input": "包妈妈解释，大澳过去是繁荣的渔村，不少蛋家居民把屋子建在潮间带上。木柱能把屋身垫高，就算海水涨潮，水也不容易淹进家里。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "yue": {
+          "output_path": "./generated\\taio_voice_7_10\\yue\\page_02.mp3",
+          "text": "包媽媽解釋，大澳過去是繁榮的漁村，不少蜑家居民把屋子建在潮間帶上。木柱能把屋身墊高，就算海水漲潮，水也不容易淹進家裡。",
+          "duration_seconds": 13.2,
+          "bytes": 264091,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 264091,
+            "tts_input": "包麻媽解釋，大澳過去是繁榮的漁村，不少蛋家居民把屋子建在潮間帶上。木柱能把屋身墊高，就算海水漲潮，水也不容易淹進家裡。",
+            "pronunciation_fixes": [
+              {
+                "from": "蜑家",
+                "to": "蛋家",
+                "source": "lexicon"
+              },
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice_7_10\\pt\\page_02.mp3",
+          "text": "A Mamã Bao explicou que Tai O começou como uma aldeia piscatória onde as famílias Tanka construíam sobre a maré. Os postes altos protegem a casa quando a água sobe.",
+          "duration_seconds": 15.72,
+          "bytes": 314491,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 314491,
+            "tts_input": "A Mamã Bao explicou que Tai O começou como uma aldeia piscatória onde as famílias Tanka construíam sobre a maré. Os postes altos protegem a casa quando a água sobe.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice_7_10\\en\\page_02.mp3",
+          "text": "Mommy Bao explained that Tai O grew up as a busy fishing village where Tanka families built homes over the tidal water. The sturdy stilts keep the living floor dry when the tide rises.",
+          "duration_seconds": 15.72,
+          "bytes": 314491,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 314491,
+            "tts_input": "Mommy Bao explained that Tai O grew up as a busy fishing village where Tanka families built homes over the tidal water. The sturdy stilts keep the living floor dry when the tide rises.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 3,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\taio_voice_7_10\\yue\\page_03.mp3",
+          "text": "小船慢慢穿過木橋底下。小包看見不少棚屋都有向著水面的露台和木梯，門前停著小漁船，有的屋簷下還掛著曬乾的鹹魚和蝦醬罎。",
+          "duration_seconds": 14.23,
+          "bytes": 284731,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 284731,
+            "tts_input": "小船慢慢穿過木橋底下。小包看見不少棚屋都有向著水面的露台和木梯，門前停著小漁船，有的屋簷下還掛著曬乾的鹹魚和蝦醬罎。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice_7_10\\zh-CN\\page_03.mp3",
+          "text": "小船慢慢穿过木桥底下。小包看见不少棚屋都有向着水面的露台和木梯，门前停着小渔船，有的屋檐下还挂着晒干的咸鱼和虾酱坛。",
+          "duration_seconds": 14.5,
+          "bytes": 290011,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 290011,
+            "tts_input": "小船慢慢穿过木桥底下。小包看见不少棚屋都有向着水面的露台和木梯，门前停着小渔船，有的屋檐下还挂着晒干的咸鱼和虾酱坛。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice_7_10\\en\\page_03.mp3",
+          "text": "The boat passed under a wooden footbridge. Ben noticed porches and ladders opening straight onto the water, small boats moored out front, and salted fish drying in the sea breeze.",
+          "duration_seconds": 14.93,
+          "bytes": 298651,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 298651,
+            "tts_input": "The boat passed under a wooden footbridge. Ben noticed porches and ladders opening straight onto the water, small boats moored out front, and salted fish drying in the sea breeze.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice_7_10\\pt\\page_03.mp3",
+          "text": "O barco passou por baixo de uma ponte de madeira. O Ben reparou nas varandas e escadas viradas para o canal, nos barquinhos atracados à porta e no peixe a secar ao sol.",
+          "duration_seconds": 11.54,
+          "bytes": 230971,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 230971,
+            "tts_input": "O barco passou por baixo de uma ponte de madeira. O Ben reparou nas varandas e escadas viradas para o canal, nos barquinhos atracados à porta e no peixe a secar ao sol.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 4,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\taio_voice_7_10\\yue\\page_04.mp3",
+          "text": "上岸走到木碼頭時，旁邊的木桌上放著畫紙和蠟筆。包媽媽微笑問他：「現在才十點多，你想先留在碼頭看往來的小船，還是先坐下來畫棚屋？」",
+          "duration_seconds": 14.66,
+          "bytes": 293371,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 293371,
+            "tts_input": "上岸走到木碼頭時，旁邊的木桌上放著畫紙和蠟筆。包麻媽微笑問他，現在才十點多，你想先留在碼頭看往來的小船，還是先坐下來畫棚屋？",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "：「",
+                "to": "，",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice_7_10\\zh-CN\\page_04.mp3",
+          "text": "上岸走到木码头时，旁边的木桌上放着画纸和蜡笔。包妈妈微笑问他：“现在才十点多，你想先留在码头看往来的小船，还是先坐下来画棚屋？”",
+          "duration_seconds": 15.79,
+          "bytes": 315931,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 315931,
+            "tts_input": "上岸走到木码头时，旁边的木桌上放着画纸和蜡笔。包妈妈微笑问他：“现在才十点多，你想先留在码头看往来的小船，还是先坐下来画棚屋？”",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice_7_10\\en\\page_04.mp3",
+          "text": "Stepping onto the wooden pier, they noticed drawing paper and crayons on a small table. Mommy Bao smiled and asked, 'Would you like to watch the boats go by first, or sit down and sketch the stilt houses?'",
+          "duration_seconds": 15.53,
+          "bytes": 310651,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 310651,
+            "tts_input": "Stepping onto the wooden pier, they noticed drawing paper and crayons on a small table. Mommy Bao smiled and asked, 'Would you like to watch the boats go by first, or sit down and sketch the stilt houses?'",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice_7_10\\pt\\page_04.mp3",
+          "text": "Ao chegarem ao cais de madeira, viram papel e lápis de cera numa mesa. A Mamã Bao perguntou: «Queres ver primeiro os barcos a passar ou sentar-te a desenhar as casas?»",
+          "duration_seconds": 13.37,
+          "bytes": 267451,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 267451,
+            "tts_input": "Ao chegarem ao cais de madeira, viram papel e lápis de cera numa mesa. A Mamã Bao perguntou: «Queres ver primeiro os barcos a passar ou sentar-te a desenhar as casas?»",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 5,
+      "speaker": "narrator",
+      "audio": {
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice_7_10\\zh-CN\\page_05.mp3",
+          "text": "小包决定先看小船。他数着从水道开过去的观光小艇和木船，船夫告诉他们，早年大澳居民几乎家家都有船，买菜和探亲都要靠水路。",
+          "duration_seconds": 14.93,
+          "bytes": 298651,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 298651,
+            "tts_input": "小包决定先看小船。他数着从水道开过去的观光小艇和木船，船夫告诉他们，早年大澳居民几乎家家都有船，买菜和探亲都要靠水路。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "yue": {
+          "output_path": "./generated\\taio_voice_7_10\\yue\\page_05.mp3",
+          "text": "小包決定先看小船。他數著從水道開過去的觀光小艇和木船，船夫告訴他們，早年大澳居民幾乎家家都有船，買菜和探親都要靠水路。",
+          "duration_seconds": 14.83,
+          "bytes": 296731,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 296731,
+            "tts_input": "小包決定先看小船。他數著從水道開過去的觀光小艇和木船，船夫告訴他們，早年大澳居民幾乎家家都有船，買菜和探親都要靠水路。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice_7_10\\en\\page_05.mp3",
+          "text": "Ben chose to watch the boats first. He counted wooden sampans and sightseeing boats moving along the channel. A boatman told him that in the old days, almost every family used a boat to visit relatives or go to the market.",
+          "duration_seconds": 17.71,
+          "bytes": 354331,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 354331,
+            "tts_input": "Ben chose to watch the boats first. He counted wooden sampans and sightseeing boats moving along the channel. A boatman told him that in the old days, almost every family used a boat to visit relatives or go to the market.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice_7_10\\pt\\page_05.mp3",
+          "text": "O Ben escolheu ver primeiro os barcos. Contou os pequenos barcos que cruzavam o canal, e o barqueiro contou-lhe que antigamente quase todas as famílias usavam o barco para ir ao mercado e visitar vizinhos.",
+          "duration_seconds": 14.59,
+          "bytes": 291931,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 291931,
+            "tts_input": "O Ben escolheu ver primeiro os barcos. Contou os pequenos barcos que cruzavam o canal, e o barqueiro contou-lhe que antigamente quase todas as famílias usavam o barco para ir ao mercado e visitar vizinhos.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 6,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\taio_voice_7_10\\yue\\page_06.mp3",
+          "text": "接著，小包坐到桌邊畫下兩座棚屋和門前停泊的小船，還把木柱畫得又直又粗。包媽媽提醒他，參觀漁村時要放低音量，尊重當地人的日常生活。",
+          "duration_seconds": 15.46,
+          "bytes": 309211,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 309211,
+            "tts_input": "接著，小包坐到桌邊畫下兩座棚屋和門前停泊的小船，還把木柱畫得又直又粗。包麻媽提醒他，參觀漁村時要放低音量，尊重當地人的日常生活。",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice_7_10\\zh-CN\\page_06.mp3",
+          "text": "接着，小包坐到桌边画下两座棚屋和门前停泊的小船，还把木柱画得又直又粗。包妈妈提醒他，参观渔村时要放低音量，尊重当地人的日常生活。",
+          "duration_seconds": 17.28,
+          "bytes": 345691,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 345691,
+            "tts_input": "接着，小包坐到桌边画下两座棚屋和门前停泊的小船，还把木柱画得又直又粗。包妈妈提醒他，参观渔村时要放低音量，尊重当地人的日常生活。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice_7_10\\en\\page_06.mp3",
+          "text": "Next, Ben sat down and sketched two stilt houses with boats tied out front, giving the wooden posts strong, straight lines. Mommy Bao reminded him to stay quiet and respectful while visiting a working village.",
+          "duration_seconds": 18.67,
+          "bytes": 373531,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 373531,
+            "tts_input": "Next, Ben sat down and sketched two stilt houses with boats tied out front, giving the wooden posts strong, straight lines. Mommy Bao reminded him to stay quiet and respectful while visiting a working village.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice_7_10\\pt\\page_06.mp3",
+          "text": "Depois, o Ben sentou-se e desenhou duas casas de palafita com barcos à porta, traçando os postes bem firmes. A Mamã Bao lembrou-o de falar baixo e respeitar a vida dos moradores.",
+          "duration_seconds": 14.33,
+          "bytes": 286651,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 286651,
+            "tts_input": "Depois, o Ben sentou-se e desenhou duas casas de palafita com barcos à porta, traçando os postes bem firmes. A Mamã Bao lembrou-o de falar baixo e respeitar a vida dos moradores.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 7,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\taio_voice_7_10\\yue\\page_07.mp3",
+          "text": "小包決定先坐下來畫棚屋。他先用淺藍色畫出水道，再仔細添上交錯的木柱、小窗戶和掛著花盆的鐵皮屋簷，畫完很有滿足感。",
+          "duration_seconds": 12.67,
+          "bytes": 253531,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 253531,
+            "tts_input": "小包決定先坐下來畫棚屋。他先用淺藍色畫出水道，再仔細添上交錯的木柱、小窗戶和掛著花盆的鐵皮屋簷，畫完很有滿足感。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice_7_10\\zh-CN\\page_07.mp3",
+          "text": "小包决定先坐下来画棚屋。他先用浅蓝色画出水道，再仔细添上交错的木柱、小窗户和挂着花盆的铁皮屋檐，画完很有满足感。",
+          "duration_seconds": 13.54,
+          "bytes": 270811,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 270811,
+            "tts_input": "小包决定先坐下来画棚屋。他先用浅蓝色画出水道，再仔细添上交错的木柱、小窗户和挂着花盆的铁皮屋檐，画完很有满足感。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice_7_10\\en\\page_07.mp3",
+          "text": "Ben chose to draw first. He coloured the calm blue waterway, then carefully added the criss-crossing stilts, small windows, and potted plants along the porch railing.",
+          "duration_seconds": 13.44,
+          "bytes": 268891,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 268891,
+            "tts_input": "Ben chose to draw first. He coloured the calm blue waterway, then carefully added the criss-crossing stilts, small windows, and potted plants along the porch railing.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice_7_10\\pt\\page_07.mp3",
+          "text": "O Ben escolheu desenhar primeiro. Pintou o canal de azul claro e acrescentou os postes cruzados, as janelas pequenas e os vasos de flores na varanda.",
+          "duration_seconds": 12.74,
+          "bytes": 254971,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 254971,
+            "tts_input": "O Ben escolheu desenhar primeiro. Pintou o canal de azul claro e acrescentou os postes cruzados, as janelas pequenas e os vasos de flores na varanda.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 8,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\taio_voice_7_10\\yue\\page_08.mp3",
+          "text": "收拾好畫筆後，小包牽著包媽媽走到欄杆邊再看一會兒水道。他說：「原來大澳的房子和海水的關係這麼密切，下次我要帶爸爸一起來看。」",
+          "duration_seconds": 13.44,
+          "bytes": 268891,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 268891,
+            "tts_input": "收拾好畫筆後，小包牽著包麻媽走到欄杆邊再看一會兒水道。他說，原來大澳的房子和海水的關係這麼密切，下次我要帶爸爸一起來看。",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "：「",
+                "to": "，",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\taio_voice_7_10\\zh-CN\\page_08.mp3",
+          "text": "收拾好画笔后，小包牵着包妈妈走到栏杆边再看一会儿水道。他说：“原来大澳的房子和海水的关系这么密切，下次我要带爸爸一起来看。”",
+          "duration_seconds": 13.2,
+          "bytes": 264091,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 264091,
+            "tts_input": "收拾好画笔后，小包牵着包妈妈走到栏杆边再看一会儿水道。他说：“原来大澳的房子和海水的关系这么密切，下次我要带爸爸一起来看。”",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\taio_voice_7_10\\pt\\page_08.mp3",
+          "text": "Depois de arrumar os lápis, o Ben ficou mais um pouco junto à grade com a Mamã Bao a olhar o canal. «Quero trazer o papá da próxima vez!» disse ele.",
+          "duration_seconds": 12.05,
+          "bytes": 241051,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 241051,
+            "tts_input": "Depois de arrumar os lápis, o Ben ficou mais um pouco junto à grade com a Mamã Bao a olhar o canal. «Quero trazer o papá da próxima vez!» disse ele.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\taio_voice_7_10\\en\\page_08.mp3",
+          "text": "After packing up his crayons, Ben stood by the railing with Mommy Bao for one last look at the waterway. 'People here really know how to live with the tides,' he said. 'Let's bring Dad next time!'",
+          "duration_seconds": 15.89,
+          "bytes": 317851,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 317851,
+            "tts_input": "After packing up his crayons, Ben stood by the railing with Mommy Bao for one last look at the waterway. 'People here really know how to live with the tides,' he said. 'Let's bring Dad next time!'",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    }
+  ]
+}

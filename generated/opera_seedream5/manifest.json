@@ -1,0 +1,676 @@
+{
+  "story_id": "canton-opera-ben-and-mommy-bao",
+  "theme": "粵劇",
+  "title": {
+    "zh-TW": "小包看大戲",
+    "zh-CN": "小包看大戏",
+    "en": "Ben Watches Cantonese Opera",
+    "pt": "Ben Vê Ópera Cantonesa"
+  },
+  "provider": "openrouter",
+  "model": "bytedance-seed/seedream-5-5",
+  "target_dimensions": "832x1280",
+  "aspect_ratio": "0.65:1",
+  "reference_sheet_path": "./generated\\cheungchau_seedream5\\character_sheet.jpg",
+  "languages": [
+    "zh-TW",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "pages_generated": 8,
+  "pages": [
+    {
+      "page_no": 1,
+      "source_scene_id": "s_01",
+      "branch_id": null,
+      "raw_image_path": "./generated\\opera_seedream5\\raw\\page_01.png",
+      "element_references_used": [
+        "Cantonese Opera Costume and Headdress",
+        "Hong Kong Bamboo Theatre (戲棚)"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Cantonese Opera Costume and Headdress",
+          "Hong Kong Bamboo Theatre ()"
+        ],
+        "usage": {
+          "prompt_tokens": 2367,
+          "completion_tokens": 3610,
+          "total_tokens": 5977,
+          "cost": 0.044,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.044,
+            "upstream_inference_prompt_cost": 0.024,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\opera_seedream5\\zh-TW\\page_01.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "戲棚好熱鬧！"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_seedream5\\zh-CN\\page_01.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "戏棚好热闹！"
+        },
+        "en": {
+          "output_path": "./generated\\opera_seedream5\\en\\page_01.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "The opera shed is lively!"
+        },
+        "pt": {
+          "output_path": "./generated\\opera_seedream5\\pt\\page_01.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "O pavilhão está animado!"
+        }
+      }
+    },
+    {
+      "page_no": 2,
+      "source_scene_id": "s_02",
+      "branch_id": null,
+      "raw_image_path": "./generated\\opera_seedream5\\raw\\page_02.png",
+      "element_references_used": [
+        "Cantonese Opera Costume and Headdress",
+        "Hong Kong Bamboo Theatre (戲棚)"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Cantonese Opera Costume and Headdress",
+          "Hong Kong Bamboo Theatre ()"
+        ],
+        "usage": {
+          "prompt_tokens": 2290,
+          "completion_tokens": 3610,
+          "total_tokens": 5900,
+          "cost": 0.044,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.044,
+            "upstream_inference_prompt_cost": 0.024,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\opera_seedream5\\zh-TW\\page_02.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "閃亮戲服真好看！"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_seedream5\\zh-CN\\page_02.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "闪亮戏服真好看！"
+        },
+        "en": {
+          "output_path": "./generated\\opera_seedream5\\en\\page_02.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Shiny opera costumes!"
+        },
+        "pt": {
+          "output_path": "./generated\\opera_seedream5\\pt\\page_02.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Fatos brilhantes de ópera!"
+        }
+      }
+    },
+    {
+      "page_no": 3,
+      "source_scene_id": "s_03",
+      "branch_id": null,
+      "raw_image_path": "./generated\\opera_seedream5\\raw\\page_03.png",
+      "element_references_used": [
+        "Hong Kong Bamboo Theatre (戲棚)"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Hong Kong Bamboo Theatre ()"
+        ],
+        "usage": {
+          "prompt_tokens": 2052,
+          "completion_tokens": 3610,
+          "total_tokens": 5662,
+          "cost": 0.036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.036,
+            "upstream_inference_prompt_cost": 0.016,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\opera_seedream5\\zh-TW\\page_03.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "樂器叮叮咚咚！"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_seedream5\\zh-CN\\page_03.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "乐器叮叮咚咚！"
+        },
+        "en": {
+          "output_path": "./generated\\opera_seedream5\\en\\page_03.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Instruments go tink-tink!"
+        },
+        "pt": {
+          "output_path": "./generated\\opera_seedream5\\pt\\page_03.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Instrumentos a tilintar!"
+        }
+      }
+    },
+    {
+      "page_no": 4,
+      "source_scene_id": "s_04",
+      "branch_id": null,
+      "raw_image_path": "./generated\\opera_seedream5\\raw\\page_04.png",
+      "element_references_used": [
+        "Cantonese Opera Costume and Headdress",
+        "Hong Kong Bamboo Theatre (戲棚)"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Cantonese Opera Costume and Headdress",
+          "Hong Kong Bamboo Theatre ()"
+        ],
+        "usage": {
+          "prompt_tokens": 2297,
+          "completion_tokens": 3610,
+          "total_tokens": 5907,
+          "cost": 0.044,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.044,
+            "upstream_inference_prompt_cost": 0.024,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\opera_seedream5\\zh-TW\\page_04.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "先看什麼呢？"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_seedream5\\zh-CN\\page_04.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "先看什么呢？"
+        },
+        "en": {
+          "output_path": "./generated\\opera_seedream5\\en\\page_04.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "What shall we see first?"
+        },
+        "pt": {
+          "output_path": "./generated\\opera_seedream5\\pt\\page_04.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "O que vemos primeiro?"
+        }
+      }
+    },
+    {
+      "page_no": 5,
+      "source_scene_id": "s_05",
+      "branch_id": "A",
+      "raw_image_path": "./generated\\opera_seedream5\\raw\\page_05.png",
+      "element_references_used": [
+        "Cantonese Opera Costume and Headdress"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Cantonese Opera Costume and Headdress"
+        ],
+        "usage": {
+          "prompt_tokens": 2066,
+          "completion_tokens": 3610,
+          "total_tokens": 5676,
+          "cost": 0.036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.036,
+            "upstream_inference_prompt_cost": 0.016,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\opera_seedream5\\zh-TW\\page_05.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "戲服真漂亮！"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_seedream5\\zh-CN\\page_05.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "戏服真漂亮！"
+        },
+        "en": {
+          "output_path": "./generated\\opera_seedream5\\en\\page_05.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Beautiful costumes!"
+        },
+        "pt": {
+          "output_path": "./generated\\opera_seedream5\\pt\\page_05.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Fatos tão bonitos!"
+        }
+      }
+    },
+    {
+      "page_no": 6,
+      "source_scene_id": "s_06",
+      "branch_id": "B",
+      "raw_image_path": "./generated\\opera_seedream5\\raw\\page_06.png",
+      "element_references_used": [],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [],
+        "usage": {
+          "prompt_tokens": 1795,
+          "completion_tokens": 3610,
+          "total_tokens": 5405,
+          "cost": 0.028,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.028,
+            "upstream_inference_prompt_cost": 0.008,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\opera_seedream5\\zh-TW\\page_06.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "小包拍拍手！"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_seedream5\\zh-CN\\page_06.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "小包拍拍手！"
+        },
+        "en": {
+          "output_path": "./generated\\opera_seedream5\\en\\page_06.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Ben claps along!"
+        },
+        "pt": {
+          "output_path": "./generated\\opera_seedream5\\pt\\page_06.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "O Ben bate palmas!"
+        }
+      }
+    },
+    {
+      "page_no": 7,
+      "source_scene_id": "s_07",
+      "branch_id": null,
+      "raw_image_path": "./generated\\opera_seedream5\\raw\\page_07.png",
+      "element_references_used": [
+        "Cantonese Opera Costume and Headdress",
+        "Hong Kong Bamboo Theatre (戲棚)"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Cantonese Opera Costume and Headdress",
+          "Hong Kong Bamboo Theatre ()"
+        ],
+        "usage": {
+          "prompt_tokens": 2297,
+          "completion_tokens": 3610,
+          "total_tokens": 5907,
+          "cost": 0.044,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.044,
+            "upstream_inference_prompt_cost": 0.024,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\opera_seedream5\\zh-TW\\page_07.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "粵劇真好聽！"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_seedream5\\zh-CN\\page_07.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "粤剧真好听！"
+        },
+        "en": {
+          "output_path": "./generated\\opera_seedream5\\en\\page_07.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Cantonese opera is lovely!"
+        },
+        "pt": {
+          "output_path": "./generated\\opera_seedream5\\pt\\page_07.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "A ópera é tão bonita!"
+        }
+      }
+    },
+    {
+      "page_no": 8,
+      "source_scene_id": "s_07",
+      "branch_id": null,
+      "raw_image_path": "./generated\\opera_seedream5\\raw\\page_08.png",
+      "element_references_used": [
+        "Cantonese Opera Costume and Headdress"
+      ],
+      "generation": {
+        "provider": "openrouter",
+        "model": "bytedance-seed/seedream-5-5",
+        "aspect_ratio": "2:3",
+        "resolution": "1K",
+        "reference_used": true,
+        "extra_references_used": [
+          "Cantonese Opera Costume and Headdress"
+        ],
+        "usage": {
+          "prompt_tokens": 2061,
+          "completion_tokens": 3610,
+          "total_tokens": 5671,
+          "cost": 0.036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.036,
+            "upstream_inference_prompt_cost": 0.016,
+            "upstream_inference_completions_cost": 0.02
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 3610
+          }
+        },
+        "attempts": 1
+      },
+      "overlays": {
+        "zh-TW": {
+          "output_path": "./generated\\opera_seedream5\\zh-TW\\page_08.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-TW",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "粵劇真好聽！"
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_seedream5\\zh-CN\\page_08.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "zh-CN",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "粤剧真好听！"
+        },
+        "en": {
+          "output_path": "./generated\\opera_seedream5\\en\\page_08.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "en",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "Cantonese opera is lovely!"
+        },
+        "pt": {
+          "output_path": "./generated\\opera_seedream5\\pt\\page_08.png",
+          "width": 832,
+          "height": 1280,
+          "aspect_ratio": "0.650:1",
+          "lang": "pt",
+          "render_style": "caption_card",
+          "speaker": "narrator",
+          "text": "A ópera é tão bonita!"
+        }
+      }
+    }
+  ]
+}

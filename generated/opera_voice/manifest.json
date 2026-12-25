@@ -1,0 +1,737 @@
+{
+  "story_id": "opera-3-6",
+  "theme": "粵劇",
+  "provider": "openrouter",
+  "model": "qwen/qwen-audio-3.1-tts-flash",
+  "languages": [
+    "yue",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "text_source": "full_text",
+  "pages_synthesized": 8,
+  "pages": [
+    {
+      "page_no": 1,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\opera_voice\\yue\\page_01.mp3",
+          "text": "今天，小包和包媽媽來到一座用竹枝搭成的大戲棚。裡面傳來響亮的鑼鼓聲，好多街坊都坐好準備看戲。",
+          "duration_seconds": 12.31,
+          "bytes": 246331,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 246331,
+            "tts_input": "今天，小包和包麻媽來到一座用竹枝搭成的大戲棚。裡面傳來響亮的鑼鼓聲，好多街坊都坐好準備看戲。",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_voice\\zh-CN\\page_01.mp3",
+          "text": "今天，小包和包妈妈来到一座用竹枝搭成的大戏棚。里面传来响亮的锣鼓声，好多街坊都坐好准备看戏。",
+          "duration_seconds": 10.75,
+          "bytes": 215131,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 215131,
+            "tts_input": "今天，小包和包妈妈来到一座用竹枝搭成的大戏棚。里面传来响亮的锣鼓声，好多街坊都坐好准备看戏。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\opera_voice\\pt\\page_01.mp3",
+          "text": "Hoje, o Ben e a Mamã Bao visitaram um grande teatro de bambu. Lá dentro ouviam-se gongos e tambores enquanto os vizinhos se sentavam para o espetáculo.",
+          "duration_seconds": 11.88,
+          "bytes": 237691,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 237691,
+            "tts_input": "Hoje, o Ben e a Mamã Bao visitaram um grande teatro de bambu. Lá dentro ouviam-se gongos e tambores enquanto os vizinhos se sentavam para o espetáculo.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\opera_voice\\en\\page_01.mp3",
+          "text": "Today, Ben and Mommy Bao visited a big bamboo opera theatre. Loud gongs and drums sounded inside as neighbours took their seats for the show.",
+          "duration_seconds": 13.37,
+          "bytes": 267451,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 267451,
+            "tts_input": "Today, Ben and Mommy Bao visited a big bamboo opera theatre. Loud gongs and drums sounded inside as neighbours took their seats for the show.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 2,
+      "speaker": "narrator",
+      "audio": {
+        "zh-CN": {
+          "output_path": "./generated\\opera_voice\\zh-CN\\page_02.mp3",
+          "text": "台上，演员穿着绣花戏服，轻轻挥动长长的水袖，又唱又做动作。小包看得非常入神。",
+          "duration_seconds": 10.42,
+          "bytes": 208411,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 208411,
+            "tts_input": "台上，演员穿着绣花戏服，轻轻挥动长长的水袖，又唱又做动作。小包看得非常入神。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "yue": {
+          "output_path": "./generated\\opera_voice\\yue\\page_02.mp3",
+          "text": "台上，演員穿著繡花戲服，輕輕揮動長長的水袖，又唱又做動作。小包看得非常入神。",
+          "duration_seconds": 9.72,
+          "bytes": 194491,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 194491,
+            "tts_input": "台上，演員穿著繡花戲服，輕輕揮動長長的水袖，又唱又做動作。小包看得非常入神。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\opera_voice\\en\\page_02.mp3",
+          "text": "On stage, performers wore embroidered costumes, sweeping their long white water sleeves gracefully as they sang and acted. Ben watched closely.",
+          "duration_seconds": 12.5,
+          "bytes": 250171,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 250171,
+            "tts_input": "On stage, performers wore embroidered costumes, sweeping their long white water sleeves gracefully as they sang and acted. Ben watched closely.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\opera_voice\\pt\\page_02.mp3",
+          "text": "No palco, os artistas vestiam trajes bordados, movendo as longas mangas de água enquanto cantavam e representavam. O Ben olhava com muita atenção.",
+          "duration_seconds": 12.67,
+          "bytes": 253531,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 253531,
+            "tts_input": "No palco, os artistas vestiam trajes bordados, movendo as longas mangas de água enquanto cantavam e representavam. O Ben olhava com muita atenção.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 3,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\opera_voice\\yue\\page_03.mp3",
+          "text": "台邊的樂師正在敲小鑼、打大鼓，還拉起二胡。不同樂器的聲音合在一起，特別精神。",
+          "duration_seconds": 10.32,
+          "bytes": 206491,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 206491,
+            "tts_input": "台邊的樂師正在敲小鑼、打大鼓，還拉起二胡。不同樂器的聲音合在一起，特別精神。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_voice\\zh-CN\\page_03.mp3",
+          "text": "台边的乐师正在敲小锣、打大鼓，还拉起二胡。不同乐器的声音合在一起，特别精神。",
+          "duration_seconds": 9.1,
+          "bytes": 182011,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 182011,
+            "tts_input": "台边的乐师正在敲小锣、打大鼓，还拉起二胡。不同乐器的声音合在一起，特别精神。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\opera_voice\\en\\page_03.mp3",
+          "text": "Beside the stage, musicians played small gongs, a big drum, and the erhu. All the instruments blended into lively music.",
+          "duration_seconds": 11.28,
+          "bytes": 225691,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 225691,
+            "tts_input": "Beside the stage, musicians played small gongs, a big drum, and the erhu. All the instruments blended into lively music.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\opera_voice\\pt\\page_03.mp3",
+          "text": "Ao lado do palco, os músicos tocavam gongos pequenos, um tambor grande e o erhu. Todos os sons juntos formavam uma música animada.",
+          "duration_seconds": 12.05,
+          "bytes": 241051,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 241051,
+            "tts_input": "Ao lado do palco, os músicos tocavam gongos pequenos, um tambor grande e o erhu. Todos os sons juntos formavam uma música animada.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 4,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\opera_voice\\yue\\page_04.mp3",
+          "text": "中場休息時，包媽媽問小包：「你想先去看閃亮的戲服，還是先去聽樂師介紹樂器？」",
+          "duration_seconds": 8.83,
+          "bytes": 176731,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 176731,
+            "tts_input": "中場休息時，包麻媽問小包，你想先去看閃亮的戲服，還是先去聽樂師介紹樂器？",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "：「",
+                "to": "，",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\opera_voice\\en\\page_04.mp3",
+          "text": "During the break, Mommy Bao asked, 'Would you like to look at the sparkling costumes first, or hear about the musical instruments?'",
+          "duration_seconds": 9.36,
+          "bytes": 187291,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 187291,
+            "tts_input": "During the break, Mommy Bao asked, 'Would you like to look at the sparkling costumes first, or hear about the musical instruments?'",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_voice\\zh-CN\\page_04.mp3",
+          "text": "中场休息时，包妈妈问小包：“你想先去看闪亮的戏服，还是先去听乐师介绍乐器？”",
+          "duration_seconds": 8.66,
+          "bytes": 173371,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 173371,
+            "tts_input": "中场休息时，包妈妈问小包：“你想先去看闪亮的戏服，还是先去听乐师介绍乐器？”",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\opera_voice\\pt\\page_04.mp3",
+          "text": "No intervalo, a Mamã Bao perguntou: «Queres ver primeiro os trajes brilhantes ou conhecer os instrumentos musicais?»",
+          "duration_seconds": 10.42,
+          "bytes": 208411,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 208411,
+            "tts_input": "No intervalo, a Mamã Bao perguntou: «Queres ver primeiro os trajes brilhantes ou conhecer os instrumentos musicais?»",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 5,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\opera_voice\\yue\\page_05.mp3",
+          "text": "小包選了看戲服。架子上掛滿紅紅綠綠的刺繡戲服，旁邊還有閃亮的頭飾，每一件都很精緻。",
+          "duration_seconds": 10.75,
+          "bytes": 215131,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 215131,
+            "tts_input": "小包選了看戲服。架子上掛滿紅紅綠綠的刺繡戲服，旁邊還有閃亮的頭飾，每一件都很精緻。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_voice\\zh-CN\\page_05.mp3",
+          "text": "小包选了看戏服。架子上挂满红红绿绿的刺绣戏服，旁边还有闪亮的头饰，每一件都很精致。",
+          "duration_seconds": 10.22,
+          "bytes": 204571,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 204571,
+            "tts_input": "小包选了看戏服。架子上挂满红红绿绿的刺绣戏服，旁边还有闪亮的头饰，每一件都很精致。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\opera_voice\\en\\page_05.mp3",
+          "text": "Ben chose the costumes. Bright red and green embroidered robes hung on the rack beside shiny headdresses, each stitched with fine patterns.",
+          "duration_seconds": 12.05,
+          "bytes": 241051,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 241051,
+            "tts_input": "Ben chose the costumes. Bright red and green embroidered robes hung on the rack beside shiny headdresses, each stitched with fine patterns.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\opera_voice\\pt\\page_05.mp3",
+          "text": "O Ben escolheu os trajes. No cabide havia vestes bordadas vermelhas e verdes ao lado de adereços brilhantes para a cabeça.",
+          "duration_seconds": 11.88,
+          "bytes": 237691,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 237691,
+            "tts_input": "O Ben escolheu os trajes. No cabide havia vestes bordadas vermelhas e verdes ao lado de adereços brilhantes para a cabeça.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 6,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\opera_voice\\yue\\page_06.mp3",
+          "text": "小包選了看樂器。樂師輕輕敲了一下小鑼，清脆的「噹」一聲響起來，小包也開心地拍拍手。",
+          "duration_seconds": 9.79,
+          "bytes": 195931,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 195931,
+            "tts_input": "小包選了看樂器。樂師輕輕敲了一下小鑼，清脆的噹一聲響起來，小包也開心地拍拍手。",
+            "pronunciation_fixes": [
+              {
+                "from": "「",
+                "to": "",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_voice\\zh-CN\\page_06.mp3",
+          "text": "小包选了看乐器。乐师轻轻敲了一下小锣，清脆的“当”一声响起来，小包也开心地拍拍手。",
+          "duration_seconds": 9.62,
+          "bytes": 192571,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 192571,
+            "tts_input": "小包选了看乐器。乐师轻轻敲了一下小锣，清脆的“当”一声响起来，小包也开心地拍拍手。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\opera_voice\\en\\page_06.mp3",
+          "text": "Ben chose the instruments. A musician tapped a small gong—'ding!'—and Ben clapped happily along to the steady beat.",
+          "duration_seconds": 10.32,
+          "bytes": 206491,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 206491,
+            "tts_input": "Ben chose the instruments. A musician tapped a small gong—'ding!'—and Ben clapped happily along to the steady beat.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\opera_voice\\pt\\page_06.mp3",
+          "text": "O Ben escolheu os instrumentos. Um músico tocou um pequeno gongo—«tim!»—e o Ben bateu palmas ao ritmo.",
+          "duration_seconds": 10.22,
+          "bytes": 204571,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 204571,
+            "tts_input": "O Ben escolheu os instrumentos. Um músico tocou um pequeno gongo—«tim!»—e o Ben bateu palmas ao ritmo.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 7,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\opera_voice\\yue\\page_07.mp3",
+          "text": "散場了，大家排隊慢慢走出戲棚。小包問：「媽媽，那些長長的白袖子叫什麼？」包媽媽笑著說：「叫水袖。」",
+          "duration_seconds": 12.94,
+          "bytes": 258811,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 258811,
+            "tts_input": "散場了，大家排隊慢慢走出戲棚。小包問，麻媽，那些長長的白袖子叫什麼？包麻媽笑著說，叫水袖。",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "媽媽",
+                "to": "麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "：「",
+                "to": "，",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_voice\\zh-CN\\page_07.mp3",
+          "text": "散场了，大家排队慢慢走出戏棚。小包问：“妈妈，那些长长的白袖子叫什么？”包妈妈笑着说：“叫水袖。”",
+          "duration_seconds": 11.28,
+          "bytes": 225691,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 225691,
+            "tts_input": "散场了，大家排队慢慢走出戏棚。小包问：“妈妈，那些长长的白袖子叫什么？”包妈妈笑着说：“叫水袖。”",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\opera_voice\\en\\page_07.mp3",
+          "text": "When the show ended, everyone walked calmly out of the theatre. Ben asked, 'Mommy, what are the long white sleeves called?' 'Water sleeves,' she smiled.",
+          "duration_seconds": 14.14,
+          "bytes": 282811,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 282811,
+            "tts_input": "When the show ended, everyone walked calmly out of the theatre. Ben asked, 'Mommy, what are the long white sleeves called?' 'Water sleeves,' she smiled.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\opera_voice\\pt\\page_07.mp3",
+          "text": "No fim do espetáculo, todos saíram devagar do teatro. O Ben perguntou: «Mamã, como se chamam aquelas mangas brancas compridas?» «Mangas de água», respondeu ela.",
+          "duration_seconds": 13.63,
+          "bytes": 272731,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 272731,
+            "tts_input": "No fim do espetáculo, todos saíram devagar do teatro. O Ben perguntou: «Mamã, como se chamam aquelas mangas brancas compridas?» «Mangas de água», respondeu ela.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 8,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\opera_voice\\yue\\page_08.mp3",
+          "text": "回家路上，小包輕輕哼著剛才聽到的鑼鼓節奏，說：「下次有粵劇，我們早點來坐前排吧！」",
+          "duration_seconds": 9.79,
+          "bytes": 195931,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 195931,
+            "tts_input": "回家路上，小包輕輕哼著剛才聽到的鑼鼓節奏，說，下次有粵劇，我們早點來坐前排吧！",
+            "pronunciation_fixes": [
+              {
+                "from": "：「",
+                "to": "，",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\opera_voice\\zh-CN\\page_08.mp3",
+          "text": "回家路上，小包轻轻哼着刚才听到的锣鼓节奏，说：“下次有粤剧，我们早点来坐前排吧！”",
+          "duration_seconds": 9.53,
+          "bytes": 190651,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 190651,
+            "tts_input": "回家路上，小包轻轻哼着刚才听到的锣鼓节奏，说：“下次有粤剧，我们早点来坐前排吧！”",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\opera_voice\\en\\page_08.mp3",
+          "text": "On the walk home, Ben tapped out the drum rhythm he remembered. 'Next time there's Cantonese opera, let's come early and sit near the front!'",
+          "duration_seconds": 10.49,
+          "bytes": 209851,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 209851,
+            "tts_input": "On the walk home, Ben tapped out the drum rhythm he remembered. 'Next time there's Cantonese opera, let's come early and sit near the front!'",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\opera_voice\\pt\\page_08.mp3",
+          "text": "A caminho de casa, o Ben bateu o ritmo dos tambores que ouviu. «Da próxima vez que houver ópera cantonesa, vamos chegar cedo!»",
+          "duration_seconds": 9.53,
+          "bytes": 190651,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 190651,
+            "tts_input": "A caminho de casa, o Ben bateu o ritmo dos tambores que ouviu. «Da próxima vez que houver ópera cantonesa, vamos chegar cedo!»",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    }
+  ]
+}

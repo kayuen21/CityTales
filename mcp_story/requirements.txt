@@ -1,0 +1,6 @@
+# Official MCP Python SDK (optional — server.py falls back to built-in
+# standard-library JSON-RPC 2.0 stdio transport when mcp is not installed)
+mcp>=1.2.0
+
+# HTTP client used by DeepSeekStoryProvider when DEEPSEEK_API_KEY is configured
+httpx>=0.27.0

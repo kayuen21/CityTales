@@ -1,0 +1,743 @@
+{
+  "story_id": "cheungchau-3-6",
+  "theme": "長洲太平清醮",
+  "provider": "openrouter",
+  "model": "qwen/qwen-audio-3.1-tts-flash",
+  "languages": [
+    "yue",
+    "zh-CN",
+    "en",
+    "pt"
+  ],
+  "text_source": "full_text",
+  "pages_synthesized": 8,
+  "pages": [
+    {
+      "page_no": 1,
+      "speaker": "narrator",
+      "audio": {
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_voice\\zh-CN\\page_01.mp3",
+          "text": "今天早上，小包和包妈妈搭渡轮来到长洲。刚走上码头，就闻到街上刚出炉的平安包香味。",
+          "duration_seconds": 9.36,
+          "bytes": 187291,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 187291,
+            "tts_input": "今天早上，小包和包妈妈搭渡轮来到长洲。刚走上码头，就闻到街上刚出炉的平安包香味。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "yue": {
+          "output_path": "./generated\\cheungchau_voice\\yue\\page_01.mp3",
+          "text": "今天早上，小包和包媽媽搭渡輪來到長洲。剛走上碼頭，就聞到街上剛出爐的平安包香味。",
+          "duration_seconds": 9.19,
+          "bytes": 183931,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 183931,
+            "tts_input": "今天早上，小包和包麻媽搭渡輪來到長洲。剛走上碼頭，就聞到街上剛出爐的平安包香味。",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_voice\\en\\page_01.mp3",
+          "text": "This morning, Ben and Mommy Bao took the ferry to Cheung Chau. As they stepped onto the pier, they smelled freshly steamed Ping On buns from the street.",
+          "duration_seconds": 13.27,
+          "bytes": 265531,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 265531,
+            "tts_input": "This morning, Ben and Mommy Bao took the ferry to Cheung Chau. As they stepped onto the pier, they smelled freshly steamed Ping On buns from the street.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_voice\\pt\\page_01.mp3",
+          "text": "Esta manhã, o Ben e a Mamã Bao foram de ferry até Cheung Chau. Assim que chegaram ao cais, sentiram o cheiro dos pães da paz acabados de fazer.",
+          "duration_seconds": 13.7,
+          "bytes": 274171,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 274171,
+            "tts_input": "Esta manhã, o Ben e a Mamã Bao foram de ferry até Cheung Chau. Assim que chegaram ao cais, sentiram o cheiro dos pães da paz acabados de fazer.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 2,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\cheungchau_voice\\yue\\page_02.mp3",
+          "text": "廣場上立著三座高高的竹棚包山，上面掛滿了白白的平安包。很多人停下來拍照，非常熱鬧。",
+          "duration_seconds": 10.75,
+          "bytes": 215131,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 215131,
+            "tts_input": "廣場上立著三座高高的竹棚包山，上面掛滿了白白的平安包。很多人停下來拍照，非常熱鬧。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_voice\\zh-CN\\page_02.mp3",
+          "text": "广场上立着三座高高的竹棚包山，上面挂满了白白的平安包。很多人停下来拍照，非常热闹。",
+          "duration_seconds": 9.29,
+          "bytes": 185851,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 185851,
+            "tts_input": "广场上立着三座高高的竹棚包山，上面挂满了白白的平安包。很多人停下来拍照，非常热闹。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_voice\\en\\page_02.mp3",
+          "text": "Three tall bamboo bun towers stood in the square, covered in white Ping On buns. Many visitors stopped to look and take photos.",
+          "duration_seconds": 11.54,
+          "bytes": 230971,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 230971,
+            "tts_input": "Three tall bamboo bun towers stood in the square, covered in white Ping On buns. Many visitors stopped to look and take photos.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_voice\\pt\\page_02.mp3",
+          "text": "Três torres altas de bambu erguiam-se na praça, cobertas de pães da paz brancos. Muitos visitantes pararam para olhar e tirar fotografias.",
+          "duration_seconds": 10.75,
+          "bytes": 215131,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 215131,
+            "tts_input": "Três torres altas de bambu erguiam-se na praça, cobertas de pães da paz brancos. Muitos visitantes pararam para olhar e tirar fotografias.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 3,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\cheungchau_voice\\yue\\page_03.mp3",
+          "text": "咚咚鏘！飄色巡遊開始了。小朋友穿著古裝衣服，站在花車上慢慢經過，向大家揮手。",
+          "duration_seconds": 9.98,
+          "bytes": 199771,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 199771,
+            "tts_input": "咚咚鏘！飄色巡遊開始了。小朋友穿著古裝衣服，站在花車上慢慢經過，向大家揮手。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_voice\\zh-CN\\page_03.mp3",
+          "text": "咚咚锵！飘色巡游开始了。小朋友穿着古装衣服，站在花车上慢慢经过，向大家挥手。",
+          "duration_seconds": 8.93,
+          "bytes": 178651,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 178651,
+            "tts_input": "咚咚锵！飘色巡游开始了。小朋友穿着古装衣服，站在花车上慢慢经过，向大家挥手。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_voice\\en\\page_03.mp3",
+          "text": "Boom, boom, clash! The Piu Sik parade began. Children in traditional costumes rode slowly past on floats and waved to the crowd.",
+          "duration_seconds": 11.71,
+          "bytes": 234331,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 234331,
+            "tts_input": "Boom, boom, clash! The Piu Sik parade began. Children in traditional costumes rode slowly past on floats and waved to the crowd.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_voice\\pt\\page_03.mp3",
+          "text": "Bum, bum, tim! Começou o desfile Piu Sik. Crianças com trajes tradicionais passaram devagar nos carros alegóricos a acenar ao público.",
+          "duration_seconds": 13.01,
+          "bytes": 260251,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 260251,
+            "tts_input": "Bum, bum, tim! Começou o desfile Piu Sik. Crianças com trajes tradicionais passaram devagar nos carros alegóricos a acenar ao público.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 4,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\cheungchau_voice\\yue\\page_04.mp3",
+          "text": "小包聞到平安包香，又聽見前面傳來鼓聲。他轉頭問包媽媽：「媽媽，我們先去哪一邊？」",
+          "duration_seconds": 9.02,
+          "bytes": 180571,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 180571,
+            "tts_input": "小包聞到平安包香，又聽見前面傳來鼓聲。他轉頭問包麻媽，麻媽，我們先去哪一邊？",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "媽媽",
+                "to": "麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "：「",
+                "to": "，",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_voice\\zh-CN\\page_04.mp3",
+          "text": "小包闻到平安包香，又听见前面传来鼓声。他转头问包妈妈：“妈妈，我们先去哪一边？”",
+          "duration_seconds": 8.76,
+          "bytes": 175291,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 175291,
+            "tts_input": "小包闻到平安包香，又听见前面传来鼓声。他转头问包妈妈：“妈妈，我们先去哪一边？”",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_voice\\en\\page_04.mp3",
+          "text": "Ben smelled the Ping On buns and heard the drums ahead. He turned to Mommy Bao and asked, 'Mommy, which way should we go first?'",
+          "duration_seconds": 10.68,
+          "bytes": 213691,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 213691,
+            "tts_input": "Ben smelled the Ping On buns and heard the drums ahead. He turned to Mommy Bao and asked, 'Mommy, which way should we go first?'",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_voice\\pt\\page_04.mp3",
+          "text": "O Ben sentiu o cheiro dos pães da paz e ouviu os tambores à frente. Virou-se para a Mamã Bao e perguntou: «Mamã, vamos primeiro para onde?»",
+          "duration_seconds": 12.41,
+          "bytes": 248251,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 248251,
+            "tts_input": "O Ben sentiu o cheiro dos pães da paz e ouviu os tambores à frente. Virou-se para a Mamã Bao e perguntou: «Mamã, vamos primeiro para onde?»",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 5,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\cheungchau_voice\\yue\\page_05.mp3",
+          "text": "小包選了看飄色巡遊。他站在欄杆外面，一邊拍手，一邊數著經過的花車和醒獅。",
+          "duration_seconds": 9.02,
+          "bytes": 180571,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 180571,
+            "tts_input": "小包選了看飄色巡遊。他站在欄杆外面，一邊拍手，一邊數著經過的花車和醒獅。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_voice\\zh-CN\\page_05.mp3",
+          "text": "小包选了看飘色巡游。他站在栏杆外面，一边拍手，一边数着经过的花车和醒狮。",
+          "duration_seconds": 8.23,
+          "bytes": 164731,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 164731,
+            "tts_input": "小包选了看飘色巡游。他站在栏杆外面，一边拍手，一边数着经过的花车和醒狮。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_voice\\en\\page_05.mp3",
+          "text": "Ben chose to watch the Piu Sik parade. Standing behind the barrier, he clapped and counted each float and lion dance passing by.",
+          "duration_seconds": 10.49,
+          "bytes": 209851,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 209851,
+            "tts_input": "Ben chose to watch the Piu Sik parade. Standing behind the barrier, he clapped and counted each float and lion dance passing by.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_voice\\pt\\page_05.mp3",
+          "text": "O Ben escolheu ver o desfile Piu Sik. Atrás da grade, bateu palmas e contou cada carro alegórico e cada dança do leão que passava.",
+          "duration_seconds": 12.67,
+          "bytes": 253531,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 253531,
+            "tts_input": "O Ben escolheu ver o desfile Piu Sik. Atrás da grade, bateu palmas e contou cada carro alegórico e cada dança do leão que passava.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 6,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\cheungchau_voice\\yue\\page_06.mp3",
+          "text": "小包選了做平安包。他在餅店學著揉麵糰，再小心蓋上紅色的「平安」印章。",
+          "duration_seconds": 8.93,
+          "bytes": 178651,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 178651,
+            "tts_input": "小包選了做平安包。他在餅店學著揉麵糰，再小心蓋上紅色的平安印章。",
+            "pronunciation_fixes": [
+              {
+                "from": "「",
+                "to": "",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_voice\\zh-CN\\page_06.mp3",
+          "text": "小包选了做平安包。他在饼店学着揉面团，再小心盖上红色的“平安”印章。",
+          "duration_seconds": 7.54,
+          "bytes": 150811,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 150811,
+            "tts_input": "小包选了做平安包。他在饼店学着揉面团，再小心盖上红色的“平安”印章。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_voice\\en\\page_06.mp3",
+          "text": "Ben chose to make Ping On buns. At the bakery table, he shaped the soft dough and carefully pressed a red 'Peace' stamp on top.",
+          "duration_seconds": 11.18,
+          "bytes": 223771,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 223771,
+            "tts_input": "Ben chose to make Ping On buns. At the bakery table, he shaped the soft dough and carefully pressed a red 'Peace' stamp on top.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_voice\\pt\\page_06.mp3",
+          "text": "O Ben escolheu fazer pães da paz. Na pastelaria, moldou a massa macia e carimbou com cuidado um selo vermelho de «Paz».",
+          "duration_seconds": 12.14,
+          "bytes": 242971,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 242971,
+            "tts_input": "O Ben escolheu fazer pães da paz. Na pastelaria, moldou a massa macia e carimbou com cuidado um selo vermelho de «Paz».",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 7,
+      "speaker": "narrator",
+      "audio": {
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_voice\\zh-CN\\page_07.mp3",
+          "text": "傍晚的时候，街灯亮起来了。包妈妈买了两个热腾腾的平安包，和小包一人一个边走边吃。",
+          "duration_seconds": 9.02,
+          "bytes": 180571,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 180571,
+            "tts_input": "傍晚的时候，街灯亮起来了。包妈妈买了两个热腾腾的平安包，和小包一人一个边走边吃。",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "yue": {
+          "output_path": "./generated\\cheungchau_voice\\yue\\page_07.mp3",
+          "text": "傍晚的時候，街燈亮起來了。包媽媽買了兩個熱騰騰的平安包，和小包一人一個邊走邊吃。",
+          "duration_seconds": 10.32,
+          "bytes": 206491,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 206491,
+            "tts_input": "傍晚的時候，街燈亮起來了。包麻媽買了兩個熱騰騰的平安包，和小包一人一個邊走邊吃。",
+            "pronunciation_fixes": [
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_voice\\en\\page_07.mp3",
+          "text": "In the early evening, the street lamps switched on. Mommy Bao bought two warm Ping On buns, and they each ate one as they walked.",
+          "duration_seconds": 11.81,
+          "bytes": 236251,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 236251,
+            "tts_input": "In the early evening, the street lamps switched on. Mommy Bao bought two warm Ping On buns, and they each ate one as they walked.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_voice\\pt\\page_07.mp3",
+          "text": "Ao entardecer, acenderam-se os candeeiros da rua. A Mamã Bao comprou dois pães da paz quentinhos e comeram um cada um enquanto passeavam.",
+          "duration_seconds": 12.94,
+          "bytes": 258811,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 258811,
+            "tts_input": "Ao entardecer, acenderam-se os candeeiros da rua. A Mamã Bao comprou dois pães da paz quentinhos e comeram um cada um enquanto passeavam.",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    },
+    {
+      "page_no": 8,
+      "speaker": "narrator",
+      "audio": {
+        "yue": {
+          "output_path": "./generated\\cheungchau_voice\\yue\\page_08.mp3",
+          "text": "該回家了。小包牽著包媽媽走回碼頭，說：「長洲太平清醮真好玩，明年我們再來！」",
+          "duration_seconds": 10.15,
+          "bytes": 203131,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "yue",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 203131,
+            "tts_input": "該回家了。小包牽著包麻媽走回碼頭，說，長洲太平清照真好玩，明年我們再來！",
+            "pronunciation_fixes": [
+              {
+                "from": "太平清醮",
+                "to": "太平清照",
+                "source": "lexicon"
+              },
+              {
+                "from": "包媽媽",
+                "to": "包麻媽",
+                "source": "lexicon"
+              },
+              {
+                "from": "：「",
+                "to": "，",
+                "source": "yue_quote_norm"
+              },
+              {
+                "from": "」",
+                "to": "",
+                "source": "yue_quote_norm"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "zh-CN": {
+          "output_path": "./generated\\cheungchau_voice\\zh-CN\\page_08.mp3",
+          "text": "该回家了。小包牵着包妈妈走回码头，说：“长洲太平清醮真好玩，明年我们再来！”",
+          "duration_seconds": 8.59,
+          "bytes": 171931,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "longanhuan_v3.1",
+            "speed": 0.92,
+            "lang": "zh-CN",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 171931,
+            "tts_input": "该回家了。小包牵着包妈妈走回码头，说：“长洲太平清叫真好玩，明年我们再来！”",
+            "pronunciation_fixes": [
+              {
+                "from": "太平清醮",
+                "to": "太平清叫",
+                "source": "lexicon"
+              }
+            ],
+            "attempts": 1
+          }
+        },
+        "en": {
+          "output_path": "./generated\\cheungchau_voice\\en\\page_08.mp3",
+          "text": "Time to head home. Holding Mommy Bao's hand on the way back to the pier, Ben said, 'The Bun Festival was so fun—let's come again next year!'",
+          "duration_seconds": 11.38,
+          "bytes": 227611,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "Emily_v3.1",
+            "speed": 0.92,
+            "lang": "en",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 227611,
+            "tts_input": "Time to head home. Holding Mommy Bao's hand on the way back to the pier, Ben said, 'The Bun Festival was so fun—let's come again next year!'",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        },
+        "pt": {
+          "output_path": "./generated\\cheungchau_voice\\pt\\page_08.mp3",
+          "text": "Chegou a hora de voltar para casa. De mão dada com a Mamã Bao a caminho do cais, o Ben disse: «A festa foi muito divertida, voltemos para o ano!»",
+          "duration_seconds": 11.71,
+          "bytes": 234331,
+          "generation": {
+            "provider": "openrouter",
+            "model": "qwen/qwen-audio-3.1-tts-flash",
+            "voice": "qwen-audio-3.1-tts-flash-farol_pt",
+            "speed": 0.92,
+            "lang": "pt",
+            "speaker": "narrator",
+            "response_format": "mp3",
+            "bytes": 234331,
+            "tts_input": "Chegou a hora de voltar para casa. De mão dada com a Mamã Bao a caminho do cais, o Ben disse: «A festa foi muito divertida, voltemos para o ano!»",
+            "pronunciation_fixes": [],
+            "attempts": 1
+          }
+        }
+      }
+    }
+  ]
+}
